@@ -1,0 +1,61 @@
+{
+  "regional": {
+    "2024": {
+      "hs": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431390.html",
+      "pg": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431200.html",
+      "ug": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431199.html"
+    },
+    "2023": {
+      "hs": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2023/gedi/202501/t20250120_1176279.html",
+      "pg": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2023/gedi/202501/t20250120_1176263.html",
+      "ug": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2023/gedi/202501/t20250120_1176262.html"
+    },
+    "2022": {
+      "pg": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2022/gedi/202401/t20240110_1099506.html",
+      "ug": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2022/gedi/202401/t20240110_1099503.html",
+      "hs": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2022/gedi/202401/t20240110_1099517.html"
+    },
+    "2021": {
+      "pg": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2021/gedi/202212/t20221230_1037373.html",
+      "ug": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2021/gedi/202212/t20221230_1037369.html",
+      "hs": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2021/gedi/202212/t20221230_1037319.html"
+    }
+  },
+  "college": {
+    "2020": "https://hudong.moe.gov.cn/jyb_xwfb/s271/202003/t20200331_436696.html",
+    "2021": "https://www.moe.gov.cn/jyb_xwfb/s5147/202106/t20210602_535138.html",
+    "2022": "https://hudong.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202206/t20220601_633796.html",
+    "2023": "https://hudong.moe.gov.cn/jyb_xwfb/s5147/202306/t20230608_1063318.html",
+    "2024": "https://hudong.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2024/2024_zt12/mtbd/202406/t20240603_1133631.html",
+    "2025": "https://hudong.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2025/2025_zt10/mtbd/202506/t20250610_1193607.html",
+    "2026": "https://hudong.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2026/2026_zt08/mtbd/202606/t20260604_1438763.html"
+  },
+  "graduate": {
+    "2020": "https://www.moe.gov.cn/jyb_xwfb/s5147/201912/t20191219_412656.html",
+    "2021": "https://www.moe.gov.cn/jyb_xwfb/s5147/202012/t20201228_507808.html",
+    "2022": "https://www.moe.gov.cn/jyb_xwfb/s5147/202112/t20211227_590493.html",
+    "2023": "https://hudong.moe.gov.cn/jyb_xwfb/s5147/202212/t20221226_1036174.html",
+    "2024": "https://hudong.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202311/t20231122_1091721.html",
+    "2025": "https://hudong.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202411/t20241121_1163982.html",
+    "2026": "https://hudong.moe.gov.cn/jyb_zzjg/huodong/202511/t20251124_1421370.html",
+    "2027": "https://hudong.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202611/t20261113_1458104.html"
+  },
+  "civil": {
+    "2020": "https://www.xiongan.gov.cn/2020-01/08/c_1210429594.htm",
+    "2021": "https://www.12371.gov.cn/h5/article/1438342410768900096/h5/content_1438342410768900096.html",
+    "2022": "https://dxs.moe.gov.cn/zx/a/jj/211129/1738460.shtml",
+    "2023": "https://zx.zxy.hunanzx.gov.cn/szxapp/1/180/content_916329.html",
+    "2024": "https://www.beijing.gov.cn/ywdt/yaowen/202311/t20231127_3309782.html",
+    "2025": "https://www.qf.gov.cn/qfqrmzf/c116483/zzzq/content/content_1863384332233453568.html",
+    "2026": "https://www.xunwu.gov.cn/xwxxxgk/xwrs721/202511/db9d36a7e22f451c85c5a25037a079a4.shtml",
+    "2027": "https://www.fj.gov.cn/xwdt/mszx/202611/t20261130_7256165.htm"
+  },
+  "plans": {
+    "2023": "https://app.www.gov.cn/govdata/gov/202210/24/493609/article.html",
+    "2024": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202310/t20231015_3278988.html",
+    "2025": "https://www.12371.gov.cn/h5/article/1438686596902838272/h5/content_1438686596902838272.html",
+    "2026": "https://www.forestry.gov.cn/c/www/gsgg/645381.jhtml",
+    "2027": "https://legalinfo.moj.gov.cn/pub/sfbzhfx/zhfxfzzx/fzzxyw/202610/t20261013_540645.html",
+    "2022": "https://www.ccdi.gov.cn/yaowenn/202111/t20211127_152409.html"
+  }
+}

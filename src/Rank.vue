@@ -1,0 +1,452 @@
+<script setup>
+import { ref, computed, watch } from 'vue'
+import { ArrowRight, ArrowUpDown, Download, Search, X } from 'lucide-vue-next'
+import {
+  data,
+  years,
+  exams,
+  names,
+  analyze,
+  signed,
+  number,
+  download,
+} from './analysis'
+import { zh, t, labels } from './i18n'
+const props = defineProps({ exam: String })
+const exam = ref(props.exam || 'college'),
+  year = ref(years[0]),
+  metric = ref('capacity'),
+  reverse = ref(false),
+  query = ref(''),
+  selected = ref('')
+const civil = computed(() => exam.value === 'civil'),
+  college = computed(() => exam.value === 'college'),
+  gender = computed(() => metric.value === 'gender')
+const compact = computed(() => !props.exam)
+const result = computed(() =>
+  analyze(exam.value, year.value, metric.value, reverse.value),
+)
+const rows = computed(() => result.value.rows)
+const display = computed(() =>
+  compact.value
+    ? rows.value.slice(0, 5)
+    : rows.value.filter((r) =>
+        (r.key + (names[r.key] || ''))
+          .toLowerCase()
+          .includes(query.value.toLowerCase().trim()),
+      ),
+)
+const current = computed(
+  () => rows.value.find((r) => r.key === selected.value) || rows.value[0],
+)
+const label = (key) => (zh.value || civil.value ? key : names[key])
+const pp = computed(() => t(' pp', ' 个百分点'))
+const unit = computed(() => (gender.value || civil.value ? '%' : ''))
+const value = (r) =>
+  civil.value
+    ? metric.value === 'pressure'
+      ? r.pressure.toFixed(1) + '∶1'
+      : r.rate.toFixed(1) + '%'
+    : signed(r.gap, 2) + (gender.value ? pp.value : '')
+const defaultMetric = () => (civil.value ? 'reserved' : 'capacity')
+const title = computed(() =>
+  civil.value
+    ? metric.value === 'pressure'
+      ? t('Attendees per planned hire', '实考人数与计划招录人数之比')
+      : t('Positions for recent graduates', '应届毕业生岗位占比')
+    : gender.value
+      ? t('Female share gap', '女生占比差距')
+      : t('Capacity gap', '招生规模差距'),
+)
+const intro = computed(() => {
+  if (civil.value)
+    return t(
+      'National recruitment cycles ranked by the share of planned hires reserved for recent graduates. A larger share narrows access for other applicants.',
+      '按应届生专门招录计划占比对国考年度排序。比例越高，其他考生可选择的岗位范围越小。',
+    )
+  if (gender.value)
+    return college.value
+      ? t(
+          'Female share of regular undergraduate enrollment minus that of regular high schools.',
+          '普通本科在校生女生占比减去普通高中在校生女生占比。',
+        )
+      : t(
+          'Female share of postgraduate enrollment (including PhDs) minus that of regular undergraduates.',
+          '在校研究生（含博士）女生占比减去普通本科在校生女生占比。',
+        )
+  return college.value
+    ? t(
+        'Regular undergraduate entrants per 100 regular high school graduates, compared with the national ratio.',
+        '每百名普通高中毕业生对应的普通本科招生人数，与全国比值比较。',
+      )
+    : t(
+        'Master’s entrants per 100 regular undergraduate graduates and completers, compared with the national ratio.',
+        '每百名普通本科毕（结）业生对应的硕士招生人数，与全国比值比较。',
+      )
+})
+const summary = computed(() =>
+  civil.value
+    ? t(
+        'Highest share reserved for recent graduates',
+        '应届毕业生招录计划占比从高到低',
+      )
+    : t('Closest to national capacity', '最接近全国招生规模比值'),
+)
+const maxBar = computed(() =>
+  Math.max(
+    ...display.value.map((r) => (civil.value ? r.rate : Math.abs(r.gap))),
+  ),
+)
+const details = computed(() =>
+  civil.value
+    ? Object.keys(data.plans).map((y) => rows.value.find((r) => r.key === y))
+    : years
+        .slice()
+        .reverse()
+        .map((y) => ({
+          ...analyze(exam.value, y, metric.value).rows.find(
+            (r) => r.key === current.value.key,
+          ),
+          year: y,
+        })),
+)
+const link = computed(() => '#/' + exam.value + '?year=' + year.value)
+function choose(k) {
+  exam.value = k
+  metric.value = defaultMetric()
+  selected.value = ''
+  reverse.value = false
+}
+function csv() {
+  const titles = civil.value
+    ? [
+        'Rank',
+        'Cycle',
+        'Planned',
+        'Recent graduate positions',
+        'Attended',
+        'Recent %',
+        'Attended per hire',
+      ]
+    : [
+        'Rank',
+        'Region',
+        '地区',
+        'Year',
+        'Measure',
+        'Numerator',
+        'Denominator',
+        'Ratio per 100',
+        'Reference per 100',
+        'Difference',
+      ]
+  download(
+    [
+      titles,
+      ...display.value.map((r) =>
+        civil.value
+          ? [r.rank, r.key, r.total, r.recent, r.count, r.rate, r.pressure]
+          : [
+              r.rank,
+              names[r.key],
+              r.key,
+              year.value,
+              metric.value,
+              r.count,
+              r.denominator,
+              r.rate,
+              r.base,
+              r.gap,
+            ],
+      ),
+    ],
+    exam.value + '-' + metric.value + (civil.value ? '' : '-' + year.value),
+  )
+}
+if (props.exam) {
+  const params = new URLSearchParams(location.hash.split('?')[1] || '')
+  if (years.includes(params.get('year'))) year.value = params.get('year')
+  selected.value = params.get('region') || ''
+  metric.value = defaultMetric()
+}
+watch(metric, () => (reverse.value = false))
+</script>
+<template>
+  <section v-if="compact" class="panel ranking" :class="exam">
+    <div class="row">
+      <h2>{{ t('Equity rankings', '公平性排名') }}</h2>
+      <select
+        v-if="!civil"
+        v-model="year"
+        :aria-label="t('Ranking year', '排名年份')"
+      >
+        <option v-for="y in years" :key="y">{{ y }}</option></select
+      ><span v-else class="small"
+        >{{ Object.keys(data.plans)[0] }}–{{
+          Object.keys(data.plans).at(-1)
+        }}</span
+      >
+    </div>
+    <div class="tabs">
+      <button
+        v-for="k in exams"
+        :key="k"
+        :class="{ chosen: k === exam }"
+        @click="choose(k)"
+        :aria-pressed="k === exam"
+      >
+        {{ labels[k] }}
+      </button>
+    </div>
+    <div class="rankhead">
+      <span>{{ summary }}</span
+      ><span>{{
+        civil ? t('Share', '占比') : t('Gap per 100', '每百人差值')
+      }}</span>
+    </div>
+    <a
+      class="rankrow"
+      v-for="r in display"
+      :key="r.key"
+      :href="link + '&region=' + encodeURIComponent(r.key)"
+    >
+      <span class="rank">{{ r.rank }}</span><strong>{{ label(r.key) }}</strong
+      ><span class="bar"
+        ><i
+          :style="{
+            width:
+              Math.max(2, (100 * (civil ? r.rate : Math.abs(r.gap))) / maxBar) +
+              '%',
+          }"
+        ></i></span
+      ><b>{{ value(r) }}</b>
+    </a>
+    <a class="more" :href="link"
+      >{{
+        civil
+          ? t('Compare recruitment cycles', '对比各年度招录')
+          : t('View all 31 regions', '查看全部 31 个省区市')
+      }}
+      <ArrowRight :size="16"
+    /></a>
+  </section>
+  <template v-else>
+    <section class="panel focus" :class="exam">
+      <div class="row">
+        <h2>
+          {{
+            civil
+              ? t('Recruitment plans', '招录计划')
+              : t('Regional comparison', '地区对比')
+          }}
+        </h2>
+        <select v-model="selected" :aria-label="t('Select row', '选择数据')">
+          <option value="">{{ t('Top ranked', '排名第一') }}</option>
+          <option v-for="r in rows" :key="r.key" :value="r.key">
+            {{ label(r.key) }}
+          </option>
+        </select>
+      </div>
+      <strong class="heroValue"
+        >{{ label(current.key) }}
+        <span>{{
+          civil ? current.rate.toFixed(1) + '%' : current.rate.toFixed(2) + unit
+        }}</span></strong
+      >
+      <p>
+        {{
+          civil
+            ? number(current.recent) +
+              t(' of ', ' / ') +
+              number(current.total) +
+              t(
+                ' planned hires were reserved for recent graduates.',
+                ' 个计划面向应届毕业生。',
+              )
+            : intro
+        }}
+      </p>
+      <div class="mini" v-for="r in details" :key="r.key + (r.year || '')">
+        <span>{{ r.year || r.key }}</span>
+        <div class="bar">
+          <i
+            :style="{
+              width:
+                (r.rate / Math.max(...details.map((d) => d.rate))) * 100 + '%',
+            }"
+          ></i>
+        </div>
+        <b>{{ r.rate.toFixed(2) + unit }}</b>
+      </div>
+    </section>
+    <section class="panel full" :class="exam">
+      <div class="row controls">
+        <h2>
+          {{
+            civil
+              ? t('Recruitment rankings', '招录年度排名')
+              : t('Regional rankings', '地区排名')
+          }}
+        </h2>
+        <select v-model="metric" :aria-label="t('Ranking measure', '排名指标')">
+          <template v-if="civil"
+            ><option value="reserved">
+              {{ t('Recent graduate share', '应届生岗位占比') }}
+            </option>
+            <option value="pressure">
+              {{ t('Competition', '竞争比') }}
+            </option></template
+          >
+          <template v-else
+            ><option value="capacity">
+              {{ t('Capacity gap', '招生规模差距') }}
+            </option>
+            <option value="gender">
+              {{ t('Female share gap', '女生占比差距') }}
+            </option></template
+          >
+        </select>
+        <select v-if="!civil" v-model="year" :aria-label="t('Year', '年份')">
+          <option v-for="y in years" :key="y">{{ y }}</option>
+        </select>
+        <button class="btn" @click="csv"><Download :size="15" />CSV</button>
+      </div>
+      <p>
+        {{
+          civil && metric === 'pressure'
+            ? t(
+                'Written exam attendance divided by total planned hires. Fewer attendees per hire rank first.',
+                '公共科目笔试实考人数除以计划招录人数，默认按竞争比从小到大排列。',
+              )
+            : intro
+        }}
+        {{
+          !civil
+            ? t(
+                'The smallest absolute gap ranks first by default. Students move across regions, so these comparisons cannot estimate admission chances or demonstrate discrimination.',
+                '默认按差值的绝对值由小到大排列。学生跨省流动，这些差值无法估计录取概率，也不能证明存在歧视。',
+              )
+            : t(
+                'Published counts are rounded. Eligibility rules vary by year and position.',
+                '公开数据经过取整，资格条件因年份和岗位而异。',
+              )
+        }}
+      </p>
+      <div class="row">
+        <label class="search" v-if="!civil"
+          ><Search :size="16" /><input
+            v-model="query"
+            :placeholder="t('Search regions', '搜索地区')" /><button
+            v-if="query"
+            @click="query = ''"
+            :aria-label="t('Clear', '清空')"
+          >
+            <X :size="16" /></button
+        ></label>
+        <button class="sort" @click="reverse = !reverse">
+          <ArrowUpDown :size="15" />{{
+            reverse
+              ? t('Reverse ranking', '反向排名')
+              : t('Default ranking', '默认排名')
+          }}
+        </button>
+      </div>
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>{{ civil ? t('Cycle', '年度') : t('Region', '地区') }}</th>
+              <template v-if="civil"
+                ><th>{{ t('Planned hires', '招录计划') }}</th>
+                <th>{{ t('Recent graduate places¹', '应届生计划¹') }}</th>
+                <th>{{ t('Attendees', '实考人数') }}</th>
+                <th>{{ t('Per hire', '竞争比') }}</th>
+                <th>{{ t('Reserved share', '应届生占比') }}</th></template
+              >
+              <template v-else
+                ><th>
+                  {{
+                    gender
+                      ? t('Female students', '女生人数')
+                      : t('Entrants', '招生人数')
+                  }}
+                </th>
+                <th>
+                  {{
+                    gender
+                      ? t('Enrollment', '在校人数')
+                      : t('Graduates', '毕业人数')
+                  }}
+                </th>
+                <th>
+                  {{
+                    gender
+                      ? t('Female share', '女生占比')
+                      : t('Per 100', '每百人')
+                  }}
+                </th>
+                <th>
+                  {{
+                    gender
+                      ? t('Prior stage', '上一阶段')
+                      : t('National', '全国')
+                  }}
+                </th>
+                <th>{{ title }}</th></template
+              >
+            </tr>
+          </thead>
+          <tbody>
+            <tr
+              v-for="r in display"
+              :key="r.key"
+              @click="selected = r.key"
+              :class="{ active: r.key === current.key }"
+            >
+              <td>{{ r.rank }}</td>
+              <td>
+                <button @click="selected = r.key">{{ label(r.key) }}</button>
+              </td>
+              <template v-if="civil"
+                ><td>{{ number(r.total) }}</td>
+                <td>{{ number(r.recent) }}</td>
+                <td>{{ number(r.count) }}</td>
+                <td>{{ r.pressure.toFixed(1) }}∶1</td>
+                <td>{{ r.rate.toFixed(1) }}%</td></template
+              >
+              <template v-else
+                ><td>{{ number(r.count) }}</td>
+                <td>{{ number(r.denominator) }}</td>
+                <td>{{ r.rate.toFixed(2) + unit }}</td>
+                <td>{{ r.base.toFixed(2) + unit }}</td>
+                <td>{{ value(r) }}</td></template
+              >
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p v-if="!display.length" role="status">
+        {{
+          t(
+            'No match. Try another region or clear the search.',
+            '没有匹配的地区，请更改或清除搜索。',
+          )
+        }}
+      </p>
+      <p class="caption">
+        {{
+          civil
+            ? t(
+                '¹ Planned positions, before final hiring. Select a cycle to update the chart above.',
+                '¹ 此处为计划人数。选择年度可更新上方图表。',
+              )
+            : t(
+                'Select a region to update the chart above. Ranks use unrounded figures.',
+                '选择地区可更新上方图表。排名使用未取整数据。',
+              )
+        }}
+      </p>
+    </section>
+  </template>
+</template>

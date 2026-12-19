@@ -1,0 +1,123 @@
+[
+  {
+    "zh": "华中科技大学",
+    "en": "HUST",
+    "year": "2021",
+    "n": 271,
+    "admitted": 229,
+    "written": 0.325,
+    "retest": null,
+    "pairedWritten": null,
+    "pairedN": null
+  },
+  {
+    "zh": "华中科技大学",
+    "en": "HUST",
+    "year": "2022",
+    "n": 237,
+    "admitted": 129,
+    "written": 0.204,
+    "retest": null,
+    "pairedWritten": null,
+    "pairedN": null
+  },
+  {
+    "zh": "重庆大学",
+    "en": "Chongqing University",
+    "year": "2022",
+    "n": 165,
+    "admitted": 98,
+    "written": 0.417,
+    "retest": 0.536,
+    "pairedWritten": 0.417,
+    "pairedN": 165
+  },
+  {
+    "zh": "西安电子科技大学",
+    "en": "Xidian University",
+    "year": "2021",
+    "n": 434,
+    "admitted": 362,
+    "written": 0.444,
+    "retest": null,
+    "pairedWritten": null,
+    "pairedN": null
+  },
+  {
+    "zh": "西安电子科技大学",
+    "en": "Xidian University",
+    "year": "2022",
+    "n": 150,
+    "admitted": 85,
+    "written": 0.742,
+    "retest": 0.466,
+    "pairedWritten": 0.742,
+    "pairedN": 150
+  },
+  {
+    "zh": "南京理工大学",
+    "en": "NJUST",
+    "year": "2021",
+    "n": 716,
+    "admitted": 486,
+    "written": 0.531,
+    "retest": null,
+    "pairedWritten": null,
+    "pairedN": null
+  },
+  {
+    "zh": "南京理工大学",
+    "en": "NJUST",
+    "year": "2022",
+    "n": 525,
+    "admitted": 420,
+    "written": 0.36,
+    "retest": null,
+    "pairedWritten": null,
+    "pairedN": null
+  },
+  {
+    "zh": "电子科技大学",
+    "en": "UESTC",
+    "year": "2021",
+    "n": 629,
+    "admitted": 562,
+    "written": 0.024,
+    "retest": null,
+    "pairedWritten": null,
+    "pairedN": null
+  },
+  {
+    "zh": "电子科技大学",
+    "en": "UESTC",
+    "year": "2022",
+    "n": 617,
+    "admitted": 575,
+    "written": 0.295,
+    "retest": null,
+    "pairedWritten": null,
+    "pairedN": null
+  },
+  {
+    "zh": "天津大学",
+    "en": "Tianjin University",
+    "year": "2022",
+    "n": 128,
+    "admitted": 97,
+    "written": 0.405,
+    "retest": null,
+    "pairedWritten": null,
+    "pairedN": null
+  },
+  {
+    "zh": "天津大学",
+    "en": "Tianjin University",
+    "year": "2023",
+    "n": 130,
+    "admitted": 92,
+    "written": 0.633,
+    "retest": 0.621,
+    "pairedWritten": 0.625,
+    "pairedN": 127
+  }
+]
