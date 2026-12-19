@@ -29,11 +29,24 @@ import {
   analyze,
   years,
 } from './analysis'
+import ScoreMap from './ScoreMap.vue'
+import { allScores, papers } from './scores'
 import Rank from './Rank.vue'
 import Trend from './Trend.vue'
 import Art from './Art.vue'
 const repo = 'https://github.com/yuruotao/examination-equity'
 const route = ref(location.hash)
+const regional = ref(null)
+watchEffect(() => {
+  const params = new URLSearchParams(route.value.split('?')[1] || '')
+  const region = params.get('region')
+  const year = params.get('year')
+  regional.value = {
+    region: Object.hasOwn(data.regional[years[0]], region) ? region : '江苏',
+    year: years.includes(year) ? year : years[0],
+    metric: 'capacity',
+  }
+})
 window.addEventListener('hashchange', () => {
   route.value = location.hash
   window.scrollTo(0, 0)
@@ -69,8 +82,8 @@ const cards = exams.map((k) => {
 })
 const desc = computed(() => ({
   college: t(
-    'Explore how undergraduate capacity and female representation vary across regions.',
-    '比较各地区普通本科招生规模与女性代表性。',
+    'Explore Gaokao scores, exam papers and access to undergraduate education by region.',
+    '对比各地高考一分一档、试卷类型、本科招生规模与女性代表性。',
   ),
   graduate: t(
     'Compare master’s intake across regions and examine the role of written and retest scores.',
@@ -112,6 +125,7 @@ onMounted(async () => {
   } catch {}
 })
 function exportData(kind) {
+  if (kind === 'scores') return download(allScores(), 'gaokao-scores')
   const rows = []
   if (kind === 'national') {
     rows.push([
@@ -265,9 +279,13 @@ const archiveChoice = ref('')
         <Art class="art" :exam="c.k" />
       </a>
     </div>
+    <ScoreMap v-if="page === 'college'" :regional="regional" />
     <div class="panels">
       <Trend :exam="home ? undefined : page" />
-      <Rank :exam="home ? undefined : page" />
+      <Rank
+        :regional="page === 'college' ? regional : undefined"
+        :exam="home ? undefined : page"
+      />
     </div>
     <section v-if="page === 'graduate'" class="panel full">
       <div class="row controls">
@@ -439,6 +457,15 @@ const archiveChoice = ref('')
             )
           }}
         </p>
+        <h3>{{ t('Gaokao score bands', '高考一分一档') }}</h3>
+        <p>
+          {{
+            t(
+              'Each table refers to one regional track. Subtract the previous cumulative count from the current count to get the band size. The next rank after the previous total starts the interval. Grouped scores share one interval. The map only colors exact cumulative thresholds on the selected track and scale. Larger cohorts can have more high scorers. Even with the same core paper, electives, grading and bonus points differ.',
+              '各表按地区、科类单独计算。本档人数为本档与上一档累计人数之差，位次区间从上一档累计人数加一开始。合并档不拆分。热力图只为相同科类、满分且累计人数明确的分数线着色。考生规模会影响高分人数，同卷地区的选考、赋分与加分政策也可能不同。',
+            )
+          }}
+        </p>
         <h3>{{ t('Representation', '群体代表性') }}</h3>
         <p>
           {{
@@ -492,6 +519,10 @@ const archiveChoice = ref('')
               'national',
               t('National participation and hiring', '全国考试人数与招录计划'),
             ],
+            [
+              'scores',
+              t('Gaokao score bands, 2024–26', '高考一分一档，2024–2026 年'),
+            ],
             ['regional', t('Regional education statistics', '各地区教育统计')],
             ['legacy', t('Graduate study samples', '考研样本汇总')],
           ]"
@@ -510,6 +541,57 @@ const archiveChoice = ref('')
             )
           }}
         </p>
+        <details v-if="home || page === 'college'">
+          <summary>
+            {{ t('Gaokao scores and paper types', '高考分档与卷型')
+            }}<ChevronDown :size="16" />
+          </summary>
+          <p>
+            {{
+              t(
+                'Secondary compilations. Each score table links to its source. Check regional authority releases before making application decisions.',
+                '分数表为二手汇编，每张表均附来源。报考请以当地考试院公告为准。',
+              )
+            }}
+          </p>
+          <div class="links">
+            <a
+              href="https://huggingface.co/datasets/choucsan/Gaokao-Compass-11M"
+              target="_blank"
+              rel="noreferrer"
+              >Gaokao Compass ↗</a
+            ><a
+              :href="repo + '/blob/main/data/GaokaoCompass-LICENSE.txt'"
+              target="_blank"
+              rel="noreferrer"
+              >MIT © 2025 choucisan ↗</a
+            >
+          </div>
+          <div class="links">
+            <a
+              href="https://www.gaosan5.com/rank/"
+              target="_blank"
+              rel="noreferrer"
+              >高三网 ↗</a
+            ><a
+              href="https://aisou.yydl.com/tools/yifenyiduan/xinjiang.html"
+              target="_blank"
+              rel="noreferrer"
+              >{{ t('Xinjiang 2026', '新疆 2026') }} ↗</a
+            >
+          </div>
+          <div class="links">
+            <b>{{ t('Papers', '试卷') }}</b
+            ><a
+              v-for="(url, y) in papers"
+              :key="y"
+              :href="url"
+              target="_blank"
+              rel="noreferrer"
+              >{{ y }} ↗</a
+            >
+          </div>
+        </details>
         <details v-for="[k, obj] in modalSources" :key="k">
           <summary>{{ sourceTitles[k] }}<ChevronDown :size="16" /></summary>
           <div

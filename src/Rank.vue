@@ -1,5 +1,5 @@
 <script setup>
-import { ref, computed, watch } from 'vue'
+import { ref, computed, watch, toRef } from 'vue'
 import { ArrowRight, ArrowUpDown, Download, Search, X } from 'lucide-vue-next'
 import {
   data,
@@ -12,13 +12,13 @@ import {
   download,
 } from './analysis'
 import { zh, t, labels } from './i18n'
-const props = defineProps({ exam: String })
+const props = defineProps({ exam: String, regional: Object })
 const exam = ref(props.exam || 'college'),
-  year = ref(years[0]),
-  metric = ref('capacity'),
+  year = props.regional ? toRef(props.regional, 'year') : ref(years[0]),
+  metric = props.regional ? toRef(props.regional, 'metric') : ref('capacity'),
   reverse = ref(false),
   query = ref(''),
-  selected = ref('')
+  selected = props.regional ? toRef(props.regional, 'region') : ref('')
 const civil = computed(() => exam.value === 'civil'),
   college = computed(() => exam.value === 'college'),
   gender = computed(() => metric.value === 'gender')
@@ -163,7 +163,7 @@ function csv() {
     exam.value + '-' + metric.value + (civil.value ? '' : '-' + year.value),
   )
 }
-if (props.exam) {
+if (props.exam && !props.regional) {
   const params = new URLSearchParams(location.hash.split('?')[1] || '')
   if (years.includes(params.get('year'))) year.value = params.get('year')
   selected.value = params.get('region') || ''
@@ -199,8 +199,7 @@ watch(metric, () => (reverse.value = false))
       </button>
     </div>
     <div class="rankhead">
-      <span>{{ summary }}</span
-      ><span>{{
+      <span>{{ summary }}</span><span>{{
         civil ? t('Share', '占比') : t('Gap per 100', '每百人差值')
       }}</span>
     </div>
@@ -241,7 +240,9 @@ watch(metric, () => (reverse.value = false))
           }}
         </h2>
         <select v-model="selected" :aria-label="t('Select row', '选择数据')">
-          <option value="">{{ t('Top ranked', '排名第一') }}</option>
+          <option v-if="!regional" value="">
+            {{ t('Top ranked', '排名第一') }}
+          </option>
           <option v-for="r in rows" :key="r.key" :value="r.key">
             {{ label(r.key) }}
           </option>

@@ -1,5 +1,6 @@
 """Create a single public CSV for the private Google Sheets mirror."""
 import csv,json
+from urllib.parse import quote
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 def read(name):
@@ -24,6 +25,25 @@ def rows():
     yield ['School 学校','Sample','Year 年份','Records','Admitted','Written r','Retest r paired','Written r paired','Paired n']
     for r in read('legacy'):
         yield [r[k] for k in ('zh','en','year','n','admitted','written','retest','pairedWritten','pairedN')]
+    archive = read('scores')
+    yield ['Gaokao score tables', '高考一分一档', 'Secondary compilations', '二手汇编',
+           'Totals cover listed bands only', '合计仅含已收录分档', 'Blank means unavailable', '空白代表不可用']
+    yield ['Year 年度', 'Region 地区', 'Paper 卷型', 'Mode 模式', 'Max 满分', 'Track 科类',
+           'Bands 档数', 'From 起分', 'To 最高分档上界', 'Covered 本表人数',
+           '≥600 累计人数', 'Secondary source 二手来源', 'Paper reference 卷型来源', 'Explorer 分档查询', 'Notes 备注']
+    for year in sorted(archive['years'], reverse=True):
+        for region, meta in archive['years'][year].items():
+            for track, table in meta['tracks'].items():
+                bands = table['bands'] if table else []
+                threshold = next((n for lo, hi, n in bands if lo == 600), None)
+                note = '未核实官方分档表' if region == '新疆' else '暂无可核实数据' if not table else None
+                link = (f'https://yuruotao.github.io/examination-equity/#/college?year={year}'
+                        f'&region={quote(region)}&track={quote(track)}')
+                yield [year, region, meta['paper'], meta['mode'], meta['max'], track,
+                       len(bands) if bands else None, bands[-1][0] if bands else None,
+                       bands[0][1] if bands else None, bands[-1][2] if bands else None,
+                       threshold, table['url'] if table else None, archive['papers'][year], link, note]
+
 if __name__=='__main__':
     with (ROOT/'data'/'examinations.csv').open('w',encoding='utf-8',newline='') as f:
         writer=csv.writer(f,lineterminator='\n')

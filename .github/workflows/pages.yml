@@ -36,7 +36,9 @@ jobs:
       - run: python -m unittest discover -s tests
       - name: Check aggregate releases
         if: github.event_name == 'schedule' || inputs.crawl
-        run: python scripts/refresh.py
+        run: |
+          python scripts/refresh.py
+          python scripts/scores.py --refresh
       - run: python scripts/export.py
       - run: npm test
       - run: npm run build
@@ -45,7 +47,7 @@ jobs:
       - name: Keep the verified release for the Google Sheets import
         if: github.ref == 'refs/heads/main'
         run: |
-          git add data/snapshot.json data/sources.json data/examinations.csv
+          git add data/scores.json data/snapshot.json data/sources.json data/examinations.csv
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
