@@ -2,15 +2,17 @@
 
 A bilingual Vue 3 dashboard about participation and access in China's Gaokao, graduate entrance examination and national civil service examination.
 
-[Open the dashboard](https://yuruotao.github.io/examination-equity/) · [Aggregate dataset](data/examinations.csv) · [Source register](data/sources.json) · [Data handling](DATA-POLICY.md)
+The dashboard is offline. 本站暂未上线。
+
+[Aggregate dataset](data/examinations.csv) · [Source register](data/sources.json) · [Data handling](DATA-POLICY.md)
 
 ## Development
 
 Use Node 22 and Python 3.12. Run `npm ci` and `npm run dev`. Run `npm test` and `npm run build` for a portable, offline-capable HTML file in `dist`. Hash navigation and relative assets support project Pages hosting. GitHub Issues provides public discussion and corrections. Please keep applicant information out of issues and commits.
 
-## Refresh and publish
+## Data refresh
 
-Set Settings → Pages → Source to GitHub Actions. A push to main deploys the validated release. On the 3rd and 17th of every month (04:17 UTC) the same workflow checks the latest approved reports, discovers the next regional release and saves validated aggregates and the Google Sheets CSV. Actions → Examination Equity → Run workflow also supports a manual crawl. Check the workflow log for warnings. Public repositories may need scheduled workflows re-enabled after inactivity.
+GitHub Actions checks the build and updates aggregate data. Website deployment is disabled. On the 3rd and 17th of every month (04:17 UTC) the same workflow checks the latest approved reports, discovers the next regional release and saves validated aggregates and the Google Sheets CSV. Actions → Examination Equity → Run workflow also supports a manual crawl. Check the workflow log for warnings. Public repositories may need scheduled workflows re-enabled after inactivity.
 
 For a local refresh use a virtual environment, install `python3 -m pip install -r requirements.txt`, then run `python3 -m unittest discover -s tests`, `python3 scripts/refresh.py`, `python3 scripts/export.py` and `npm test`. Use `--all` on the refresh command for historical links. Some archived articles are no longer served on all mirrors. Network errors and new or ambiguous values preserve the last validated snapshot. A complete failure stops the release.
 
@@ -24,7 +26,7 @@ The historical case study is an independent aggregate of selected program sample
 
 ## Gaokao by region · 高考一分一档
 
-[Open the regional explorer](https://yuruotao.github.io/examination-equity/#/college) or [inspect the score archive](data/scores.json). In **Get data**, the score CSV includes all years. The profile and comparison table have their own CSV buttons. The equal-area hexagons represent 31 regional units schematically. They contain no geographic boundary data.
+Open the College tab in the local preview or [inspect the score archive](data/scores.json). In **Get data**, the score CSV includes all years. The profile and comparison table have their own CSV buttons. The equal-area hexagons represent 31 regional units schematically. They contain no geographic boundary data.
 
 The archive covers 2024–2026, with 30 regions and 54 ordinary subject-track tables per year. Each band is stored as `[lower endpoint, upper endpoint, cumulative count]`. Subtract the preceding cumulative count to recover the number in that band. The interval starts one above the preceding cumulative count and ends at the current count. Empty bands have no rank. Some distributions are truncated or skip scores, and the total covers only the listed bands. Missing thresholds stay blank. Grouped tails have one interval, and only their lower endpoint gives an exact cumulative threshold.
 
@@ -47,7 +49,7 @@ The GitHub Actions job stores no Google credentials. The CSV contains national t
 
 ## Optional standalone visit counter
 
-By default, the page counts visits in the current browser, once per tab session, and labels them accordingly. To count site visits, create a separate Cloudflare Worker using `counter/worker.js`. Create an empty D1 database, run `counter/schema.sql` in its console and bind it to the Worker as DB. Deploy the Worker and set repository Actions variable VITE_COUNTER_URL to its HTTPS endpoint. Run the deployment workflow. A POST increments one total, while GET only reads it. The worker ignores known bots and opt-out signals and rejects other origins. Hosting services can still process request metadata. Configure rate limiting before public use, as origin headers can be forged. Counts represent sessions, never verified unique people.
+By default, the page counts visits in the current browser, once per tab session, and labels them accordingly. To count site visits, create a separate Cloudflare Worker using `counter/worker.js`. Create an empty D1 database, run `counter/schema.sql` in its console and bind it to the Worker as DB. Deploy the Worker and set repository Actions variable VITE_COUNTER_URL to its HTTPS endpoint.  A POST increments one total, while GET only reads it. The worker ignores known bots and opt-out signals and rejects other origins. Hosting services can still process request metadata. Configure rate limiting before public use, as origin headers can be forged. Counts represent sessions, never verified unique people.
 
 ## 中文
 
