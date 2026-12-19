@@ -26,7 +26,7 @@ export const titles = computed(() => ({
 }))
 export const measure = (k) =>
   k === 'civil'
-    ? t('Written attendees', '公共科目笔试实考人数')
+    ? t('Exam attendees', '笔试实考人数')
     : t('Registrations', '报名人数')
 export const scale = (n) =>
   zh.value ? n / 10000 + '万' : (n / 1e6).toFixed(2) + 'M'

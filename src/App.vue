@@ -118,7 +118,7 @@ function exportData(kind) {
       'Exam',
       'Cycle',
       'Registrations',
-      'Written attendees',
+      'Written exam attendees',
       'Planned hires',
       'Recent graduate places',
       'Source',
