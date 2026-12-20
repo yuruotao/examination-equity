@@ -11,3 +11,8 @@ This project uses aggregate facts for independent research. It does not offer le
 ## 公开原则
 
 仅展示汇总事实与来源，不公开考生姓名、证件、考号、个人成绩或可追溯到个人的记录。公示与非营利目的均不等于无限制授权。采集前核对条款及影响，尊重访问限制，遇到异议及时复核。请在公开讨论中仅提供不涉及个人的信息与数据出处。
+
+
+## Boundary data
+
+The site renders simplified province and city paths derived from the supplied layer. Keep the underlying district polygons and downloadable GIS archives private. The source file alone does not establish redistribution rights or approval for publication. Keep raw GIS files outside the repository. Check the source license, the treatment of administrative borders and offshore features, and whether map review is required before public release. See the [Map Management Regulations, articles 2, 11 and 15–16](https://www.mee.gov.cn/zcwj/gwywj/202001/t20200114_759322.shtml). The project makes no claim of official map approval.

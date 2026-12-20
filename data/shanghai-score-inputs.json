@@ -1,0 +1,26 @@
+{
+  "2017": {
+    "file": "direct3n5.pdf",
+    "url": "https://www.shmeea.edu.cn/resource/upload/www/201706/23201812d0da.pdf",
+    "sha256": "a46fa6a070ec24b89fce3ff437698c86568f02398230e925dfdc8becb5c2380b",
+    "total": 43103
+  },
+  "2018": {
+    "file": "backg20n17.pdf",
+    "url": "https://www.shmeea.edu.cn/download/20180623/1_all.pdf",
+    "sha256": "506013ef7f7dc39d293495e1eba45655afdf8cebd1a6c241f51bbe293c1134cc",
+    "total": 43409
+  },
+  "2019": {
+    "file": "direct5n0.pdf",
+    "url": "https://www.shmeea.edu.cn/20190623/gkcjfbb.pdf",
+    "sha256": "d8268fa8e1e130a72dbe2a18a6bdda7ee4367122e99f9e5d15e2f2dc08bc2189",
+    "total": 44048
+  },
+  "2020": {
+    "file": "direct6n0.pdf",
+    "url": "https://www.shmeea.edu.cn/20200723/cjfb.pdf",
+    "sha256": "a73269f77e2889e009bedc4b24f1769783a36372f80f3583435b7dab20aa67c7",
+    "total": 44940
+  }
+}

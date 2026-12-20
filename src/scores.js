@@ -1,42 +1,76 @@
 import { analyze, number } from './analysis.js'
 import scores from '../data/scores.json' with { type: 'json' }
 
-export const cycles = Object.keys(scores.years).reverse()
-export const { papers, years: archive } = scores
-// Equal-area tile cartogram. Offsets are schematic, never boundary coordinates.
-export const tiles = [
-  ['黑龙江', 7, 0, 'HL'],
-  ['新疆', 0.5, 1, 'XJ'],
-  ['内蒙古', 3.5, 1, 'NM'],
-  ['北京', 5.5, 1, 'BJ'],
-  ['辽宁', 6.5, 1, 'LN'],
-  ['吉林', 7.5, 1, 'JL'],
-  ['青海', 1, 2, 'QH'],
-  ['甘肃', 2, 2, 'GS'],
-  ['宁夏', 3, 2, 'NX'],
-  ['山西', 4, 2, 'SX'],
-  ['河北', 5, 2, 'HE'],
-  ['天津', 6, 2, 'TJ'],
-  ['西藏', 0.5, 3, 'XZ'],
-  ['四川', 2.5, 3, 'SC'],
-  ['陕西', 3.5, 3, 'SN'],
-  ['河南', 4.5, 3, 'HA'],
-  ['山东', 5.5, 3, 'SD'],
-  ['江苏', 6.5, 3, 'JS'],
-  ['重庆', 3, 4, 'CQ'],
-  ['湖北', 4, 4, 'HB'],
-  ['安徽', 5, 4, 'AH'],
-  ['上海', 6, 4, 'SH'],
-  ['云南', 1.5, 5, 'YN'],
-  ['贵州', 2.5, 5, 'GZ'],
-  ['湖南', 3.5, 5, 'HN'],
-  ['江西', 4.5, 5, 'JX'],
-  ['浙江', 5.5, 5, 'ZJ'],
-  ['广西', 3, 6, 'GX'],
-  ['广东', 4, 6, 'GD'],
-  ['福建', 5, 6, 'FJ'],
-  ['海南', 3.5, 7, 'HI'],
-]
+import history from '../data/score-history.json' with { type: 'json' }
+import verified from '../data/verified-scores.json' with { type: 'json' }
+import shanghai from '../data/shanghai-scores.json' with { type: 'json' }
+import extra from '../data/score-additions.json' with { type: 'json' }
+export const archive = { ...history.years, ...scores.years }
+for (const [year, tracks] of Object.entries(verified)) {
+  const regions = archive[year]
+  archive[year] = { ...regions, 山东: { ...regions.山东, tracks } }
+}
+for (const [year, tracks] of Object.entries(shanghai)) {
+  const regions = archive[year]
+  archive[year] = { ...regions, 上海: { ...regions.上海, tracks } }
+}
+export const papers = { ...history.papers, ...scores.papers }
+export const cycles = Object.keys(archive).reverse()
+
+// Only fill gaps. The separate review build can also supply local historical series.
+export function extendArchive(years) {
+  for (const [year, regions] of Object.entries(years || {})) {
+    const target = (archive[year] ??= Object.fromEntries(
+      Object.keys(archive[2024]).map((key) => [
+        key,
+        {
+          max: null,
+          paper: null,
+          mode: null,
+          tracks: { 理科: null, 文科: null },
+        },
+      ]),
+    ))
+    for (const [region, item] of Object.entries(regions)) {
+      const current = target[region]
+      if (!current || (current.max && item.max !== current.max))
+        throw new Error('Unknown scale or region ' + year + region)
+      const tracks = Object.values(current.tracks).some(Boolean)
+        ? { ...current.tracks }
+        : {}
+      for (const [k, v] of Object.entries(item.tracks)) {
+        if (tracks[k])
+          throw new Error('Overlapping score source ' + year + region + k)
+        tracks[k] = v
+      }
+      target[region] = {
+        ...current,
+        ...item,
+        max: item.max,
+        mode: current.mode ?? item.mode,
+        paper: current.paper ?? item.paper,
+        tracks,
+      }
+    }
+  }
+  cycles.splice(0, cycles.length, ...Object.keys(archive).reverse())
+}
+extendArchive(extra)
+export function scoreCoverage() {
+  const rows = [['Year', 'Province', 'Tracks', 'Bands', 'Score sources']]
+  for (const year of cycles)
+    for (const [region, meta] of Object.entries(archive[year])) {
+      const tables = Object.entries(meta.tracks).filter(([, v]) => v)
+      rows.push([
+        year,
+        region,
+        tables.map(([t]) => t).join('|'),
+        tables.reduce((s, [, x]) => s + x.bands.length, 0),
+        [...new Set(tables.map(([, v]) => v.url))].join('|'),
+      ])
+    }
+  return rows
+}
 
 export function bandAt(bands, i) {
   if (!bands?.[i]) return null
@@ -77,23 +111,27 @@ export function compare({ year, region, track, score, metric, samePaper }) {
     reference = group[region]
   return Object.entries(group).map(([key, meta]) => {
     const paper = meta.paper
-    if (metric === 'paper') return { key, value: paper, paper }
+    if (metric === 'paper')
+      return { key, value: paper, paper, reason: paper ? null : 'missing' }
     const bands = meta.tracks[track]?.bands
     const b = lookup(bands, score)
     const reason =
-      meta.max !== reference.max
-        ? 'scale'
-        : samePaper && paper !== reference.paper
-          ? 'paper'
-          : !Object.hasOwn(meta.tracks, track)
-            ? 'track'
-            : !bands
-              ? 'missing'
-              : !b
-                ? 'outside'
-                : b.lo !== score
-                  ? 'grouped'
-                  : null
+      !meta.max || !reference.max
+        ? 'missing'
+        : meta.max !== reference.max
+          ? 'scale'
+          : samePaper &&
+              (!paper || !reference.paper || paper !== reference.paper)
+            ? 'paper'
+            : !Object.hasOwn(meta.tracks, track)
+              ? 'track'
+              : !bands
+                ? 'missing'
+                : !b
+                  ? 'outside'
+                  : b.lo !== score
+                    ? 'grouped'
+                    : null
     return { key, paper, reason, value: reason ? null : b.total }
   })
 }
@@ -135,7 +173,7 @@ export const headings = [
   'Cumulative 累计人数',
   'First 最前位次',
   'Last 最后位次',
-  'Secondary source 二手来源',
+  'Score source 分档来源',
 ]
 export function allScores() {
   const rows = [headings]

@@ -1,0 +1,42 @@
+{
+  "njnu24": {
+    "url": "https://grad.njnu.edu.cn/__local/4/B0/FE/88A96F7BCF599B95EE0F6D15E0C_180478BE_640E2C.pdf",
+    "pdf": "b6fb230cdae0693113ad6aaf7521bbfedf855ddd9ebab6045a2e8721ca81ddfe",
+    "csv": "883fcc7167bf06dc97af723a4a1f76de47871047bb1f7ea941faa7e6bd77cfcd"
+  },
+  "ncepu21": {
+    "url": "https://yjsy.ncepu.edu.cn/docs/2022-05/805812cd058947ee9608e56da729ebe2.pdf",
+    "pdf": "f84274446b689ba8499881b616f55c140d5839b111e039d18f13339fff8f4ee1",
+    "text": "6c6193b141513fd5aa25c3b92d543f061a75d639746cb36e645cfdf49a939509"
+  },
+  "uir22": {
+    "url": "https://www.uir.edu.cn/__local/6/76/13/0AB518E6AB2F9D6897E952C9F1D_F3E03F6E_BCAA8.pdf",
+    "pdf": "d969d5811fe70b45f6191610bea4826757903f11a90119dd97d4021da94889e7",
+    "text": "3d29c32d92f2ce7d21bf842e8606273da3760d2745ec1bcf8dcc890f45e51f77"
+  },
+  "uir23": {
+    "url": "https://www.uir.edu.cn/__local/7/0F/B3/16E060DC53219AD013F82589F5A_F98914B5_175BDD.pdf",
+    "pdf": "08a135e24932d3636c4cb93a1171c9521a0a03e61936908631b5bb26b0ca0725",
+    "text": "5488d40ab64c1ce472f0b76f0df8621ee9d939281e4184e22895aff78892a7f9"
+  },
+  "uir24": {
+    "url": "https://www.uir.edu.cn/__local/C/51/D3/8948F4DFB9F264DBB743EABAFE1_1AD95DDE_1B859F.pdf",
+    "pdf": "7b45e42b5f2985b4a03756b40125d2d367da910ebe9ea42fc32b43782b34ff5a",
+    "text": "7353559aa44612108ef3ab978e58b61e88cbfd005d851496abfef47ef446bc41"
+  },
+  "hainnu22": {
+    "url": "https://yjsc.hainnu.edu.cn/_upload/article/files/9a/78/1447dfa348c99bd3420b0d75972d/ca11835f-7c68-4955-89e2-741c6b584b86.pdf",
+    "pdf": "657ed5302d58518268efd9f1424d5487126cb539fa44b4ab49ebbb3393f7d3d0",
+    "text": "ddd8952e6d03fa4967cee96c3aafd4ba9527833f4ee6e5238ab1d496e928ebce"
+  },
+  "hainnu23": {
+    "url": "https://yjsc.hainnu.edu.cn/_upload/article/files/d0/40/5d4a15b64586a4c8370874eab593/7369a5dd-3719-4ba8-8653-eba5e29f9270.pdf",
+    "pdf": "b935a228c70eb3f804b4791b6d580e14f072be17ee17e7528ac942997ce13449",
+    "text": "ad6231e24b9f4de08bd69b61894923b76faaef3f329e95a63e04249e56072db0"
+  },
+  "xjnu": {
+    "url": "https://www.xjnu.edu.cn/__local/E/3A/2A/A4995739C2809FBC6503ECCCCCF_EE75CB6F_9CA47.pdf?e=.pdf",
+    "pdf": "5612dfa0980686798a698ce8eb69d486ae3932f070486004c20034d6b84510b3",
+    "text": "57f7c98bd3e5e0b505d848ec4d4f22eab003ccf2e21036b469194dd59e5738f4"
+  }
+}

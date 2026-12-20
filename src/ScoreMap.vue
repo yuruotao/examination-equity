@@ -1,19 +1,22 @@
 <script setup>
 import { computed, ref, watch, nextTick } from 'vue'
-import {
-  Download,
-  ChevronDown,
-  MapPin,
-  ArrowUpRight,
-  Info,
-} from 'lucide-vue-next'
+import { Download, ChevronDown, ArrowUpRight, Info } from 'lucide-vue-next'
 import { zh, t } from './i18n'
-import { names, number, years, download, signed, rank } from './analysis'
+import ProvinceMap from './ProvinceMap.vue'
+import {
+  names,
+  sources,
+  number,
+  years,
+  genderYears,
+  download,
+  signed,
+  rank,
+} from './analysis'
 import {
   archive,
   cycles,
   papers,
-  tiles,
   lookup,
   compare,
   bandAt,
@@ -32,12 +35,14 @@ const settings = new URLSearchParams(location.hash.split('?')[1] || '')
 const cycle = ref(
   cycles.includes(settings.get('year')) ? settings.get('year') : cycles[0],
 )
-const layer = ref('score')
+const layer = ref(settings.get('layer') === 'capacity' ? 'academic' : 'score')
 const academic = computed(() => layer.value === 'academic')
 const metric = computed({
   get: () => (academic.value ? props.regional.metric : layer.value),
   set: (m) => {
     if (['capacity', 'gender'].includes(m)) {
+      if (m === 'gender' && !genderYears.includes(props.regional.year))
+        props.regional.year = genderYears[0]
       props.regional.metric = m
       layer.value = 'academic'
     } else layer.value = m
@@ -53,10 +58,27 @@ const year = computed({
 const expanded = ref(false)
 const score = ref(600),
   samePaper = ref(false),
-  hover = ref(''),
   detail = ref(null),
   scroller = ref(null)
 const meta = computed(() => archive[cycle.value][region.value])
+const covered = computed(() =>
+  Object.keys(archive[cycle.value]).filter((k) =>
+    Object.values(archive[cycle.value][k].tracks).some(Boolean),
+  ),
+)
+watch(
+  cycle,
+  (_, previous) => {
+    if (!previous && settings.has('region')) return
+    if (
+      metric.value === 'score' &&
+      !covered.value.includes(region.value) &&
+      covered.value.length
+    )
+      region.value = covered.value[0]
+  },
+  { immediate: true },
+)
 const subjects = computed(() => Object.keys(meta.value.tracks))
 const preferred = ref(
   subjects.value.includes(settings.get('track'))
@@ -85,21 +107,37 @@ const subject = (k) =>
     }[k],
     k,
   )
-const paper = (k) =>
-  k === '混合'
-    ? t('Mixed', '混合卷')
-    : names[k]
-      ? label(k) + t(' paper', '卷')
-      : t('National ' + (k === '甲' ? 'A' : k), '全国' + k + '卷')
+function paper(k) {
+  if (!k) return t('Paper unavailable', '卷型资料暂缺')
+  if (k === '混合' || k === '鲁混') return t('Mixed', '混合卷')
+  if (k === '大纲') return t('National · old syllabus', '全国大纲卷')
+  if (names[k]) return label(k) + t(' paper', '卷')
+  const en = { 甲: 'A', 乙: 'B', 新I: 'New I', 新II: 'New II' }[k] || k
+  return t(
+    'National ' + en,
+    k.startsWith('新') ? '新高考' + k.slice(1) + '卷' : '全国' + k + '卷',
+  )
+}
 const paperKeys = computed(() =>
-  [...new Set(Object.values(archive[cycle.value]).map((m) => m.paper))].sort(
-    (a, b) =>
-      ['I', 'II', '甲', '北京', '天津', '上海', '混合'].indexOf(a) -
-      ['I', 'II', '甲', '北京', '天津', '上海', '混合'].indexOf(b),
-  ),
+  [
+    ...new Set(
+      Object.values(archive[cycle.value])
+        .map((m) => m.paper)
+        .filter(Boolean),
+    ),
+  ].sort(),
 )
 const paperColors = {
-  I: '#166955',
+  III: '#803b69',
+  乙: '#3a7186',
+  新I: '#267381',
+  新II: '#7b5526',
+  大纲: '#213f5e',
+  鲁混: '#526875',
+  江苏: '#734468',
+  广东: '#734468',
+  浙江: '#34485d',
+  I: '#213f5e',
   II: '#445fa0',
   甲: '#975982',
   北京: '#a84a24',
@@ -107,27 +145,36 @@ const paperColors = {
   上海: '#734fb3',
   混合: '#526875',
 }
-const heat = ['#e0f1e8', '#afdfcd', '#75c8ad', '#3e9f85', '#16725f', '#084438']
+const heat = ['#e0e8f1', '#afc6df', '#759dc8', '#3e6d9f', '#234365', '#142538']
 const diverge = [
   '#a64d1f',
   '#dd9a68',
   '#f5d5ad',
-  '#d7ede2',
-  '#74bfa5',
-  '#126552',
+  '#d7e2ed',
+  '#7498bf',
+  '#1f3b58',
 ]
-const colors = computed(() => (metric.value === 'gender' ? diverge : heat))
+const cuts = [0.75, 0.9, 1, 1.1, 1.25]
+const concentrationLabels = [
+  '<0.75',
+  '0.75–<0.9',
+  '0.9–<1',
+  '1–<1.1',
+  '1.1–<1.25',
+  '≥1.25',
+]
+const colors = computed(() => (academic.value ? diverge : heat))
 const modes = computed(() => ({
   score: t('Score heatmap', '分数热力图'),
   paper: t('Exam papers', '试卷类型'),
-  capacity: t('Capacity', '招生规模'),
+  capacity: t('Intake concentration', '招生集中度'),
   gender: t('Gender gap', '性别差距'),
 }))
 const why = computed(() => ({
   scale: t('Different score scale', '满分不同'),
   paper: t('Different paper', '卷型不同'),
   track: t('Different track', '科类不同'),
-  missing: t('Table unavailable', '暂无分档表'),
+  missing: t('No data', '暂无数据'),
   outside: t('Score unavailable', '无此分数档'),
   grouped: t('Grouped scores', '合并分档'),
 }))
@@ -157,6 +204,10 @@ const peers = computed(() =>
       }))
     : [],
 )
+function showAvailable() {
+  region.value = covered.value[0]
+  preferred.value = subjects.value.find((k) => meta.value.tracks[k])
+}
 function savePeers() {
   download(
     [
@@ -209,30 +260,25 @@ const fmt = (v) =>
   metric.value === 'gender'
     ? signed(v)
     : metric.value === 'capacity'
-      ? v.toFixed(1)
+      ? v.toFixed(2) + '×'
       : number(v)
-const showValue = (r, short = false) => {
-  if (r.reason) return short ? '—' : why.value[r.reason]
-  if (metric.value !== 'paper') return fmt(r.value)
-  return short
-    ? names[r.paper]
-      ? t('Local', '自主')
-      : r.paper === '混合'
-        ? t('Mix', '混')
-        : r.paper === '甲'
-          ? t('A', '甲')
-          : r.paper
-    : paper(r.paper)
-}
+const showValue = (r) =>
+  r.reason
+    ? why.value[r.reason]
+    : metric.value === 'paper'
+      ? paper(r.paper)
+      : fmt(r.value)
 const cells = computed(() =>
-  tiles.map(([key, x, y, abbr]) => {
+  Object.keys(names).map((key) => {
     const r = index.value[key]
     const [min, max] = limits.value
     const style = metric.value === 'paper'
     const bin =
-      max === min
-        ? 3
-        : Math.min(5, Math.floor(((r.value - min) * 6) / (max - min)))
+      metric.value === 'capacity'
+        ? cuts.filter((c) => r.value >= c).length
+        : max === min
+          ? 3
+          : Math.min(5, Math.floor(((r.value - min) * 6) / (max - min)))
     const fill = r.reason
       ? 'var(--soft)'
       : style
@@ -240,17 +286,14 @@ const cells = computed(() =>
         : colors.value[bin]
     const ink = r.reason
       ? 'var(--muted)'
-      : style || (metric.value === 'gender' ? bin === 0 || bin === 5 : bin >= 4)
+      : style || (academic.value ? bin === 0 || bin === 5 : bin >= 4)
         ? '#fff'
-        : '#103f36'
+        : '#15273a'
     return {
       key,
-      x: x * 80 + 10,
-      y: y * 54 + 39,
-      abbr,
+      missing: !!r.reason,
       fill,
       ink,
-      value: showValue(r, true),
       title:
         label(key) +
         ' · ' +
@@ -259,14 +302,11 @@ const cells = computed(() =>
     }
   }),
 )
-const selectedInfo = computed(() =>
-  cells.value.find((c) => c.key === (hover.value || region.value)),
-)
 const caption = computed(() => {
   if (metric.value === 'capacity')
     return t(
-      'Undergraduate entrants per 100 regular high school graduates',
-      '每百名普通高中毕业生对应普通本科招生人数',
+      'Undergraduate intake concentration · 1× = equal shares',
+      '普通本科招生集中度 · 1 倍表示两项份额相等',
     )
   if (metric.value === 'gender')
     return t(
@@ -281,12 +321,27 @@ const caption = computed(() => {
     t(' points', ' 分的人数') +
     ' · ' +
     subject(track.value) +
-    ' · ' +
-    meta.value.max +
-    t(' max', ' 分制')
+    (meta.value.max ? ' · ' + meta.value.max + t(' max', ' 分制') : '')
   )
 })
 const paperNote = computed(() => {
+  if (!meta.value.paper)
+    return table.value
+      ? t(
+          'Paper unavailable · ' + meta.value.max + '-point scale',
+          '卷型待核实 · 满分 ' + meta.value.max + ' 分',
+        )
+      : ''
+  if (meta.value.paper === '鲁混')
+    return t(
+      'Local Chinese paper and national papers in other core subjects.',
+      '语文自主命题，其他主科采用全国卷。',
+    )
+  if (+cycle.value <= 2023)
+    return t(
+      'Paper family for core subjects. Other subjects can use different papers.',
+      '仅标示主要科目卷型，其他科目用卷可能不同。',
+    )
   if (meta.value.paper === '混合')
     return t(
       'Chinese II, mathematics, English and science A, humanities on the new curriculum.',
@@ -309,7 +364,7 @@ const curve = computed(() => {
   const values = bands.value
     .map((_, i) => bandAt(bands.value, i))
     .filter((b) => b.lo === b.hi)
-  if (!values.length) return null
+  if (values.length < 2) return null
   const lo = values.at(-1).lo,
     hi = values[0].lo,
     peak = Math.max(...values.map((b) => b.count))
@@ -344,7 +399,8 @@ const entries = computed(
 )
 watch([hit, bands, academic], reveal, { flush: 'post' })
 watch(meta, (m) => {
-  if (score.value > m.max) score.value = m.max
+  if (!m.paper) samePaper.value = false
+  if (m.max && score.value > m.max) score.value = m.max
 })
 function save() {
   download(
@@ -369,7 +425,14 @@ function save() {
           </button>
         </div>
         <select v-model="year" :aria-label="t('Map year', '地图年份')">
-          <option v-for="y in academic ? years : cycles" :key="y">
+          <option
+            v-for="y in metric === 'gender'
+              ? genderYears
+              : academic
+                ? years
+                : cycles"
+            :key="y"
+          >
             {{ y }}
           </option>
         </select>
@@ -380,55 +443,28 @@ function save() {
         <div class="row map-head">
           <strong>{{ caption }}</strong>
           <label v-if="metric === 'score'"
-            ><input type="checkbox" v-model="samePaper" />{{
-              t('Same paper', '仅同卷')
-            }}</label
+            ><input
+              type="checkbox"
+              v-model="samePaper"
+              :disabled="!meta.paper"
+            />{{ t('Same paper', '仅同卷') }}</label
           >
         </div>
-        <div class="map-body">
-          <svg
-            viewBox="0 0 652 456"
-            role="group"
-            :aria-label="caption"
-            class="hexmap"
-            @mouseleave="hover = ''"
-          >
-            <g
-              v-for="c in cells"
-              :key="c.key"
-              :transform="'translate(' + c.x + ' ' + c.y + ')'"
-              tabindex="0"
-              role="button"
-              :aria-label="c.title"
-              :aria-pressed="region === c.key"
-              @mouseenter="hover = c.key"
-              @mouseleave="hover = ''"
-              @focus="hover = c.key"
-              @blur="hover = ''"
-              @click="region = c.key"
-              @keydown.space.prevent="region = c.key"
-              @keydown.enter="region = c.key"
-            >
-              <title>{{ c.title }}</title>
-              <path
-                d="M-3 -34 Q0 -35 3 -34 L34 -20 Q37 -19 37 -16 V16 Q37 19 34 20 L3 34 Q0 35 -3 34 L-34 20 Q-37 19 -37 16 V-16 Q-37 -19 -34 -20Z"
-                :fill="c.fill"
-              />
-              <text text-anchor="middle" :fill="c.ink" y="-3">
-                {{ zh ? c.key : c.abbr }}
-              </text>
-              <text text-anchor="middle" :fill="c.ink" y="15" class="tile-num">
-                {{ c.value }}
-              </text>
-            </g>
-          </svg>
-          <div class="map-tip">
-            <MapPin :size="14" />{{ selectedInfo.title }}
-          </div>
-        </div>
+        <ProvinceMap
+          :cells="cells"
+          :region="region"
+          :caption="caption"
+          @select="region = $event"
+        />
         <div v-if="metric === 'paper'" class="keyline">
           <span v-for="k in paperKeys" :key="k"
             ><i :style="{ background: paperColors[k] }"></i>{{ paper(k) }}</span
+          >
+        </div>
+        <div v-else-if="metric === 'capacity'" class="keyline">
+          <span v-for="(c, i) in colors" :key="c"
+            ><i :style="{ background: c }"></i
+            >{{ concentrationLabels[i] }}×</span
           >
         </div>
         <div v-else class="keyline">
@@ -449,15 +485,25 @@ function save() {
         <p class="footnote">
           {{
             t(
-              'Schematic map. Select a region for details.',
-              '等面积示意图，点击查看详情。',
+              'Simplified boundaries. Select a region for details.',
+              '边界经简化，点击地区查看详情。',
             )
           }}
-          <template v-if="metric === 'score'"
-            ><span class="coverage">{{
-              t('Regions shown ', '着色地区 ') + visible.length + ' / 31'
-            }}</span></template
-          >
+          <span v-if="metric === 'score'" class="coverage">{{
+            t('Tables in ', '收录 ') +
+            covered.length +
+            t(' of 31 regions · ', ' / 31 个地区 · ') +
+            visible.length +
+            t(' match', ' 个符合筛选')
+          }}</span>
+        </p>
+        <p class="footnote" v-if="!academic && +cycle < 2024">
+          {{
+            t(
+              'Partial archive. Coverage varies by year, subject and score. Blank regions have no comparable value.',
+              '历史资料收录不全，各年科类及分数范围不同。空白表示暂无可比数据。',
+            )
+          }}
         </p>
       </div>
       <div class="profile">
@@ -487,14 +533,23 @@ function save() {
             {{ fmt(current.value)
             }}{{ metric === 'gender' ? t(' pp', ' 个百分点') : '' }}
           </div>
-          <p>{{ caption }}</p>
+          <p>
+            {{
+              metric === 'capacity'
+                ? t(
+                    'Share of intake ÷ share of graduates',
+                    '招生份额 ÷ 毕业生份额',
+                  )
+                : caption
+            }}
+          </p>
           <dl class="numbers">
             <div>
               <dt>
                 {{
                   metric === 'gender'
-                    ? t('Female undergraduates', '本科女生')
-                    : t('Undergraduate entrants', '本科招生人数')
+                    ? t('Female undergraduates', '普通本科女生')
+                    : t('Undergraduate entrants', '本地高校本科招生')
                 }}
               </dt>
               <dd>{{ number(current.count) }}</dd>
@@ -503,8 +558,8 @@ function save() {
               <dt>
                 {{
                   metric === 'gender'
-                    ? t('All undergraduates', '本科在校生')
-                    : t('High school graduates', '高中毕业生')
+                    ? t('All undergraduates', '普通本科在校生')
+                    : t('High school graduates', '本地普通高中毕业生')
                 }}
               </dt>
               <dd>{{ number(current.denominator) }}</dd>
@@ -513,36 +568,79 @@ function save() {
               <dt>
                 {{
                   metric === 'gender'
-                    ? t('Female share in high school', '高中女生占比')
-                    : t('National ratio', '全国比值')
+                    ? t('Female share in college', '普通本科女生占比')
+                    : t('Share of national intake', '占全国本科招生')
                 }}
               </dt>
               <dd>
-                {{ current.base.toFixed(2)
-                }}{{ metric === 'gender' ? '%' : '' }}
+                {{
+                  (metric === 'gender'
+                    ? current.rate
+                    : current.entrantShare
+                  ).toFixed(3)
+                }}%
               </dd>
             </div>
             <div>
-              <dt>{{ t('Difference', '差值') }}</dt>
-              <dd>{{ signed(current.gap, 2) }}</dd>
+              <dt>
+                {{
+                  metric === 'gender'
+                    ? t('Female share in high school', '高中女生占比')
+                    : t('Share of national graduates', '占全国高中毕业生')
+                }}
+              </dt>
+              <dd>
+                {{
+                  (metric === 'gender'
+                    ? current.base
+                    : current.graduateShare
+                  ).toFixed(3)
+                }}%
+              </dd>
             </div>
           </dl>
-          <p>
+          <p v-if="metric === 'capacity'">
             {{
               t(
-                'Figures follow school location. The rankings below use the same year and region.',
-                '按学校所在地统计。下方排名已同步所选年份和地区。',
+                'Students can leave the region for college. Local universities can admit students from other regions and earlier graduating classes. The two totals cannot tell us how many local candidates were admitted or how many students moved.',
+                '本地毕业生可以去外省读大学，本地高校也招收外省及往届学生。两项数据均按学校所在地统计，无法据此推算本地考生录取率或学生净流入。',
               )
             }}
           </p>
+          <p v-else>
+            {{
+              t(
+                'This compares students enrolled at each stage. The groups are from different cohorts.',
+                '这里比较两个学段的在校生，涉及不同届学生。',
+              )
+            }}
+          </p>
+          <div class="row source-line references">
+            <a
+              :href="sources.regional[year].ug"
+              target="_blank"
+              rel="noreferrer"
+              >{{ t('Undergraduate data', '本科统计') }}
+              <ArrowUpRight :size="13"
+            /></a>
+            <a
+              :href="sources.regional[year].hs"
+              target="_blank"
+              rel="noreferrer"
+              >{{ t('High school data', '高中统计') }} <ArrowUpRight :size="13"
+            /></a>
+          </div>
           <button class="btn explore" @click="metric = 'score'">
             {{ t('Explore score bands', '查看一分一档') }} · {{ cycle }}
             <ArrowUpRight :size="15" />
           </button>
         </template>
         <template v-else>
-          <div class="paper-meta">
-            <a :href="papers[cycle]" target="_blank" rel="noreferrer"
+          <div v-if="meta.paper" class="paper-meta">
+            <a
+              :href="meta.paperUrl || papers[cycle]"
+              target="_blank"
+              rel="noreferrer"
               >{{ paper(meta.paper) }} <ArrowUpRight :size="14"
             /></a>
             ·
@@ -634,11 +732,8 @@ function save() {
             </div>
             <div v-if="curve" class="distribution">
               <div class="row">
-                <strong>{{
-                  t('Candidates per point', '逐分人数')
-                }}</strong><span>{{
-                  t('Single scores only', '仅单分档')
-                }}</span>
+                <strong>{{ t('Candidates per point', '逐分人数') }}</strong
+                ><span>{{ t('Single scores only', '仅单分档') }}</span>
               </div>
               <svg
                 class="bars"
@@ -657,7 +752,8 @@ function save() {
                 />
               </svg>
               <div class="row">
-                <span>{{ curve.lo }}</span><span>{{ curve.hi }}</span>
+                <span>{{ curve.lo }}</span
+                ><span>{{ curve.hi }}</span>
               </div>
             </div>
             <p class="footnote scope">
@@ -667,15 +763,94 @@ function save() {
               {{ t('points', '分') }} · {{ number(bands.at(-1)[2]) }}
               {{ t('candidates in listed bands', '人（仅含表内分档）') }}
             </p>
+            <p v-if="bands[0][0] === 601 && +cycle <= 2020" class="footnote">
+              {{
+                t(
+                  'Historical subset. Scores above 600 are combined here.',
+                  '历史数据仅保留部分分档，601 分及以上合并展示。',
+                )
+              }}
+            </p>
+            <p
+              v-if="
+                !table.secondary &&
+                !table.url.startsWith('https://www.sdzk.cn/') &&
+                +cycle >= 2017 &&
+                +cycle <= 2020 &&
+                bands[0][0] !== 601 &&
+                subjects.length > 1
+              "
+              class="footnote"
+            >
+              {{
+                t(
+                  'The source omitted subject labels. The subject shown is inferred from table order and needs confirmation.',
+                  '原始汇编缺少科类标题，此处根据表格顺序推定，尚待核实。',
+                )
+              }}
+            </p>
+            <p
+              v-if="
+                table.url.startsWith('https://www.sdzk.cn/') ||
+                table.url.startsWith('https://www.shmeea.edu.cn/')
+              "
+              class="footnote"
+            >
+              {{
+                t(
+                  'The top band combines all scores from ' +
+                    bands[0][0] +
+                    ' upwards. Scores below ' +
+                    bands.at(-1)[0] +
+                    ' are outside the published range.',
+                  bands[0][0] +
+                    ' 分及以上合为一档。' +
+                    bands.at(-1)[0] +
+                    ' 分以下未公布，不按零人计算。',
+                )
+              }}
+            </p>
+            <p v-if="table.secondary" class="notice">
+              {{
+                t(
+                  'Private archive · secondary compilation. ',
+                  '本地核查 · 二次汇编。',
+                )
+              }}
+              {{
+                table.checked
+                  ? t(
+                      'Cumulative counts agree at ' +
+                        number(table.checked) +
+                        ' shared thresholds.',
+                      '与另一来源重合的 ' +
+                        number(table.checked) +
+                        ' 个分数线累计人数一致。',
+                    )
+                  : t(
+                      'Single source. Counts passed arithmetic checks only.',
+                      '单一来源，仅通过分档及累计数校验。',
+                    )
+              }}
+              {{ t('Unlisted scores are unknown.', '未列分数按缺失处理。') }}
+            </p>
+            <p v-if="table.excludesBonus" class="notice">
+              {{
+                t(
+                  'The distribution excludes policy bonus points.',
+                  '原表不含各项政策性加分。',
+                )
+              }}
+            </p>
             <div class="row source-line">
               <a target="_blank" rel="noreferrer" :href="table.url"
-                >{{ t('Secondary source', '二手来源') }} ·
+                >{{ t('Score source', '分档来源') }} ·
                 {{
-                  table.url.includes('huggingface')
-                    ? 'Gaokao Compass'
-                    : region === '新疆'
-                      ? 'aisou.yydl.com'
-                      : '高三网'
+                  table.secondary
+                    ? 'Gaokao-score-distribution'
+                    : table.url.includes('huggingface')
+                      ? 'Gaokao Compass'
+                      : table.url.split('/')[2]
                 }}
                 <ArrowUpRight :size="13"
               /></a>
@@ -696,11 +871,18 @@ function save() {
             <p>
               {{
                 t(
-                  'No verified distribution for this region and year. You can still compare papers and education statistics.',
-                  '此地区本年度暂无可核实的分数分布，仍可比较卷型与教育统计。',
+                  'Choose a different year or a region with a score table.',
+                  '请选择其他年份或有分档表的地区。',
                 )
               }}
             </p>
+            <button
+              v-if="covered.length"
+              class="btn explore"
+              @click="showAvailable"
+            >
+              {{ t('Show ', '查看') + label(covered[0]) }}
+            </button>
           </div>
         </template>
       </div>
@@ -816,6 +998,10 @@ function save() {
   </section>
 </template>
 <style scoped>
+.references {
+  flex-wrap: wrap;
+  gap: 8px;
+}
 .atlas {
   margin: 0 0 20px;
   padding-bottom: 16px;
@@ -848,7 +1034,7 @@ function save() {
 .switches [aria-pressed='true'] {
   color: var(--green);
   background: var(--paper);
-  box-shadow: 0 1px 4px #092b2317;
+  box-shadow: 0 1px 4px #0e1a2617;
 }
 .atlas-grid {
   display: grid;
@@ -871,7 +1057,6 @@ function save() {
   flex-wrap: wrap;
 }
 .map-head label,
-.map-tip,
 .keyline,
 .keyline span,
 .paper-meta,
@@ -892,60 +1077,6 @@ function save() {
   cursor: pointer;
   margin: 0;
 }
-.map-body {
-  position: relative;
-  flex: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin: 6px 0;
-}
-.hexmap {
-  display: block;
-  width: 100%;
-  max-width: 605px;
-}
-.hexmap g {
-  cursor: pointer;
-  outline: none;
-}
-.hexmap path {
-  stroke: var(--line);
-  stroke-width: 0.65;
-  transition:
-    fill 0.15s,
-    stroke 0.1s;
-}
-.hexmap g:hover path,
-.hexmap g:focus-visible path {
-  stroke: var(--blue);
-  stroke-width: 2.8;
-}
-.hexmap g[aria-pressed='true'] path {
-  stroke: var(--orange);
-  stroke-width: 3.5;
-}
-.hexmap text {
-  pointer-events: none;
-  font-weight: 750;
-  font-size: 15.5px;
-}
-.hexmap .tile-num {
-  font-size: 14px;
-  font-weight: 550;
-  letter-spacing: -0.4px;
-  font-variant-numeric: tabular-nums;
-}
-.map-tip {
-  position: absolute;
-  left: 0;
-  bottom: 3px;
-  max-width: 35%;
-  font-size: 13px;
-  font-weight: 600;
-  pointer-events: none;
-}
-.map-tip svg,
 .paper-meta a,
 .source-line button,
 .source-line a,
@@ -1189,10 +1320,6 @@ dd {
   .area-title .switches button {
     padding-inline: 7px;
   }
-  .map-tip {
-    max-width: 42%;
-    font-size: 12px;
-  }
 }
 @media (max-width: 860px) {
   .atlas-grid {
@@ -1242,22 +1369,6 @@ dd {
   .area-title select {
     font-size: 15px;
     max-width: 100%;
-  }
-  .hexmap text {
-    font-size: 20px;
-  }
-  .hexmap .tile-num {
-    font-size: 17px;
-    letter-spacing: -0.7px;
-  }
-  .map-body {
-    display: block;
-  }
-  .map-tip {
-    position: static;
-    max-width: none;
-    justify-content: center;
-    margin: 5px auto;
   }
   .keyline {
     gap: 4px 6px;

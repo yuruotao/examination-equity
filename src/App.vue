@@ -7,7 +7,6 @@ import {
   BookOpen,
   Download,
   ArrowUpRight,
-  ArrowDownRight,
   Users,
   MessageSquareText,
   ExternalLink,
@@ -17,7 +16,7 @@ import {
   ArrowLeft,
   Database,
 } from 'lucide-vue-next'
-import { zh, t, labels, titles, get, set, measure, scale } from './i18n'
+import { zh, t, labels, titles, get, set, measure } from './i18n'
 import {
   data,
   exams,
@@ -26,23 +25,248 @@ import {
   download,
   number,
   signed,
-  analyze,
   years,
 } from './analysis'
+import Opportunity from './Opportunity.vue'
+import SchoolExplorer from './SchoolExplorer.vue'
+import AccessHistory from './AccessHistory.vue'
+import {
+  availableYears,
+  initialSettings,
+  annualExports,
+  origin,
+} from './allocations'
+import { datasets, links as intakeLinks } from './opportunity.js'
+import review from 'virtual:exam-review'
+import ReviewHistory from './ReviewHistory.vue'
+import ReviewCatalogue from './ReviewCatalogue.vue'
 import ScoreMap from './ScoreMap.vue'
-import { allScores, papers } from './scores'
+import { allScores, papers, extendArchive, cycles as mapYears } from './scores'
+import DisciplineEquity from './DisciplineEquity.vue'
+import { disciplineCsv } from './disciplines'
+import RegionalEquity from './RegionalEquity.vue'
+import GraduateProgrammes from './GraduateProgrammes.vue'
+import { researchDownloads } from './research'
+import './research.css'
 import Rank from './Rank.vue'
+import LocalService from './LocalService.vue'
 import Trend from './Trend.vue'
-import Art from './Art.vue'
+import LatestEquity from './LatestEquity.vue'
+import MajorScores from './MajorScores.vue'
 const repo = 'https://github.com/yuruotao/examination-equity'
 const route = ref(location.hash)
 const regional = ref(null)
+if (review?.extra) extendArchive(review.extra)
+const collegeView = ref('equity')
+const schoolView = ref('cutoffs')
+const accessSettings = ref(initialSettings())
+const historical = ref(true)
+const view = ref('geography')
+const panels = computed(() => ({
+  graduate: {
+    geography: t('By province', '省际比较'),
+    programmes: t('Outcomes', '院校报录'),
+    ...(review ? { catalogue: t('Catalogue', '招生目录') } : {}),
+    fields: t('Disciplines', '学科'),
+    retests: t('Written & retest scores', '初试与复试'),
+    national: t('National trends', '全国趋势'),
+  },
+  civil: {
+    geography: t('National exam · regions', '国考地区'),
+    local: t('Provincial exams', '省考招录'),
+    national: t('National trends', '国考趋势'),
+  },
+}))
+function schoolMap() {
+  historical.value = true
+  collegeView.value = 'equity'
+  window.scrollTo(0, 0)
+}
+function seeSchools(subpage) {
+  schoolView.value = subpage
+  collegeView.value = 'schools'
+  window.scrollTo(0, 0)
+}
+const collegeTabs = computed(() => ({
+  equity: t('By province', '省际比较'),
+  schools: t('Universities', '院校查询'),
+  atlas: t('Scores & papers', '一分一档'),
+  ...(review ? { history: t('Archive', '往年分数') } : {}),
+  national: t('National trends', '全国趋势'),
+}))
+const newDownloads = computed(() => [
+  [
+    'graduate-major-scores',
+    t('Written and retest scores by programme', '分专业初试与复试统计'),
+  ],
+  [
+    'disciplines',
+    t(
+      'Undergraduate and postgraduate disciplines',
+      '全国分学科本科与研究生统计',
+    ),
+  ],
+  [
+    'graduate-regions',
+    t('Postgraduate training by province', '各省研究生培养统计'),
+  ],
+  [
+    'graduate-programmes',
+    t('Graduate programmes and admission routes', '硕士分专业报考与录取渠道'),
+  ],
+  [
+    'graduate-pku-plans',
+    t('PKU planned recommendations', '北大计划及拟推免名额'),
+  ],
+  [
+    'graduate-pku-indices',
+    t('PKU recommendation indices', '北大拟推免差异指数'),
+  ],
+  [
+    'civil-provinces',
+    t('Recruitment and requirements by province', '国考分省招录与报考条件'),
+  ],
+  [
+    'civil-cities',
+    t('Recruitment and requirements by city', '国考分市招录与报考条件'),
+  ],
+  [
+    'civil-shandong',
+    t('Shandong · lists and workplaces', '山东省考 · 职位表及工作地点'),
+  ],
+  [
+    'civil-shandong-indices',
+    t('Shandong · eligibility indices', '山东省考 · 资格条件差异指数'),
+  ],
+  ['civil-local', t('Provincial exams by agency', '省考分单位招录计划')],
+  [
+    'civil-districts',
+    t('Explicit district and county workplaces', '国考明确到区县的工作地点'),
+  ],
+  [
+    'programme-checks',
+    t('School and programme count checks', '院校与专业人数核对'),
+  ],
+  [
+    'programme-sources',
+    t('Programme coverage and sources', '专业数据覆盖与来源'),
+  ],
+  [
+    'province-filings-2007-2026',
+    t('2007–26 · Provincial filing records', '2007–2026 · 各省投档资料'),
+  ],
+  [
+    'university-reports-2013-2023',
+    t('2013–23 · University reports', '2013–2023 · 院校公开报告'),
+  ],
+  [
+    'additional-university-labels',
+    t('Additional institutions and campuses', '其他院校及校区'),
+  ],
+  [
+    'shaanxi-first-batch-2018-2024',
+    t('2018–24 · Shaanxi first-batch tables', '2018–2024 · 陕西本科一批表'),
+  ],
+  [
+    'province-school-2010-2025',
+    t(
+      '2010–25 · Province × school, all 112 entries',
+      '2010–2025 · 全部 112 校分省明细',
+    ),
+  ],
+  [
+    'university-indices',
+    t(
+      '2010–25 · Inequality by university and year',
+      '2010–2025 · 逐校逐年不平等指标',
+    ),
+  ],
+  [
+    'allocation-indices',
+    t('2010–25 · Annual provincial equity indices', '2010–2025 · 省际公平指标'),
+  ],
+  [
+    'allocation-coverage',
+    t(
+      '2010–25 · Coverage, omissions and sources',
+      '2010–2025 · 覆盖范围与来源',
+    ),
+  ],
+  [
+    'equity',
+    t('Provincial equity indicators & benchmarks', '省际公平指标与参照值'),
+  ],
+  [
+    'plans-2023',
+    t(
+      '2023 · Project 985 plans, 32 universities',
+      '2023 年 · 32 所 985 高校分省计划',
+    ),
+  ],
+  [
+    'study-2024',
+    t('2024 · Admission estimates from research', '2024 年 · 研究文献录取估计'),
+  ],
+  [
+    'intakes-2024',
+    t(
+      '2024 · Plans and admissions, four institutions',
+      '2024 年 · 四所院校计划与录取',
+    ),
+  ],
+  [
+    'shaanxi-2024',
+    t(
+      '2024 · Shaanxi first batch, plans and files',
+      '2024 年 · 陕西本科一批计划与投档',
+    ),
+  ],
+])
 watchEffect(() => {
   const params = new URLSearchParams(route.value.split('?')[1] || '')
+  schoolView.value = params.get('lookup') === 'series' ? 'series' : 'cutoffs'
+  const slug = route.value.split('?')[0].slice(2)
+  const keys =
+    slug === 'civil'
+      ? ['local', 'national']
+      : [
+          'programmes',
+          'fields',
+          'retests',
+          'national',
+          ...(review ? ['catalogue'] : []),
+        ]
+  view.value = keys.includes(params.get('view'))
+    ? params.get('view')
+    : 'geography'
+  historical.value = true
+  accessSettings.value = initialSettings()
+  const cycle = params.get('cycle')
+  if (availableYears('plans').includes(cycle))
+    Object.assign(accessSettings.value, {
+      year: cycle,
+      excludeSimulation: true,
+    })
   const region = params.get('region')
   const year = params.get('year')
+  collegeView.value =
+    review && params.get('view') === 'history'
+      ? 'history'
+      : params.get('view') === 'national'
+        ? 'national'
+        : params.get('view') === 'schools'
+          ? 'schools'
+          : year || params.has('layer') || params.get('view') === 'atlas'
+            ? 'atlas'
+            : 'equity'
   regional.value = {
-    region: Object.hasOwn(data.regional[years[0]], region) ? region : '江苏',
+    region: Object.hasOwn(data.regional[years[0]], region)
+      ? region
+      : params.has('year') ||
+          params.has('layer') ||
+          params.get('view') === 'atlas'
+        ? '江苏'
+        : '山东',
     year: years.includes(year) ? year : years[0],
     metric: 'capacity',
   }
@@ -55,6 +279,18 @@ const page = computed(
   () => exams.find((k) => route.value.split('?')[0] === '#/' + k) || 'overview',
 )
 const home = computed(() => page.value === 'overview')
+const isNational = computed(
+  () =>
+    !home.value &&
+    (page.value === 'college' ? collegeView.value : view.value) === 'national',
+)
+function relevant([key]) {
+  if (home.value || key === 'national') return true
+  if (key.startsWith('civil-')) return page.value === 'civil'
+  if (['legacy', 'disciplines'].includes(key) || key.startsWith('graduate-'))
+    return page.value === 'graduate'
+  return page.value === 'college'
+}
 const dark = ref(
   get('theme')
     ? get('theme') === 'dark'
@@ -75,23 +311,18 @@ watchEffect(() => {
   set('lang', zh.value ? 'zh' : 'en')
   set('theme', dark.value ? 'dark' : 'light')
 })
-const cards = exams.map((k) => {
-  const year = Object.keys(data[k]).at(-1),
-    n = data[k][year]
-  return { k, year, n, change: 100 * (n / data[k][year - 1] - 1) }
-})
 const desc = computed(() => ({
   college: t(
-    'Explore Gaokao scores, exam papers and access to undergraduate education by region.',
-    '对比各地高考一分一档、试卷类型、本科招生规模与女性代表性。',
+    'How are university places distributed across candidate provinces?',
+    '各省生源获得的招生名额，与当地学生规模是否相称？',
   ),
   graduate: t(
-    'Compare master’s intake across regions and examine the role of written and retest scores.',
-    '比较各地区硕士招生规模，探索初试与复试成绩和录取结果的关系。',
+    'Explore where students study and how admissions vary by programme.',
+    '研究生在哪里就读？不同院校和专业的报录情况有何差异？',
   ),
   civil: t(
-    'Compare national recruitment, competition and eligibility for recent graduates.',
-    '比较国考招录计划、岗位竞争与应届毕业生报考机会。',
+    'Compare national exam workplaces or explore provincial recruitment by agency.',
+    '按工作地点比较国考名额，或按招录单位查看省考计划和学历条件。',
   ),
 }))
 const modeTitle = computed(() => ({
@@ -112,7 +343,11 @@ onMounted(async () => {
       sessionStorage.setItem('ee.seen', '1')
       set('visits', String(++localVisits.value))
     }
-    if (endpoint && location.origin === 'https://yuruotao.github.io') {
+    if (
+      !review &&
+      endpoint &&
+      location.origin === 'https://yuruotao.github.io'
+    ) {
       const res = await fetch(endpoint, {
         method: first ? 'POST' : 'GET',
         credentials: 'omit',
@@ -125,6 +360,13 @@ onMounted(async () => {
   } catch {}
 })
 function exportData(kind) {
+  if (kind === 'disciplines') return download(disciplineCsv(), kind)
+  if (Object.hasOwn(researchDownloads, kind))
+    return download(researchDownloads[kind](), kind)
+  if (Object.hasOwn(annualExports, kind))
+    return download(annualExports[kind](), 'gaokao-' + kind)
+  if (Object.hasOwn(datasets, kind))
+    return download(datasets[kind](), 'gaokao-' + kind)
   if (kind === 'scores') return download(allScores(), 'gaokao-scores')
   const rows = []
   if (kind === 'national') {
@@ -165,7 +407,14 @@ function exportData(kind) {
     for (const [y, regions] of Object.entries(data.regional))
       for (const [key, r] of Object.entries(regions)) {
         const s = sources.regional[y]
-        rows.push([y, key, ...Object.values(r), s.hs, s.ug, s.pg])
+        rows.push([
+          y,
+          key,
+          ...Object.keys(data.regional[years[0]]['北京']).map((k) => r[k]),
+          s.hs,
+          s.ug,
+          s.pg,
+        ])
       }
   } else {
     rows.push(Object.keys(legacy[0]), ...legacy.map((r) => Object.values(r)))
@@ -186,27 +435,22 @@ const sourceTitles = computed(() => ({
   plans: t('Recruitment plans', '国考招录计划'),
   regional: t('Ministry of Education by region', '教育部分地区统计'),
 }))
-const example = computed(() => analyze('college', years[0]).national.toFixed(2))
+
 const archiveChoice = ref('')
 </script>
 <template>
   <header>
     <div class="shell navbar">
-      <a class="brand" href="#/"
-        ><svg width="37" height="37" viewBox="0 0 38 38" aria-hidden="true">
-          <path
-            fill="currentColor"
-            d="M1 7l7 3v17l10 4v5L1 29zm36 0-7 3v17l-10 4v5l17-7zM11 4l7 3v21l-7-3zm16-3-7 3v24l7-3z"
-          /></svg
-        >{{ t('Examination Equity', '考试公平观察') }}</a
-      >
+      <a class="brand" href="#/">{{
+        t('Examination Equity', '考试公平观察')
+      }}</a>
       <nav>
         <a
           v-for="(name, k) in labels"
           :key="k"
           :href="k === 'overview' ? '#/' : '#/' + k"
           :aria-current="page === k ? 'page' : null"
-          >{{ name }}</a
+          >{{ k === 'civil' ? t('Civil service', '公考') : name }}</a
         >
       </nav>
       <div class="tools">
@@ -230,7 +474,7 @@ const archiveChoice = ref('')
     <div class="heading">
       <div>
         <h1 v-if="home">
-          {{ t('Examination equity in China', '中国考试公平观察') }}
+          {{ t('Latest equity indicators', '最新考试公平指标') }}
         </h1>
         <h1 v-else>
           {{ titles[page]
@@ -240,8 +484,8 @@ const archiveChoice = ref('')
           {{
             home
               ? t(
-                  'Compare participation, access and representation across three national exams.',
-                  '比较高考、考研与国考的参与规模、机会分布和群体代表性。',
+                  'Select an exam to compare provincial shares of places with their reference populations.',
+                  '选择考试，查看各地名额与参照人口的分布。每项指标采用可比的最新年份。',
                 )
               : desc[page]
           }}
@@ -256,105 +500,205 @@ const archiveChoice = ref('')
         </button>
       </div>
     </div>
-    <div class="cards" v-if="home">
-      <a
-        v-for="c in cards"
-        :key="c.k"
-        :href="'#/' + c.k"
-        :class="['panel', 'examcard', c.k]"
-      >
-        <div class="cardtitle">
-          <i></i>{{ titles[c.k] }}<ArrowUpRight class="corner" :size="20" />
+    <LatestEquity v-if="home" />
+    <nav
+      v-if="home && review"
+      class="research-nav"
+      :aria-label="t('Private review', '本地核查')"
+    >
+      <b>{{ t('Private review', '本地核查') }}</b>
+      <a href="#/college?view=history">{{
+        t('Historical scores', '历年分数')
+      }}</a>
+      <a href="#/graduate?view=catalogue">{{
+        t('Graduate catalogue', '考研招生目录')
+      }}</a>
+      <a href="#/graduate?view=programmes">{{
+        t('Outcomes and PKU plans', '报录与北大推免计划')
+      }}</a>
+      <a href="#/civil?view=local&region=湖南">{{
+        t('Provincial recruitment', '各地省考')
+      }}</a>
+      <a href="#/civil?view=local&region=山东">{{
+        t('Shandong recruitment', '山东省考')
+      }}</a>
+    </nav>
+    <template v-if="page === 'graduate' || page === 'civil'">
+      <nav class="college-nav" :aria-label="t('Analysis', '分析主题')">
+        <button
+          v-for="(label, id) in panels[page]"
+          :key="id"
+          :aria-pressed="view === id"
+          @click="view = id"
+        >
+          {{ label }}
+        </button>
+      </nav>
+      <KeepAlive :key="page">
+        <RegionalEquity v-if="view === 'geography'" :exam="page" :key="page" />
+        <GraduateProgrammes
+          v-else-if="page === 'graduate' && view === 'programmes'"
+        />
+        <ReviewCatalogue
+          v-else-if="review && page === 'graduate' && view === 'catalogue'"
+        />
+        <DisciplineEquity
+          v-else-if="page === 'graduate' && view === 'fields'"
+        />
+        <LocalService
+          :key="route"
+          v-else-if="page === 'civil' && view === 'local'"
+        />
+      </KeepAlive>
+    </template>
+    <template v-if="page === 'college'">
+      <div class="college-nav">
+        <button
+          v-for="(label, id) in collegeTabs"
+          :key="id"
+          :aria-pressed="collegeView === id"
+          @click="collegeView = id"
+        >
+          {{ label }}
+        </button>
+      </div>
+      <KeepAlive>
+        <AccessHistory
+          @other="historical = false"
+          v-if="collegeView === 'equity' && historical"
+          :settings="accessSettings"
+          v-model:region="regional.region"
+          @inspect="seeSchools('series')"
+        />
+        <div v-else-if="collegeView === 'equity'">
+          <button
+            class="btn"
+            style="margin-bottom: 1rem"
+            @click="historical = true"
+          >
+            ← {{ t('Back to 985 / 211', '返回 985 / 211') }}
+          </button>
+          <Opportunity v-model:region="regional.region" @schools="seeSchools" />
         </div>
-        <div class="num">{{ scale(c.n) }}</div>
-        <div class="sourceyear">{{ c.year }} · {{ measure(c.k) }}</div>
-        <div class="delta">
-          <strong
-            ><component
-              :is="c.change < 0 ? ArrowDownRight : ArrowUpRight"
-              :size="15"
-            />{{ Math.abs(c.change).toFixed(1) }}%</strong
-          >{{ t('vs. ', '较 ') + (+c.year - 1) + t('', ' 年') }}
-        </div>
-        <Art class="art" :exam="c.k" />
-      </a>
-    </div>
-    <ScoreMap v-if="page === 'college'" :regional="regional" />
-    <div class="panels">
-      <Trend :exam="home ? undefined : page" />
+        <SchoolExplorer
+          :settings="accessSettings"
+          @openSchool="schoolMap"
+          v-model:lookup="schoolView"
+          v-else-if="collegeView === 'schools'"
+          v-model:region="regional.region"
+        />
+        <ReviewHistory v-else-if="review && collegeView === 'history'" />
+        <ScoreMap v-else-if="collegeView === 'atlas'" :regional="regional" />
+      </KeepAlive>
+    </template>
+    <details v-if="home" class="historical">
+      <summary>
+        {{ t('National trends and historical rankings', '全国趋势与历年排名') }}
+      </summary>
+      <div class="panels"><Trend /><Rank /></div>
+    </details>
+    <div v-if="isNational" id="national" class="panels">
+      <Trend :key="page + '-trend'" :exam="page" />
       <Rank
+        :key="page"
         :regional="page === 'college' ? regional : undefined"
-        :exam="home ? undefined : page"
+        :exam="page"
       />
     </div>
-    <section v-if="page === 'graduate'" class="panel full">
-      <div class="row controls">
-        <h2>{{ t('Written scores and retests', '初试与复试') }}</h2>
-        <select
-          v-model="archiveChoice"
-          :aria-label="t('Sample year', '样本年份')"
-        >
-          <option value="">{{ t('All samples', '全部样本') }}</option>
-          <option
-            v-for="y in [...new Set(legacy.map((r) => r.year))].sort()"
-            :key="y"
-          >
-            {{ y }}
-          </option>
-        </select>
-      </div>
-      <p>
-        {{
-          t(
-            'The original study covers selected programs. A positive correlation means higher scores tended to accompany admission. Only three samples support a paired comparison. An em dash marks insufficient retest coverage.',
-            '原研究仅覆盖部分专业样本。相关系数为正表示得分越高者往往越可能被录取。仅三个样本支持配对比较，破折号表示复试数据不足。',
-          )
-        }}
-      </p>
-      <div class="scroll">
-        <table>
-          <thead>
-            <tr>
-              <th>{{ t('Sample', '样本') }}</th>
-              <th>{{ t('Year', '年份') }}</th>
-              <th>{{ t('Records', '样本量') }}</th>
-              <th>{{ t('Admitted', '录取') }}</th>
-              <th>{{ t('Written r', '初试 r') }}</th>
-              <th>{{ t('Paired n', '配对数') }}</th>
-              <th>{{ t('Paired written r', '配对初试 r') }}</th>
-              <th>{{ t('Paired retest r', '配对复试 r') }}</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr
-              v-for="r in legacy.filter(
-                (v) => !archiveChoice || v.year === archiveChoice,
-              )"
-              :key="r.en + r.year"
+    <template v-if="page === 'graduate' && view === 'retests'">
+      <MajorScores />
+      <details class="historical">
+        <summary>
+          {{
+            t('Original study · pooled school samples', '原研究 · 院校汇总样本')
+          }}
+        </summary>
+        <section id="retests" class="panel full">
+          <div class="row controls">
+            <h2>{{ t('Written scores and retests', '初试与复试') }}</h2>
+            <select
+              v-model="archiveChoice"
+              :aria-label="t('Sample year', '样本年份')"
             >
-              <td>{{ zh ? r.zh : r.en }}</td>
-              <td>{{ r.year }}</td>
-              <td>{{ r.n }}</td>
-              <td>{{ r.admitted }}</td>
-              <td>{{ r.written }}</td>
-              <td>{{ r.pairedN ?? '—' }}</td>
-              <td>{{ r.pairedWritten ?? '—' }}</td>
-              <td>{{ r.retest ?? '—' }}</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="caption">
+              <option value="">{{ t('All samples', '全部样本') }}</option>
+              <option
+                v-for="y in [...new Set(legacy.map((r) => r.year))].sort()"
+                :key="y"
+              >
+                {{ y }}
+              </option>
+            </select>
+          </div>
+          <p>
+            {{
+              t(
+                'The original study covers selected programs. A positive correlation means higher scores tended to accompany admission. Only three samples support a paired comparison. An em dash marks insufficient retest coverage.',
+                '原研究仅覆盖部分专业样本。相关系数为正表示得分越高者往往越可能被录取。仅三个样本支持配对比较，破折号表示复试数据不足。',
+              )
+            }}
+          </p>
+          <div class="scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>{{ t('Sample', '样本') }}</th>
+                  <th>{{ t('Year', '年份') }}</th>
+                  <th>{{ t('Records', '样本量') }}</th>
+                  <th>{{ t('Admitted', '录取') }}</th>
+                  <th>{{ t('Written r', '初试 r') }}</th>
+                  <th>{{ t('Paired n', '配对数') }}</th>
+                  <th>{{ t('Paired written r', '配对初试 r') }}</th>
+                  <th>{{ t('Paired retest r', '配对复试 r') }}</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr
+                  v-for="r in legacy.filter(
+                    (v) => !archiveChoice || v.year === archiveChoice,
+                  )"
+                  :key="r.en + r.year"
+                >
+                  <td>{{ zh ? r.zh : r.en }}</td>
+                  <td>{{ r.year }}</td>
+                  <td>{{ r.n }}</td>
+                  <td>{{ r.admitted }}</td>
+                  <td>{{ r.written }}</td>
+                  <td>{{ r.pairedN ?? '—' }}</td>
+                  <td>{{ r.pairedWritten ?? '—' }}</td>
+                  <td>{{ r.retest ?? '—' }}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="caption">
+            {{
+              t(
+                'Compare the final two columns on the same applicants. No institution-wide conclusion or inference about educational background is possible.',
+                '末两列基于同一批考生，不能据此推断整所学校的情况或判断是否存在学历背景歧视。',
+              )
+            }}
+          </p>
+          <p>
+            {{
+              t(
+                'Source · Graduate-School-Equity-Analysis, original study workbooks by school and year.',
+                '来源 · Graduate-School-Equity-Analysis 原研究分校分年工作簿。',
+              )
+            }}
+          </p>
+        </section>
+      </details></template
+    >
+    <section v-if="isNational" class="panel full">
+      <h2>{{ t('National figures and sources', '全国数据与来源') }}</h2>
+      <p v-if="page === 'college'">
         {{
           t(
-            'Compare the final two columns on the same applicants. No institution-wide conclusion or inference about educational background is possible.',
-            '末两列基于同一批考生，不能据此推断整所学校的情况或判断是否存在学历背景歧视。',
+            'Historical registration figures are rounded. Counts may include applicants from previous years and vocational pathways. The 2002 series uses the retrospective estimate of 5.10 million.',
+            '历年报名人数为约数，可包括往届生和职教等渠道考生。2002 年采用回顾统计的 510 万人。',
           )
         }}
       </p>
-    </section>
-    <section v-if="!home" class="panel full">
-      <h2>{{ t('National figures and sources', '全国数据与来源') }}</h2>
       <div class="scroll">
         <table>
           <thead>
@@ -407,9 +751,7 @@ const archiveChoice = ref('')
     </div>
   </main>
   <footer class="shell">
-    <span
-      >{{ t('Independent research project', '独立研究项目') }} ·
-      {{ t('Examination Equity', '考试公平观察') }}</span
+    <span>{{ t('Examination Equity', '考试公平观察') }}</span
     ><a :href="repo" target="_blank" rel="noreferrer"
       >GitHub <ArrowUpRight :size="14"
     /></a>
@@ -436,24 +778,75 @@ const archiveChoice = ref('')
             )
           }}
         </p>
-        <h3>{{ t('Regional capacity', '地区招生规模') }}</h3>
+        <h3>
+          {{ t('Access by candidate province', '按生源省份衡量机会差异') }}
+        </h3>
         <p>
           {{
             t(
-              'For college, divide regular undergraduate entrants by regular high school graduates in the same region and year. For graduate study, divide master’s entrants by regular undergraduate graduates and completers. Multiply by 100 and subtract the national ratio calculated from totals.',
-              '高考用同年同地区普通本科招生数除以普通高中毕业生数，考研用硕士招生数除以普通本科毕（结）业生数。乘以 100 后减去全国总量计算的比值。',
+              'Divide each province’s share of places by its share of the reference population. At 1× these shares match. Dissimilarity is half the sum of absolute share gaps. The weighted Gini compares places per person across all pairs of provinces, weighted by their reference populations. Zero means proportional allocation for both indices.',
+              '代表比为名额份额除以参照人群份额，1 倍表示两者相等。差异指数为各省份额差绝对值之和的一半。加权基尼比较各省人均名额的两两差距，按参照人数加权。两项指数均以 0 表示完全按比例分配。',
             )
           }}
         </p>
         <p>
           {{
-            t('The national college ratio in ', '全国普通本科在 ') +
-            years[0] +
-            t(' was ', ' 年的比值为 ') +
-            example +
             t(
-              ' per 100. Positive gaps indicate more local capacity relative to the benchmark. Rank 1 has the smallest absolute gap. People move across regions and admission routes vary, so this is not an acceptance rate.',
-              ' 人／百人。正值表示相对全国的本地招生规模较大。绝对差值最小者排第一。跨省流动和多种招生途径使该比值不能代表录取率。',
+              'The annual series covers 2010–25, with gaps. The separate 2023 study covers 32 universities. The 2024 study reports separate estimates. Only the university tables pair plans with admissions for the same year and scope. First-batch filing counts describe an earlier stage.',
+              '历年表覆盖 2010–2025 年，部分地区缺失。单独的 2023 年汇编只覆盖 32 校，2024 年录取估计来自另一篇研究。仅在院校表中对照同年同口径的计划与录取。一本投档是录取前的环节。',
+            )
+          }}
+        </p>
+        <h3>
+          {{
+            t(
+              'Intake concentration by school location',
+              '按学校所在地计算招生集中度',
+            )
+          }}
+        </h3>
+        <p>
+          {{
+            t(
+              'Divide the region’s share of national intake by its share of graduates at the preceding stage. A value of 1× means the shares match. This compares geographic concentration. A low or high ratio alone cannot establish unequal treatment.',
+              '本地招生数占全国的份额除以本地上一阶段毕业生数占全国的份额。1 倍表示两项份额相同。指标衡量地理集中程度，不能单独判断是否存在不公平待遇。',
+            )
+          }}
+        </p>
+        <p>
+          {{
+            t(
+              'For Gaokao these counts cover regular undergraduate entrants and regular high school graduates. For graduate study they cover master’s entrants at universities and research institutes, and regular undergraduate graduates and completers. People move between regions and apply in different years. Neither ratio measures acceptance or migration.',
+              '高考比较普通本科招生与普通高中毕业人数。考研比较高校及科研机构硕士招生与普通本科毕（结）业人数。考生可跨省或跨年报考，不能据此计算录取率或净流入。',
+            )
+          }}
+        </p>
+        <p>
+          <a
+            href="https://news.ustb.edu.cn/info/2418/64356.htm"
+            rel="noreferrer"
+            target="_blank"
+            style="color: var(--green); text-decoration: underline"
+            >{{
+              t(
+                'University of Science and Technology Beijing, 2024',
+                '北京科技大学 2024 级新生数据',
+              )
+            }}
+            ↗</a
+          >
+          {{
+            t(
+              'The university admitted more undergraduates from Hebei and Henan individually than from Beijing. Among its 3,925 incoming master’s students, 840 entered by recommendation. This illustrates how cross-province recruitment and multiple admission routes affect the totals.',
+              '该校本科录取人数按生源地排序，河北和河南均高于北京。3,925 名硕士新生中有 840 人通过推免入学。这个例子说明了跨省招生和不同入学途径对统计口径的影响。',
+            )
+          }}
+        </p>
+        <p>
+          {{
+            t(
+              'Historical tables before 2021 combine undergraduate and short-cycle female enrollment. Those years are excluded from gender comparisons.',
+              '2021 年以前的表格合并统计本专科女生，性别比较不纳入这些年份。',
             )
           }}
         </p>
@@ -463,6 +856,14 @@ const archiveChoice = ref('')
             t(
               'Each table refers to one regional track. Subtract the previous cumulative count from the current count to get the band size. The next rank after the previous total starts the interval. Grouped scores share one interval. The map only colors exact cumulative thresholds on the selected track and scale. Larger cohorts can have more high scorers. Even with the same core paper, electives, grading and bonus points differ.',
               '各表按地区、科类单独计算。本档人数为本档与上一档累计人数之差，位次区间从上一档累计人数加一开始。合并档不拆分。热力图只为相同科类、满分且累计人数明确的分数线着色。考生规模会影响高分人数，同卷地区的选考、赋分与加分政策也可能不同。',
+            )
+          }}
+        </p>
+        <p>
+          {{
+            t(
+              'The standard archive covers Guangxi in 2006–16, Guangdong in 2010 and Hubei in 2016. Coverage reaches 29 regions in 2021–23 and 30 in 2024–26. The map reports coverage for the selected year. Some early tables retain only a central range and a combined upper band. The map uses the same simplified boundaries for all years.',
+              '标准版收录 2006–2016 年广西、2010 年广东及 2016 年湖北的分档。各年度收录地区数见地图。2021–2023 年每年 29 个，2024–2026 年每年 30 个。部分早期分数表仅保留中间分数段，并合并高分档。各年份均使用同一套简化边界。',
             )
           }}
         </p>
@@ -521,11 +922,23 @@ const archiveChoice = ref('')
             ],
             [
               'scores',
-              t('Gaokao score bands, 2024–26', '高考一分一档，2024–2026 年'),
+              t(
+                'Gaokao score bands, ' +
+                  mapYears.at(-1) +
+                  '–' +
+                  mapYears[0] +
+                  ' (partial)',
+                '高考一分一档，' +
+                  mapYears.at(-1) +
+                  '–' +
+                  mapYears[0] +
+                  ' 年（部分地区）',
+              ),
             ],
             ['regional', t('Regional education statistics', '各地区教育统计')],
+            ...newDownloads,
             ['legacy', t('Graduate study samples', '考研样本汇总')],
-          ]"
+          ].filter(relevant)"
           :key="key"
           @click="exportData(key)"
         >
@@ -543,14 +956,44 @@ const archiveChoice = ref('')
         </p>
         <details v-if="home || page === 'college'">
           <summary>
+            {{ t('Gaokao allocation and admissions', '高考名额分配与录取')
+            }}<ChevronDown :size="16" />
+          </summary>
+          <div class="links">
+            <a :href="origin" target="_blank" rel="noreferrer"
+              >2017–25 · Gaokao Compass ↗</a
+            >
+            <a
+              v-for="(label, k) in {
+                plans: '2023 · 32 校计划',
+                study: '黄温瑞 · 表 1',
+                985: '教育部 · 985',
+                211: '教育部 · 211',
+                sn1: '陕西 · 文史',
+                sn2: '陕西 · 理工',
+                bdic: '北工大都柏林',
+                xa: '西安航空学院',
+                ha: '河南城建学院',
+                fj: '福州大学至诚学院',
+              }"
+              :key="k"
+              :href="intakeLinks[k]"
+              target="_blank"
+              rel="noreferrer"
+              >{{ label }} ↗</a
+            >
+          </div>
+        </details>
+        <details v-if="home || page === 'college'">
+          <summary>
             {{ t('Gaokao scores and paper types', '高考分档与卷型')
             }}<ChevronDown :size="16" />
           </summary>
           <p>
             {{
               t(
-                'Secondary compilations. Each score table links to its source. Check regional authority releases before making application decisions.',
-                '分数表为二手汇编，每张表均附来源。报考请以当地考试院公告为准。',
+                'Score tables link to exam authorities or secondary compilations. Check regional authority releases before making application decisions.',
+                '分数表来自考试院及二手汇编，每张表均附来源。报考请以当地考试院公告为准。',
               )
             }}
           </p>

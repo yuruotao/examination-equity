@@ -31,8 +31,14 @@ class ScoreTests(unittest.TestCase):
         table = list(rows())
         self.assertTrue(all(len(row)<=15 for row in table))
         g = table[next(i for i,r in enumerate(table) if r[0]=='Gaokao score tables')+2:]
-        self.assertEqual(len(g),168)
-        self.assertEqual(sum(row[6] is None for row in g),6)
+        self.assertEqual(len([r for r in g if r[6]]),444)
+        self.assertEqual(sum(r[6] or 0 for r in g if int(r[0])<2024),134073)
+        self.assertGreaterEqual(sum(r[6] or 0 for r in g),219126)
+        self.assertEqual(len([r for r in g if int(r[0])>=2024]),168)
+        self.assertEqual({(r[0],r[1]) for r in g if int(r[0])<2017 and r[1]!="广西"},
+                         {("2010","广东"),("2016","湖北")})
+        self.assertTrue(all(r[13].startswith("https://yuruotao.github.io/examination-equity/#/college?") for r in g))
+        self.assertEqual(sum(row[6] is None for row in g if int(row[0])>=2024),6)
         js = next(r for r in g if r[:2]==['2026','江苏'] and r[5]=='物理类')
         self.assertEqual(js[10],35398)
         self.assertIn('&track=',js[13])

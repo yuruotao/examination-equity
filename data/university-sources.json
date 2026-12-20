@@ -1,0 +1,870 @@
+{
+  "arc0v0n1": {
+    "id": "fudan",
+    "name": "复旦大学",
+    "years": [
+      2010
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://gsao.fudan.edu.cn/2f/b7/c1802a12215/page.htm",
+    "sha256": "7da6adc4628930766a4d5fa44405f5ffde9e1b1d3fae405f97ed0dff09991b9b",
+    "note": "仅含学术型。专业学位表的分行加总与合计不符，未纳入。",
+    "noteEn": "Academic degrees only. The professional degree rows disagree with their published totals and are excluded.",
+    "track": "学术型"
+  },
+  "arc0v0n2": {
+    "id": "fudan",
+    "name": "复旦大学",
+    "years": [
+      2011
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://gsao.fudan.edu.cn/2f/c4/c1802a12228/page.htm",
+    "sha256": "1cce06dcaec785e8cc593d144a133391b207d440c8cebcaf79f64196a6a8a368",
+    "note": "仅含学术型。专业学位表的分行加总与合计不符，未纳入。",
+    "noteEn": "Academic degrees only. The professional degree rows disagree with their published totals and are excluded.",
+    "track": "学术型"
+  },
+  "arc0v0n0": {
+    "id": "fudan",
+    "name": "复旦大学",
+    "years": [
+      2012
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://gsao.fudan.edu.cn/12/f8/c1802a70392/page.htm",
+    "sha256": "032ba9c87d660c9191b2006054333096eeee5fc4f5748918a4dd0bcf1e63eb72",
+    "note": "各年度合并学校发布的学术型与专业学位两张表。录取总数含推免，空白保留为缺失。",
+    "noteEn": "Academic and professional degrees come from separate reports. Intake includes recommended entrants. Blanks remain missing.",
+    "track": "学术型"
+  },
+  "arc0v0n3": {
+    "id": "fudan",
+    "name": "复旦大学",
+    "years": [
+      2013
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://gsao.fudan.edu.cn/54/6a/c1802a87146/page.htm",
+    "sha256": "dfa97af5aa80788c9e4673c251563d803a9d3b2e476ce4ecb3bacb6f6dcc3efe",
+    "note": "各年度合并学校发布的学术型与专业学位两张表。录取总数含推免，空白保留为缺失。",
+    "noteEn": "Academic and professional degrees come from separate reports. Intake includes recommended entrants. Blanks remain missing.",
+    "track": "学术型"
+  },
+  "arc0v0n4": {
+    "id": "fudan",
+    "name": "复旦大学",
+    "years": [
+      2014
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://gsao.fudan.edu.cn/a4/64/c1802a107620/page.htm",
+    "sha256": "e12749126b29f375af00d27c6060c740197f73f2f767e143df26d37acd319765",
+    "note": "各年度合并学校发布的学术型与专业学位两张表。录取总数含推免，空白保留为缺失。",
+    "noteEn": "Academic and professional degrees come from separate reports. Intake includes recommended entrants. Blanks remain missing.",
+    "track": "学术型"
+  },
+  "uni0v2n2": {
+    "id": "fudan",
+    "name": "复旦大学",
+    "years": [
+      2015,
+      2016,
+      2017
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://gsao.fudan.edu.cn/d4/02/c1802a119810/page.htm",
+    "sha256": "fd65e4bce5cfe86f3d4c45f8eb73c2e321ac4963ee404c107786a4130d7c5d86",
+    "note": "各年度合并学校发布的学术型与专业学位两张表。录取总数含推免，空白保留为缺失。",
+    "noteEn": "Academic and professional degrees come from separate reports. Intake includes recommended entrants. Blanks remain missing.",
+    "track": "学术型"
+  },
+  "arc0v0n5": {
+    "id": "fudan",
+    "name": "复旦大学",
+    "years": [
+      2012
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://gsao.fudan.edu.cn/12/f6/c1802a70390/page.htm",
+    "sha256": "191e1a6c93e303a08bd3b5dfab6fcacbe46943f1f930d0b4c9ae3131cae4d065",
+    "note": "各年度合并学校发布的学术型与专业学位两张表。录取总数含推免，空白保留为缺失。",
+    "noteEn": "Academic and professional degrees come from separate reports. Intake includes recommended entrants. Blanks remain missing.",
+    "track": "专业学位"
+  },
+  "uni0v2n5": {
+    "id": "fudan",
+    "name": "复旦大学",
+    "years": [
+      2013
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://gsao.fudan.edu.cn/54/6b/c1802a87147/page.htm",
+    "sha256": "280ee1d0a03719c3cc9c22f69d0ce5c19792b4d289e13dd069e2dac84880ac22",
+    "note": "各年度合并学校发布的学术型与专业学位两张表。录取总数含推免，空白保留为缺失。",
+    "noteEn": "Academic and professional degrees come from separate reports. Intake includes recommended entrants. Blanks remain missing.",
+    "track": "专业学位"
+  },
+  "uni0v2n1": {
+    "id": "fudan",
+    "name": "复旦大学",
+    "years": [
+      2014
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://gsao.fudan.edu.cn/a4/65/c1802a107621/page.htm",
+    "sha256": "adfa8498b9f496eca2fec8afd0f43714149f939c80963010c81519b8468e0129",
+    "note": "各年度合并学校发布的学术型与专业学位两张表。录取总数含推免，空白保留为缺失。",
+    "noteEn": "Academic and professional degrees come from separate reports. Intake includes recommended entrants. Blanks remain missing.",
+    "track": "专业学位"
+  },
+  "uni0v2n0": {
+    "id": "fudan",
+    "name": "复旦大学",
+    "years": [
+      2015,
+      2016,
+      2017
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://gsao.fudan.edu.cn/d4/03/c1802a119811/page.htm",
+    "sha256": "20dabeb12e32ef4a0467fd19558104afa43a5d69675cc861866645189b594c8e",
+    "note": "各年度合并学校发布的学术型与专业学位两张表。录取总数含推免，空白保留为缺失。",
+    "noteEn": "Academic and professional degrees come from separate reports. Intake includes recommended entrants. Blanks remain missing.",
+    "track": "专业学位"
+  },
+  "furt12v2n12": {
+    "id": "njfu",
+    "name": "南京林业大学",
+    "years": [
+      2023
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "exam",
+      "recommended"
+    ],
+    "url": "https://yz.njfu.edu.cn/lnlqx/20230707/i276155.html",
+    "sha256": "09e29b86fefff01b6922c6c9802d28d3c46e0f616746d36607827b213235a69a",
+    "note": "部分联合培养单位未单列报考数。缺失值不计入比率。",
+    "noteEn": "Some joint training units lack separate application counts. Incomplete groups are excluded from ratios."
+  },
+  "furt12v2n7": {
+    "id": "njfu",
+    "name": "南京林业大学",
+    "years": [
+      2024
+    ],
+    "scope": "intake",
+    "measures": [
+      "size",
+      "recommended"
+    ],
+    "url": "https://yz.njfu.edu.cn/lnlqx/20240703/i309564.html",
+    "sha256": "adad250d74a5adf2b7892efa53f7c7ca976f524ef9f9d5871eecc5c9dff02336",
+    "note": "报考分行合计 8,373 人，表尾为 8,353 人，暂不使用报考数。",
+    "noteEn": "The application rows sum to 8,373 while the published total is 8,353. Application counts are withheld."
+  },
+  "furt12v2n6": {
+    "id": "njfu",
+    "name": "南京林业大学",
+    "years": [
+      2025
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "exam",
+      "recommended"
+    ],
+    "url": "https://yz.njfu.edu.cn/lnlqx/20250704/i342060.html",
+    "sha256": "1f73d96c8be45432cff45ec674b48af212625a2c40c26852c1af80fdd7806c9a",
+    "note": "部分联合培养单位未单列报考数。缺失值不计入比率。",
+    "noteEn": "Some joint training units lack separate application counts. Incomplete groups are excluded from ratios."
+  },
+  "furt12v2n5": {
+    "id": "njfu",
+    "name": "南京林业大学",
+    "years": [
+      2026
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "exam",
+      "recommended"
+    ],
+    "url": "https://yz.njfu.edu.cn/lnlqx/20260717/i361995.html",
+    "sha256": "ed349ed3ee6f2777947a0d053651ad88672dd4262f8fdd8cde05fea1c48c305c",
+    "note": "部分联合培养单位未单列报考数。缺失值不计入比率。",
+    "noteEn": "Some joint training units lack separate application counts. Incomplete groups are excluded from ratios."
+  },
+  "extfurt18v2n6x9": {
+    "id": "shmtu",
+    "name": "上海海事大学",
+    "years": [
+      2018
+    ],
+    "scope": "intake",
+    "measures": [
+      "size"
+    ],
+    "url": "https://info.shmtu.edu.cn/2018/0620/c10204a154888/page.htm",
+    "sha256": "e09a1542d069443b175b0cb5a4fee109370be56c9d84d510297278a2e48ca95e"
+  },
+  "extfurt18v2n6x8": {
+    "id": "shmtu",
+    "name": "上海海事大学",
+    "years": [
+      2019
+    ],
+    "scope": "intake",
+    "measures": [
+      "size"
+    ],
+    "url": "https://info.shmtu.edu.cn/2019/0930/c10204a154897/page.htm",
+    "sha256": "6bf86f8b80e5ea9e6340d8e4b14a102e3b3f26f8ce46b8f645e1b489904a3b71"
+  },
+  "extfurt18v2n6x7": {
+    "id": "shmtu",
+    "name": "上海海事大学",
+    "years": [
+      2020
+    ],
+    "scope": "intake",
+    "measures": [
+      "size"
+    ],
+    "url": "https://info.shmtu.edu.cn/2020/0916/c10204a154907/page.htm",
+    "sha256": "e56df4fd3470f10a012f9980253ca3d3364ef23d674b1bcf32c9416c1f1cb3ed"
+  },
+  "furt18v2n9": {
+    "id": "shmtu",
+    "name": "上海海事大学",
+    "years": [
+      2021
+    ],
+    "scope": "intake",
+    "measures": [
+      "size"
+    ],
+    "url": "https://info.shmtu.edu.cn/2021/1031/c10204a164617/page.htm",
+    "sha256": "755a2d881c36867ad583ac9b9cc15d34502bb95c2462614040da77fe142fa889"
+  },
+  "furt18v2n4": {
+    "id": "shmtu",
+    "name": "上海海事大学",
+    "years": [
+      2022
+    ],
+    "scope": "intake",
+    "measures": [
+      "size"
+    ],
+    "url": "https://info.shmtu.edu.cn/2022/1018/c10204a191691/page.htm",
+    "sha256": "1d226a1b8b7c82c9df25f86dd234ac995bd2ae5d2887845c06f23e4d675cca56"
+  },
+  "furt18v2n3": {
+    "id": "shmtu",
+    "name": "上海海事大学",
+    "years": [
+      2023
+    ],
+    "scope": "intake",
+    "measures": [
+      "size"
+    ],
+    "url": "https://info.shmtu.edu.cn/2023/0926/c10204a216214/page.htm",
+    "sha256": "6f625af0aa904ae0a95639350c9509f04789eb67831fb78dba4b1e894f466195"
+  },
+  "furt18v2n0": {
+    "id": "shmtu",
+    "name": "上海海事大学",
+    "years": [
+      2024
+    ],
+    "scope": "intake",
+    "measures": [
+      "size"
+    ],
+    "url": "https://info.shmtu.edu.cn/2024/0918/c10204a237520/page.htm",
+    "sha256": "d3f76f2a69879a449edd4171bf8d6f810e1c89def80f286101f727960e571eb7"
+  },
+  "furt18v2n2": {
+    "id": "shmtu",
+    "name": "上海海事大学",
+    "years": [
+      2025
+    ],
+    "scope": "intake",
+    "measures": [
+      "size"
+    ],
+    "url": "https://info.shmtu.edu.cn/2025/0627/c10204a245065/page.htm",
+    "sha256": "62026130b3f95d79bcaf58e3522d56433d1772001e8cf086fc863e695e300750"
+  },
+  "furt18v1n1": {
+    "id": "shnu",
+    "name": "上海师范大学",
+    "years": [
+      2025
+    ],
+    "scope": "demandOnly",
+    "measures": [
+      "demandSize"
+    ],
+    "url": "https://yjsc.shnu.edu.cn/81/82/c17243a819586/page.htm",
+    "sha256": "019cd2e9ab16f540e7e7ec268669947269c5a66d13d8fa30dbd5b4fdbe6c38c3"
+  },
+  "furt18v1n3": {
+    "id": "shnu",
+    "name": "上海师范大学",
+    "years": [
+      2026
+    ],
+    "scope": "demandOnly",
+    "measures": [
+      "demandSize"
+    ],
+    "url": "https://yjsc.shnu.edu.cn/d9/60/c17206a842080/page.htm",
+    "sha256": "54bf4b770c3612afa735d375dc1747c471e447e5cd9cdddf0a05932dcc68d76e"
+  },
+  "furt54v1n8": {
+    "id": "tjnu",
+    "name": "天津师范大学",
+    "years": [
+      2026
+    ],
+    "scope": "demandOnly",
+    "measures": [
+      "demandSize"
+    ],
+    "url": "https://yjsy.tjnu.edu.cn/info/1096/3876.htm",
+    "sha256": "e94f3c084f3e1a88d1d2e10e4e5bcee0b610e17a8700db109c28acc0189a0c04",
+    "note": "报名人数不含推免。学校另列已接收推免数，未公布统考录取总数。",
+    "noteEn": "Applications exclude recommendations. Only the recommended intake is reported separately."
+  },
+  "gradwave6n3": {
+    "id": "tjnu",
+    "name": "天津师范大学",
+    "years": [
+      2027
+    ],
+    "scope": "demandOnly",
+    "measures": [
+      "demandSize"
+    ],
+    "url": "https://yjsy.tjnu.edu.cn/info/1096/4175.htm",
+    "sha256": "c8d4765ea321acfab9cf6d96c54dc9257cf7da6ea0734066507caa9efaeb95be",
+    "note": "报名人数不含推免。学校另列已接收推免数，未公布统考录取总数。",
+    "noteEn": "Applications exclude recommendations. Only the recommended intake is reported separately."
+  },
+  "extgradwave8n12x5": {
+    "id": "hbmu",
+    "name": "湖北民族大学",
+    "years": [
+      2022
+    ],
+    "scope": "intake",
+    "measures": [
+      "size"
+    ],
+    "url": "https://xxgkw.hbmzu.edu.cn/xxgkw/info/1106/3712.htm",
+    "sha256": "af7bfd4dcc4b97ee0dbc669766318040fb8585204d94530caa0dd29364d3dba8"
+  },
+  "arc5v0n4": {
+    "id": "ruc",
+    "name": "中国人民大学",
+    "years": [
+      2017
+    ],
+    "scope": "noRec",
+    "measures": [
+      "admissions"
+    ],
+    "url": "https://pgs.ruc.edu.cn/info/1064/1641.htm",
+    "sha256": "cd5c3ae6c49e12cda8e3571bd63ded203751b27d07339732b6746a62770f6b77",
+    "note": "仅专业学位，不含推免，录取含调剂。",
+    "noteEn": "Professional degrees only. Excludes recommendations. Admitted counts include transfers."
+  },
+  "arc5v0n3": {
+    "id": "ruc",
+    "name": "中国人民大学",
+    "years": [
+      2018
+    ],
+    "scope": "noRec",
+    "measures": [
+      "admissions"
+    ],
+    "url": "https://pgs.ruc.edu.cn/info/1064/1693.htm",
+    "sha256": "d55426f364b4638c10c95a5bfa0910d0fe9752ec8e1077af262bbfc9c98a18d5",
+    "note": "仅专业学位，不含推免，录取含调剂。",
+    "noteEn": "Professional degrees only. Excludes recommendations. Admitted counts include transfers."
+  },
+  "arc0v3n0": {
+    "id": "sufe",
+    "name": "上海财经大学",
+    "years": [
+      2017
+    ],
+    "scope": "attendance",
+    "measures": [
+      "exam"
+    ],
+    "url": "https://gs.sufe.edu.cn/Home/Detail/5959",
+    "sha256": "be7d879ce49b5cf26d0a397c513c9829578928aa1224d64d6855920af0a2cba0",
+    "note": "原表跨专业合并的实考人数按整组保留。分母为实际参加考试人数。",
+    "noteEn": "Where the report shares one attendance count across programmes, the codes are grouped. The denominator is exam attendance."
+  },
+  "last18v0n10": {
+    "id": "sufe",
+    "name": "上海财经大学",
+    "years": [
+      2018
+    ],
+    "scope": "attendance",
+    "measures": [
+      "exam"
+    ],
+    "url": "https://gs.sufe.edu.cn/Home/Detail/6184",
+    "sha256": "be5ddf9ea9c6aa71185a3c59138eb2eace170f6f4e94086b4bfbc17d8ec3264b",
+    "note": "原表跨专业合并的实考人数按整组保留。分母为实际参加考试人数。",
+    "noteEn": "Where the report shares one attendance count across programmes, the codes are grouped. The denominator is exam attendance."
+  },
+  "last18v0n8": {
+    "id": "sufe",
+    "name": "上海财经大学",
+    "years": [
+      2019
+    ],
+    "scope": "attendance",
+    "measures": [
+      "exam"
+    ],
+    "url": "https://gs.sufe.edu.cn/Home/Detail/6475",
+    "sha256": "78b6804f9a5ad935e4df41902557a7af27c8c115c525d52d2273e0024c6bcce8",
+    "note": "原表跨专业合并的实考人数按整组保留。分母为实际参加考试人数。",
+    "noteEn": "Where the report shares one attendance count across programmes, the codes are grouped. The denominator is exam attendance."
+  },
+  "last18v0n5": {
+    "id": "sufe",
+    "name": "上海财经大学",
+    "years": [
+      2020
+    ],
+    "scope": "attendance",
+    "measures": [
+      "exam"
+    ],
+    "url": "https://gs.sufe.edu.cn/Home/Detail/6778",
+    "sha256": "fac99aefde7ea1493346c74b2c13cf9c9ff95b554359b5c98edb4303cc82d1c5",
+    "note": "原表跨专业合并的实考人数按整组保留。分母为实际参加考试人数。",
+    "noteEn": "Where the report shares one attendance count across programmes, the codes are grouped. The denominator is exam attendance."
+  },
+  "last18v0n11": {
+    "id": "sufe",
+    "name": "上海财经大学",
+    "years": [
+      2021
+    ],
+    "scope": "attendance",
+    "measures": [
+      "exam"
+    ],
+    "url": "https://gs.sufe.edu.cn/Home/Detail/6990",
+    "sha256": "434b67e1a3766f01ea039a34e8fd9856ed6ceb02beb87377873aeeeb9048b766",
+    "note": "原表跨专业合并的实考人数按整组保留。分母为实际参加考试人数。",
+    "noteEn": "Where the report shares one attendance count across programmes, the codes are grouped. The denominator is exam attendance."
+  },
+  "last18v0n6": {
+    "id": "sufe",
+    "name": "上海财经大学",
+    "years": [
+      2022
+    ],
+    "scope": "attendance",
+    "measures": [
+      "exam"
+    ],
+    "url": "https://gs.sufe.edu.cn/Home/Detail/7152",
+    "sha256": "80acf1cd185a96533f92d505ae39b351f91141049ade5345ccafd40746d93a33",
+    "note": "原表跨专业合并的实考人数按整组保留。分母为实际参加考试人数。",
+    "noteEn": "Where the report shares one attendance count across programmes, the codes are grouped. The denominator is exam attendance."
+  },
+  "olderv12n0": {
+    "id": "fudan",
+    "name": "复旦大学",
+    "years": [
+      2008
+    ],
+    "scope": "named",
+    "measures": [
+      "admissions"
+    ],
+    "url": "https://gsao.fudan.edu.cn/2f/7d/c1802a12157/page.htm",
+    "sha256": "f93ed45d17dfd8221bfb925eac0c2ea15a29683681e2a7690f603fbe78ef1409",
+    "note": "仅含原表硕士生栏，以原表专业名称分组。",
+    "noteEn": "Master’s columns only, grouped by published programme name."
+  },
+  "olderv15n6": {
+    "id": "shmtu",
+    "name": "上海海事大学",
+    "years": [
+      2015
+    ],
+    "scope": "intake",
+    "measures": [
+      "size"
+    ],
+    "url": "https://info.shmtu.edu.cn/2015/0610/c9560a154871/page.htm",
+    "sha256": "5623ed41c593e932f9783fbf0c34f972cf851c50cef5996ed75d7f33bef3003c",
+    "note": "含一级学科和专业学位类别。",
+    "noteEn": "Includes both broad disciplines and professional degrees."
+  },
+  "intakev0n8": {
+    "id": "njupt",
+    "name": "南京邮电大学",
+    "years": [
+      2013
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions"
+    ],
+    "url": "https://yzb.njupt.edu.cn/2017/1113/c7814a117202/page.htm",
+    "sha256": "5646796003d304a57a610683f41fc8faf08343aabbf0b585d93faa73a4dc6aee"
+  },
+  "intakev3n15": {
+    "id": "njupt",
+    "name": "南京邮电大学",
+    "years": [
+      2014
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://yzb.njupt.edu.cn/_t3784/2017/0614/c7814a107966/page.psp",
+    "sha256": "019bd261509df3735e2eac3b4a333be91aed99c9ac6c8581a9c79b05eb2b8d69"
+  },
+  "olderv4n2": {
+    "id": "njupt",
+    "name": "南京邮电大学",
+    "years": [
+      2015
+    ],
+    "scope": "inclusive",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://yzb.njupt.edu.cn/2017/0614/c7814a107967/page.htm",
+    "sha256": "108de6f138c99981d40da7763ecef22d0242c266254df296dfb167fb80adb7f8"
+  },
+  "olderv3n11": {
+    "id": "njupt",
+    "name": "南京邮电大学",
+    "years": [
+      2018
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://yzb.njupt.edu.cn/2018/0515/c7814a127604/page.htm",
+    "sha256": "4173d22fea074bc75dbba97fe31ba5a0f1184de7fbd35326b218072c41f03258"
+  },
+  "intakev0n16": {
+    "id": "njupt",
+    "name": "南京邮电大学",
+    "years": [
+      2020
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://yzb.njupt.edu.cn/2019/0520/c7814a171568/page.htm",
+    "sha256": "ccd8e5d137c3a7a470104a13c430a19f890ddfaad4e7962a971ed5bc227ca461"
+  },
+  "olderv3n0": {
+    "id": "njupt",
+    "name": "南京邮电大学",
+    "years": [
+      2021
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://yzb.njupt.edu.cn/2021/0809/c7814a201454/page.htm",
+    "sha256": "65cb2c338c7cfac0e039244b24fe9f95e1a9e017944fac00fb6549329e27909f"
+  },
+  "intakev0n17": {
+    "id": "cueb",
+    "name": "首都经济贸易大学",
+    "years": [
+      2013
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://yjs.cueb.edu.cn/zsgz/ckzl/10a5bb4660074f07bfcfcacd63c6aa7c.htm",
+    "sha256": "c24872115f512fc04d9862127e72dd12e4821db113472e15f6857b9e3dac6e54",
+    "note": "仅含有专业代码的行。录取总数可能包含推免。",
+    "noteEn": "Only entries with a programme code. Reported intake may include recommendations."
+  },
+  "olderv2n3": {
+    "id": "cueb",
+    "name": "首都经济贸易大学",
+    "years": [
+      2014
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://yjs.cueb.edu.cn/old/zsks/skzl/10323.htm",
+    "sha256": "bc92525c7a4329dbaf53765fd1b390f31ea393ed2284d910abf2bbb93d03ad1c",
+    "note": "仅含有专业代码的行。录取总数可能包含推免。",
+    "noteEn": "Only entries with a programme code. Reported intake may include recommendations."
+  },
+  "olderv1n7": {
+    "id": "cueb",
+    "name": "首都经济贸易大学",
+    "years": [
+      2015
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://yjs.cueb.edu.cn/old/zsks/skzl/10333.htm",
+    "sha256": "415ace9df7a2af19231e7043df22c5220ec2f71122e919409af98eb9b8cb47ae",
+    "note": "仅含有专业代码的行。录取总数可能包含推免。",
+    "noteEn": "Only entries with a programme code. Reported intake may include recommendations."
+  },
+  "intakev0n15": {
+    "id": "cueb",
+    "name": "首都经济贸易大学",
+    "years": [
+      2018
+    ],
+    "scope": "noRec",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://yjs.cueb.edu.cn/zsgz/ckzl/c5f35bc42ecd4a4fa87a2c1c2ef9c8ae.htm",
+    "sha256": "e6a3273a8c815cb2fde98d1e2340bc4628df9980fc3e73b7912ba625735afe2b",
+    "note": "仅含有专业代码的行。录取总数可能包含推免。",
+    "noteEn": "Only entries with a programme code. Reported intake may include recommendations."
+  },
+  "olderv1n5": {
+    "id": "cueb",
+    "name": "首都经济贸易大学",
+    "years": [
+      2019
+    ],
+    "scope": "noRec",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://yjs.cueb.edu.cn/old/zsks/skzl/tjsj/103459.htm",
+    "sha256": "9bb58f69b57b9425053d35123cadc06f149b5d5e74b659c7aafb566cfab7803d",
+    "note": "仅含有专业代码的行。录取总数可能包含推免。",
+    "noteEn": "Only entries with a programme code. Reported intake may include recommendations."
+  },
+  "intakev0n10": {
+    "id": "cueb",
+    "name": "首都经济贸易大学",
+    "years": [
+      2020
+    ],
+    "scope": "noRec",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://yjs.cueb.edu.cn/zsgz/ckzl/ad3c119c1c774a57a6503df6055595c8.htm",
+    "sha256": "be55240d829fc418eb583078d8f1365319bec7088e5fd5298574558d363306c3",
+    "note": "仅含有专业代码的行。录取总数可能包含推免。",
+    "noteEn": "Only entries with a programme code. Reported intake may include recommendations."
+  },
+  "intakev0n12": {
+    "id": "cueb",
+    "name": "首都经济贸易大学",
+    "years": [
+      2021
+    ],
+    "scope": "noRec",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://yjs.cueb.edu.cn/zsgz/ckzl/2f589430a36348e28bc8cfe9a65f13fc.htm",
+    "sha256": "5f62515d42147eff9b3b861df7751767b9e23dbe96540a34eae43c5d3d7548f4",
+    "note": "仅含有专业代码的行。录取总数可能包含推免。",
+    "noteEn": "Only entries with a programme code. Reported intake may include recommendations."
+  },
+  "intakev0n11": {
+    "id": "cueb",
+    "name": "首都经济贸易大学",
+    "years": [
+      2022
+    ],
+    "scope": "noRec",
+    "measures": [
+      "admissions",
+      "recommended"
+    ],
+    "url": "https://yjs.cueb.edu.cn/zsgz/ckzl/8ca3b2daf8a0443e8799d555ac041dfd.htm",
+    "sha256": "538778f72aad66be38320a31e4a25dff793a9d9c4dd8cefa465272d802376dac",
+    "note": "仅含有专业代码的行。录取总数可能包含推免。",
+    "noteEn": "Only entries with a programme code. Reported intake may include recommendations."
+  },
+  "olderv6n11": {
+    "id": "ucass",
+    "name": "中国社会科学院大学",
+    "years": [
+      2019
+    ],
+    "scope": "examIntake",
+    "measures": [
+      "exam"
+    ],
+    "url": "https://skdzs.ucass.edu.cn/info/1077/1542.htm",
+    "sha256": "edab5601e1e79eab91b67c9dc846819949ab76d0a5770ea80c7774bf37883418",
+    "note": "统考口径。统考录取可包含调剂，2021 年按一志愿与调剂人数相加。",
+    "noteEn": "Exam-route intake can include transfers. The 2021 count sums first-choice and transfer admissions."
+  },
+  "olderv6n2": {
+    "id": "ucass",
+    "name": "中国社会科学院大学",
+    "years": [
+      2021
+    ],
+    "scope": "examIntake",
+    "measures": [
+      "exam"
+    ],
+    "url": "https://skdzs.ucass.edu.cn/info/1077/1986.htm",
+    "sha256": "476ad2f00edc87a60103119228f8be58ecb7a1f7ec55dd9123154be7c954bf86",
+    "note": "统考口径。统考录取可包含调剂，2021 年按一志愿与调剂人数相加。",
+    "noteEn": "Exam-route intake can include transfers. The 2021 count sums first-choice and transfer admissions."
+  },
+  "intakev1n1": {
+    "id": "ucass",
+    "name": "中国社会科学院大学",
+    "years": [
+      2025
+    ],
+    "scope": "examIntake",
+    "measures": [
+      "exam"
+    ],
+    "url": "https://skdzs.ucass.edu.cn/__local/0/E2/CC/1E78A8DF8BA18B0BB25F18DAB24_B161B857_281F1.pdf",
+    "sha256": "18bad57e4cfca4623d0329fadb9db8148a4d2cfa9840052f3ea0027ca7cf6de9",
+    "pdf": true,
+    "note": "统考口径。统考录取可包含调剂，2021 年按一志愿与调剂人数相加。",
+    "noteEn": "Exam-route intake can include transfers. The 2021 count sums first-choice and transfer admissions."
+  },
+  "intakev3n2": {
+    "id": "usst",
+    "name": "上海理工大学",
+    "years": [
+      2021
+    ],
+    "scope": "applications",
+    "measures": [
+      "admissions"
+    ],
+    "url": "https://xxgk.usst.edu.cn/_upload/article/files/ec/2e/96d60a9e4bdc9ac9bece1150295a/c67bac69-b7cf-45ef-ba47-f6cd47511fba.pdf",
+    "sha256": "8f12189ff72697653a0a80eb0fa1ad085d2d45cc9658436784c9df8830a7bffd",
+    "pdf": true,
+    "note": "原表另列一志愿录取，机械类个别专业录取人数超过报考人数。",
+    "noteEn": "The university also lists first-choice entrants. Intake can exceed applications."
+  },
+  "olderv7n14": {
+    "id": "spu",
+    "name": "沈阳药科大学",
+    "years": [
+      2016
+    ],
+    "scope": "demandOnly",
+    "measures": [
+      "demandSize"
+    ],
+    "url": "https://grs.syphu.edu.cn/info/1022/1708.htm",
+    "sha256": "f10f67af92b36bd4303a6dd51922c07c8b22b5d49c3b30ccaaff2e4600eeb25f",
+    "note": "2016 年为现场确认人数，2020 年为统考报名人数。不用于录取概率比较。",
+    "noteEn": "2016 counts confirmed applicants. 2020 counts examination registrations."
+  },
+  "intakev0n6": {
+    "id": "spu",
+    "name": "沈阳药科大学",
+    "years": [
+      2020
+    ],
+    "scope": "demandOnly",
+    "measures": [
+      "demandSize"
+    ],
+    "url": "https://grs.syphu.edu.cn/__local/2/24/BB/82E9333607609C757887616C1E5_B13B1F70_1399B.pdf",
+    "sha256": "45b7525a7e4a8d76c57d683ef7d33b4f84aefdd96b166cd19251c608c82fd7af",
+    "pdf": true,
+    "note": "2016 年为现场确认人数，2020 年为统考报名人数。不用于录取概率比较。",
+    "noteEn": "2016 counts confirmed applicants. 2020 counts examination registrations."
+  }
+}

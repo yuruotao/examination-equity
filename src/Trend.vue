@@ -20,11 +20,12 @@ function toggle(k) {
 const years = computed(() =>
   [...new Set(visible.value.flatMap((k) => Object.keys(data[k])))]
     .sort()
+    .filter((y) => props.exam || +y >= 2020)
     .slice(mode.value === 'annual' ? 1 : 0),
 )
 function val(k, y) {
   const d = data[k]
-  if (!d[y]) return null
+  if (!d[y] || (mode.value === 'annual' && !d[y - 1])) return null
   return mode.value === 'count'
     ? d[y] / 1e6
     : 100 * (d[y] / d[mode.value === 'annual' ? y - 1 : 2020] - 1)
@@ -81,7 +82,7 @@ const show = (n) =>
 watch([mode, visible], () => (active.value = null))
 </script>
 <template>
-  <section class="panel trend">
+  <section class="panel trend" :class="{ long: years.length > 12 }">
     <div class="row">
       <h2>{{ t('Participation trends', '考试规模趋势') }}</h2>
       <select v-model="mode" :aria-label="t('Chart measure', '趋势指标')">
@@ -143,7 +144,14 @@ watch([mode, visible], () => (active.value = null))
         v-for="(year, i) in years"
         :key="year"
         class="year"
-        :class="{ hover: active === i }"
+        :class="{
+          hover: active === i,
+          mutedTick:
+            years.length > 12 &&
+            i !== 0 &&
+            i !== years.length - 1 &&
+            (+year % 5 !== 0 || years.length - i < 4),
+        }"
         :style="{ left: x(i) + '%' }"
       >
         <button
@@ -197,7 +205,17 @@ watch([mode, visible], () => (active.value = null))
     <p class="caption">
       {{
         exam
-          ? measure(exam) + t(' by exam cycle.', '，按考试年度统计。')
+          ? measure(exam) +
+            t(' by exam cycle.', '，按考试年度统计。') +
+            (exam === 'college'
+              ? t(
+                  ' Hover or tap to inspect each year. Provincial score coverage varies.',
+                  ' 移动指针或点按可查询逐年人数。各年分档表覆盖地区不同。',
+                )
+              : t(
+                  ' Before 2020 these series include historical compilations. See Sources for each year.',
+                  ' 2020 年以前含历史汇编，逐年出处见数据来源。',
+                ))
           : t(
               'College and graduate figures count registrations. Civil service figures count written exam attendees.',
               '高考与考研为报名人数，国考为公共科目笔试实考人数。',

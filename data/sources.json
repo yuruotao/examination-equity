@@ -1,27 +1,87 @@
 {
   "regional": {
-    "2024": {
-      "hs": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431390.html",
-      "pg": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431200.html",
-      "ug": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431199.html"
+    "2013": {
+      "ug": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/s8492/s8494/201412/t20141224_182315.html",
+      "pg": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/s8492/s8494/201412/t20141216_181731.html",
+      "hs": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/s8492/s8494/201412/t20141217_181848.html"
     },
-    "2023": {
-      "hs": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2023/gedi/202501/t20250120_1176279.html",
-      "pg": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2023/gedi/202501/t20250120_1176263.html",
-      "ug": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2023/gedi/202501/t20250120_1176262.html"
+    "2014": {
+      "ug": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2014/2014_gd/201509/t20150901_204819.html",
+      "pg": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2014/2014_gd/201509/t20150901_204868.html",
+      "hs": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2014/2014_gd/201509/t20150908_206400.html"
+    },
+    "2015": {
+      "ug": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2015/2015_gd/201610/t20161011_284357.html",
+      "pg": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2015/2015_gd/201610/t20161011_284356.html",
+      "hs": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2015/2015_gd/201610/t20161011_284394.html"
+    },
+    "2016": {
+      "ug": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2016/2016_gd/201708/t20170823_311752.html",
+      "pg": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2016/2016_gd/201708/t20170823_311757.html",
+      "hs": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2016/2016_gd/201708/t20170828_312546.html"
+    },
+    "2017": {
+      "ug": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2017/gd/201808/t20180808_344744.html",
+      "pg": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2017/gd/201808/t20180808_344749.html",
+      "hs": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2017/gd/201808/t20180809_344884.html"
+    },
+    "2018": {
+      "ug": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2018/gd/201908/t20190812_394178.html",
+      "pg": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2018/gd/201908/t20190812_394186.html",
+      "hs": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2018/gd/201908/t20190812_394148.html"
+    },
+    "2019": {
+      "ug": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2019/gd/202006/t20200611_464825.html",
+      "pg": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2019/gd/202006/t20200611_464851.html",
+      "hs": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2019/gd/202006/t20200610_464605.html"
+    },
+    "2020": {
+      "ug": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2020/gedi/202108/t20210831_556496.html",
+      "pg": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2020/gedi/202108/t20210831_556504.html",
+      "hs": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2020/gedi/202109/t20210903_558595.html"
+    },
+    "2021": {
+      "pg": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2021/gedi/202212/t20221230_1037373.html",
+      "ug": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2021/gedi/202212/t20221230_1037369.html",
+      "hs": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2021/gedi/202212/t20221230_1037319.html"
     },
     "2022": {
       "pg": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2022/gedi/202401/t20240110_1099506.html",
       "ug": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2022/gedi/202401/t20240110_1099503.html",
       "hs": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2022/gedi/202401/t20240110_1099517.html"
     },
-    "2021": {
-      "pg": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2021/gedi/202212/t20221230_1037373.html",
-      "ug": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2021/gedi/202212/t20221230_1037369.html",
-      "hs": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2021/gedi/202212/t20221230_1037319.html"
+    "2023": {
+      "hs": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2023/gedi/202501/t20250120_1176279.html",
+      "pg": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2023/gedi/202501/t20250120_1176263.html",
+      "ug": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2023/gedi/202501/t20250120_1176262.html"
+    },
+    "2024": {
+      "hs": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260319_1431390.html",
+      "pg": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431200.html",
+      "ug": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2024/gedi/202603/t20260317_1431199.html"
     }
   },
   "college": {
+    "2000": "https://www.gaokao.com/e/20190325/5c988a0a5dc5a.shtml",
+    "2001": "https://www.gaokao.com/e/20190325/5c988a0a5dc5a.shtml",
+    "2002": "https://www.gaokao.com/e/20190325/5c988a0a5dc5a.shtml",
+    "2003": "https://www.gaokao.com/e/20190325/5c988a0a5dc5a.shtml",
+    "2004": "https://www.gaokao.com/e/20190325/5c988a0a5dc5a.shtml",
+    "2005": "https://www.gaokao.com/e/20190325/5c988a0a5dc5a.shtml",
+    "2006": "https://www.gaokao.com/e/20190325/5c988a0a5dc5a.shtml",
+    "2007": "https://www.gaokao.com/e/20190325/5c988a0a5dc5a.shtml",
+    "2008": "https://www.gaokao.com/e/20190325/5c988a0a5dc5a.shtml",
+    "2009": "https://www.gaokao.com/e/20190325/5c988a0a5dc5a.shtml",
+    "2010": "https://www.gaokao.com/e/20190325/5c988a0a5dc5a.shtml",
+    "2011": "https://www.gaokao.com/e/20190325/5c988a0a5dc5a.shtml",
+    "2012": "https://www.gaokao.com/e/20190325/5c988a0a5dc5a.shtml",
+    "2013": "https://www.gaokao.com/e/20190325/5c988a0a5dc5a.shtml",
+    "2014": "https://www.gaokao.com/e/20190325/5c988a0a5dc5a.shtml",
+    "2015": "https://www.gaokao.com/e/20190325/5c988a0a5dc5a.shtml",
+    "2016": "https://www.gaokao.com/e/20190325/5c988a0a5dc5a.shtml",
+    "2017": "https://app.www.gov.cn/govdata/gov/201706/06/406017/article.html",
+    "2018": "https://app.www.gov.cn/govdata/gov/201906/07/440991/article.html",
+    "2019": "https://app.www.gov.cn/govdata/gov/201906/07/440991/article.html",
     "2020": "https://hudong.moe.gov.cn/jyb_xwfb/s271/202003/t20200331_436696.html",
     "2021": "https://www.moe.gov.cn/jyb_xwfb/s5147/202106/t20210602_535138.html",
     "2022": "https://hudong.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202206/t20220601_633796.html",
@@ -31,6 +91,26 @@
     "2026": "https://hudong.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2026/2026_zt08/mtbd/202606/t20260604_1438763.html"
   },
   "graduate": {
+    "2000": "https://kaoyan.eol.cn/nnews/201505/t20150511_1257440.shtml",
+    "2001": "https://kaoyan.eol.cn/nnews/201505/t20150511_1257440.shtml",
+    "2002": "https://kaoyan.eol.cn/nnews/201505/t20150511_1257440.shtml",
+    "2003": "https://kaoyan.eol.cn/nnews/201505/t20150511_1257440.shtml",
+    "2004": "https://kaoyan.eol.cn/nnews/201505/t20150511_1257440.shtml",
+    "2005": "https://kaoyan.eol.cn/nnews/201505/t20150511_1257440.shtml",
+    "2006": "https://kaoyan.eol.cn/nnews/201505/t20150511_1257440.shtml",
+    "2007": "https://kaoyan.eol.cn/nnews/201505/t20150511_1257440.shtml",
+    "2008": "https://kaoyan.eol.cn/nnews/201505/t20150511_1257440.shtml",
+    "2009": "https://kaoyan.eol.cn/nnews/201505/t20150511_1257440.shtml",
+    "2010": "https://kaoyan.eol.cn/nnews/201505/t20150511_1257440.shtml",
+    "2011": "https://kaoyan.eol.cn/nnews/201505/t20150511_1257440.shtml",
+    "2012": "https://kaoyan.eol.cn/nnews/201505/t20150511_1257440.shtml",
+    "2013": "https://kaoyan.eol.cn/nnews/201505/t20150511_1257440.shtml",
+    "2014": "https://kaoyan.eol.cn/nnews/201505/t20150511_1257440.shtml",
+    "2015": "https://kaoyan.eol.cn/nnews/201505/t20150511_1257440.shtml",
+    "2016": "https://yzst.chsi.com.cn/yzzt/fxbg2019",
+    "2017": "https://yzst.chsi.com.cn/yzzt/fxbg2019",
+    "2018": "https://yzst.chsi.com.cn/yzzt/fxbg2019",
+    "2019": "https://yzst.chsi.com.cn/yzzt/fxbg2019",
     "2020": "https://www.moe.gov.cn/jyb_xwfb/s5147/201912/t20191219_412656.html",
     "2021": "https://www.moe.gov.cn/jyb_xwfb/s5147/202012/t20201228_507808.html",
     "2022": "https://www.moe.gov.cn/jyb_xwfb/s5147/202112/t20211227_590493.html",
@@ -41,6 +121,23 @@
     "2027": "https://hudong.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202611/t20261113_1458104.html"
   },
   "civil": {
+    "2003": "https://edu.sina.com.cn/official/2017-10-18/doc-ifymvuyt3948469.shtml",
+    "2004": "https://edu.sina.com.cn/official/2017-10-18/doc-ifymvuyt3948469.shtml",
+    "2005": "https://edu.sina.com.cn/official/2017-10-18/doc-ifymvuyt3948469.shtml",
+    "2006": "https://edu.sina.com.cn/official/2017-10-18/doc-ifymvuyt3948469.shtml",
+    "2007": "https://edu.sina.com.cn/official/2017-10-18/doc-ifymvuyt3948469.shtml",
+    "2008": "https://edu.sina.com.cn/official/2017-10-18/doc-ifymvuyt3948469.shtml",
+    "2009": "https://edu.sina.com.cn/official/2017-10-18/doc-ifymvuyt3948469.shtml",
+    "2010": "https://edu.sina.com.cn/official/2017-10-18/doc-ifymvuyt3948469.shtml",
+    "2011": "https://edu.sina.com.cn/official/2017-10-18/doc-ifymvuyt3948469.shtml",
+    "2012": "https://edu.sina.com.cn/official/2017-10-18/doc-ifymvuyt3948469.shtml",
+    "2013": "https://edu.sina.com.cn/official/2017-10-18/doc-ifymvuyt3948469.shtml",
+    "2014": "https://edu.sina.com.cn/official/2017-10-18/doc-ifymvuyt3948469.shtml",
+    "2015": "https://edu.sina.com.cn/official/2017-10-18/doc-ifymvuyt3948469.shtml",
+    "2016": "https://edu.sina.com.cn/official/2017-10-18/doc-ifymvuyt3948469.shtml",
+    "2017": "https://edu.sina.com.cn/official/2017-10-18/doc-ifymvuyt3948469.shtml",
+    "2018": "https://edu.sina.com.cn/official/2017-10-18/doc-ifymvuyt3948469.shtml",
+    "2019": "https://rst.hunan.gov.cn/xxgk/gzdt/zwdt/201812/t20181203_5227244.html",
     "2020": "https://www.xiongan.gov.cn/2020-01/08/c_1210429594.htm",
     "2021": "https://www.12371.gov.cn/h5/article/1438342410768900096/h5/content_1438342410768900096.html",
     "2022": "https://dxs.moe.gov.cn/zx/a/jj/211129/1738460.shtml",

@@ -4,6 +4,7 @@ import { ArrowRight, ArrowUpDown, Download, Search, X } from 'lucide-vue-next'
 import {
   data,
   years,
+  genderYears,
   exams,
   names,
   analyze,
@@ -22,6 +23,14 @@ const exam = ref(props.exam || 'college'),
 const civil = computed(() => exam.value === 'civil'),
   college = computed(() => exam.value === 'college'),
   gender = computed(() => metric.value === 'gender')
+const available = computed(() => (gender.value ? genderYears : years))
+watch(
+  available,
+  (ys) => {
+    if (!ys.includes(year.value)) year.value = ys[0]
+  },
+  { flush: 'sync' },
+)
 const compact = computed(() => !props.exam)
 const result = computed(() =>
   analyze(exam.value, year.value, metric.value, reverse.value),
@@ -41,13 +50,13 @@ const current = computed(
 )
 const label = (key) => (zh.value || civil.value ? key : names[key])
 const pp = computed(() => t(' pp', ' 个百分点'))
-const unit = computed(() => (gender.value || civil.value ? '%' : ''))
+const unit = computed(() => (gender.value || civil.value ? '%' : '×'))
 const value = (r) =>
   civil.value
     ? metric.value === 'pressure'
       ? r.pressure.toFixed(1) + '∶1'
       : r.rate.toFixed(1) + '%'
-    : signed(r.gap, 2) + (gender.value ? pp.value : '')
+    : signed(r.gap, 2) + (gender.value ? pp.value : '×')
 const defaultMetric = () => (civil.value ? 'reserved' : 'capacity')
 const title = computed(() =>
   civil.value
@@ -56,7 +65,7 @@ const title = computed(() =>
       : t('Positions for recent graduates', '应届毕业生岗位占比')
     : gender.value
       ? t('Female share gap', '女生占比差距')
-      : t('Capacity gap', '招生规模差距'),
+      : t('Gap from 1×', '与 1 倍之差'),
 )
 const intro = computed(() => {
   if (civil.value)
@@ -76,12 +85,12 @@ const intro = computed(() => {
         )
   return college.value
     ? t(
-        'Regular undergraduate entrants per 100 regular high school graduates, compared with the national ratio.',
-        '每百名普通高中毕业生对应的普通本科招生人数，与全国比值比较。',
+        'The region’s share of national undergraduate intake divided by its share of high school graduates. At 1× the shares match. Students can cross provincial borders.',
+        '本地高校普通本科招生占全国的份额，除以本地普通高中毕业生占全国的份额。1 倍表示两者相等，跨省入学会影响比值。',
       )
     : t(
-        'Master’s entrants per 100 regular undergraduate graduates and completers, compared with the national ratio.',
-        '每百名普通本科毕（结）业生对应的硕士招生人数，与全国比值比较。',
+        'The region’s share of national master’s intake divided by its share of undergraduate graduates and completers. Institutions recruit across regions and graduation years. Intake includes recommendation-based admissions.',
+        '本地硕士招生占全国的份额，除以普通本科毕（结）业生占全国的份额。硕士招生包含跨省、往届及推免生，也包括科研机构招生。',
       )
 })
 const summary = computed(() =>
@@ -90,7 +99,7 @@ const summary = computed(() =>
         'Highest share reserved for recent graduates',
         '应届毕业生招录计划占比从高到低',
       )
-    : t('Closest to national capacity', '最接近全国招生规模比值'),
+    : t('Closest to proportional intake', '招生与毕业生份额最接近'),
 )
 const maxBar = computed(() =>
   Math.max(
@@ -100,7 +109,7 @@ const maxBar = computed(() =>
 const details = computed(() =>
   civil.value
     ? Object.keys(data.plans).map((y) => rows.value.find((r) => r.key === y))
-    : years
+    : available.value
         .slice()
         .reverse()
         .map((y) => ({
@@ -110,7 +119,14 @@ const details = computed(() =>
           year: y,
         })),
 )
-const link = computed(() => '#/' + exam.value + '?year=' + year.value)
+const link = computed(
+  () =>
+    '#/' +
+    exam.value +
+    '?year=' +
+    year.value +
+    (college.value ? '&layer=capacity' : ''),
+)
 function choose(k) {
   exam.value = k
   metric.value = defaultMetric()
@@ -134,10 +150,11 @@ function csv() {
         '地区',
         'Year',
         'Measure',
-        'Numerator',
-        'Denominator',
-        'Ratio per 100',
-        'Reference per 100',
+        gender.value ? 'Female enrollment' : 'Entrants by school location',
+        gender.value ? 'Total enrollment' : 'Preceding-stage graduates',
+        gender.value ? 'Female share %' : 'Entrant share %',
+        gender.value ? 'Prior female share %' : 'Graduate share %',
+        ...(gender.value ? [] : ['Concentration multiple']),
         'Difference',
       ]
   download(
@@ -154,8 +171,9 @@ function csv() {
               metric.value,
               r.count,
               r.denominator,
-              r.rate,
-              r.base,
+              gender.value ? r.rate : r.entrantShare,
+              gender.value ? r.base : r.graduateShare,
+              ...(gender.value ? [] : [r.rate]),
               r.gap,
             ],
       ),
@@ -174,13 +192,13 @@ watch(metric, () => (reverse.value = false))
 <template>
   <section v-if="compact" class="panel ranking" :class="exam">
     <div class="row">
-      <h2>{{ t('Equity rankings', '公平性排名') }}</h2>
+      <h2>{{ t('Indicator rankings', '指标排名') }}</h2>
       <select
         v-if="!civil"
         v-model="year"
         :aria-label="t('Ranking year', '排名年份')"
       >
-        <option v-for="y in years" :key="y">{{ y }}</option></select
+        <option v-for="y in available" :key="y">{{ y }}</option></select
       ><span v-else class="small"
         >{{ Object.keys(data.plans)[0] }}–{{
           Object.keys(data.plans).at(-1)
@@ -200,7 +218,7 @@ watch(metric, () => (reverse.value = false))
     </div>
     <div class="rankhead">
       <span>{{ summary }}</span><span>{{
-        civil ? t('Share', '占比') : t('Gap per 100', '每百人差值')
+        civil ? t('Share', '占比') : t('Gap from 1×', '与 1 倍之差')
       }}</span>
     </div>
     <a
@@ -267,6 +285,14 @@ watch(metric, () => (reverse.value = false))
             : intro
         }}
       </p>
+      <p v-if="gender" class="caption">
+        {{
+          t(
+            'Separate female undergraduate counts in this series start in 2021.',
+            '本序列自 2021 年起可单列普通本科女生人数。',
+          )
+        }}
+      </p>
       <div class="mini" v-for="r in details" :key="r.key + (r.year || '')">
         <span>{{ r.year || r.key }}</span>
         <div class="bar">
@@ -300,7 +326,7 @@ watch(metric, () => (reverse.value = false))
           >
           <template v-else
             ><option value="capacity">
-              {{ t('Capacity gap', '招生规模差距') }}
+              {{ t('Intake concentration', '招生集中度') }}
             </option>
             <option value="gender">
               {{ t('Female share gap', '女生占比差距') }}
@@ -308,7 +334,7 @@ watch(metric, () => (reverse.value = false))
           >
         </select>
         <select v-if="!civil" v-model="year" :aria-label="t('Year', '年份')">
-          <option v-for="y in years" :key="y">{{ y }}</option>
+          <option v-for="y in available" :key="y">{{ y }}</option>
         </select>
         <button class="btn" @click="csv"><Download :size="15" />CSV</button>
       </div>
@@ -384,16 +410,17 @@ watch(metric, () => (reverse.value = false))
                   {{
                     gender
                       ? t('Female share', '女生占比')
-                      : t('Per 100', '每百人')
+                      : t('Intake share', '全国招生份额')
                   }}
                 </th>
                 <th>
                   {{
                     gender
                       ? t('Prior stage', '上一阶段')
-                      : t('National', '全国')
+                      : t('Graduate share', '全国毕业生份额')
                   }}
                 </th>
+                <th v-if="!gender">{{ t('Concentration', '集中度') }}</th>
                 <th>{{ title }}</th></template
               >
             </tr>
@@ -419,8 +446,9 @@ watch(metric, () => (reverse.value = false))
               <template v-else
                 ><td>{{ number(r.count) }}</td>
                 <td>{{ number(r.denominator) }}</td>
-                <td>{{ r.rate.toFixed(2) + unit }}</td>
-                <td>{{ r.base.toFixed(2) + unit }}</td>
+                <td>{{ (gender ? r.rate : r.entrantShare).toFixed(2) }}%</td>
+                <td>{{ (gender ? r.base : r.graduateShare).toFixed(2) }}%</td>
+                <td v-if="!gender">{{ r.rate.toFixed(2) }}×</td>
                 <td>{{ value(r) }}</td></template
               >
             </tr>

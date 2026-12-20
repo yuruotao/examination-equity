@@ -1,0 +1,254 @@
+{
+  "civil": {
+    "天津": {
+      "2026": {
+        "listings": 1063,
+        "places": 1796,
+        "files": [
+          {
+            "file": "jobs6n0x18.xlsx",
+            "url": "https://www.tj.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zkly/zk/202511/W020251105378392303487.xlsx",
+            "sha256": "b36eafc091957364e22534491a87e7b3a4dba1c6090fc6c8a8a623e0d545de81",
+            "page": "https://www.tj.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zkly/zk/202511/t20251105_7170794.html"
+          }
+        ]
+      },
+      "2027": {
+        "listings": 976,
+        "places": 1515,
+        "files": [
+          {
+            "file": "jobs6n2x18.xlsx",
+            "url": "https://www.tj.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zkly/zk/202611/W020261103587711362896.xlsx",
+            "sha256": "0e81649968e46cb634d9634446f67b69d10a426a3aa31972667720a5d56834da",
+            "page": "https://www.tj.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zkly/zk/202611/t20261103_7649185.html"
+          }
+        ]
+      }
+    },
+    "江苏": {
+      "2027": {
+        "listings": 5725,
+        "places": 8149,
+        "files": [
+          {
+            "file": "jobs4n1x44.zip",
+            "url": "https://jshrss.jiangsu.gov.cn/attach/0/075206d317c948cfa94527708232f250.zip",
+            "sha256": "3827475cd35f5138ff2a1cc1f53b20f8cea465039bb02609f8fec23b2fe41650",
+            "page": "https://jshrss.jiangsu.gov.cn/art/2026/10/30/art_93732_11852211.html"
+          },
+          {
+            "file": "jobs4n4x44.xls",
+            "url": "https://jshrss.jiangsu.gov.cn/attach/0/f1b85807d2804b0f9b5f2335ff139dff.xls",
+            "sha256": "a4469224a64a2a1690b4ee3c7f1cbbb4ddb28a14b4a47a9274fcac33e8b79915",
+            "page": "https://jshrss.jiangsu.gov.cn/art/2026/10/30/art_93732_11852212.html"
+          },
+          {
+            "file": "jsvertx1.xls",
+            "url": "https://jshrss.jiangsu.gov.cn/attach/0/c1de12596eeb407aab63dc11b145323f.xls",
+            "sha256": "cc24cf2ce8f4460ad47969110ead1b29368dc43586dca3ff683fdab7e4ca9005",
+            "page": "https://jshrss.jiangsu.gov.cn/art/2026/10/30/art_93732_11852208.html"
+          }
+        ]
+      }
+    },
+    "重庆": {
+      "2024": {
+        "listings": 3174,
+        "places": 4530,
+        "files": [
+          {
+            "file": "jobs1n1x57.xls",
+            "url": "https://scjgj.cq.gov.cn/zz/ddkq/zwgk/fdzdgknr_146781/zkly_146795/202402/P020240201517148602772.xls",
+            "sha256": "1301c7f99212248e1d9439890b931a0df78baa1e76868ffc29461ab03890bb55",
+            "page": "https://scjgj.cq.gov.cn/zz/ddkq/zwgk/fdzdgknr_146781/zkly_146795/202402/t20240201_12889942.html"
+          }
+        ]
+      },
+      "2021": {
+        "listings": 1962,
+        "places": 2515,
+        "files": [
+          {
+            "file": "morejobs17n7x48.xlsx",
+            "url": "https://www.cqstl.gov.cn/zwgk_171/fdzdgknr/gqykly/202112/W020250121637731153070.xlsx",
+            "sha256": "efd4440cfedb265dce2ed1fbb764555fa94f70036c83e4a537459240e607fcc7",
+            "page": "https://www.cqstl.gov.cn/zwgk_171/fdzdgknr/gqykly/202112/t20211210_10132889.html"
+          }
+        ]
+      }
+    },
+    "湖北": {
+      "2023": {
+        "listings": 6230,
+        "places": 11268,
+        "files": [
+          {
+            "file": "jobs24n1x33.zip",
+            "url": "https://hbj.wuhan.gov.cn/fbjd_19/xxgkml/rsxx/202401/P020240422614667254985.zip",
+            "sha256": "6f778ef96794361f3bd237248db2bf871ec40d09dea1215669e1747f6a71a91a",
+            "page": "https://hbj.wuhan.gov.cn/fbjd_19/xxgkml/rsxx/202401/t20240103_2334403.html"
+          }
+        ]
+      },
+      "2022": {
+        "listings": 5239,
+        "places": 9545,
+        "files": [
+          {
+            "file": "morejobs13n2x31.xlsx",
+            "url": "https://hbj.wuhan.gov.cn/fbjd_19/xxgkml/zkly/202204/P020260605378617000093.xlsx",
+            "sha256": "59ce1719c517a2874c13ed9a959ae817120a5ece2328f262587e25efd5d4ac2b",
+            "page": "https://hbj.wuhan.gov.cn/fbjd_19/xxgkml/zkly/202204/t20220407_1951568.html"
+          }
+        ]
+      },
+      "2021": {
+        "listings": 3595,
+        "places": 6208,
+        "files": [
+          {
+            "file": "morejobs14n1x33.zip",
+            "url": "https://hbj.wuhan.gov.cn/fbjd_19/xxgkml/zkly/202112/P020260605376245817652.zip",
+            "sha256": "5ec6a7a614982aba496d8db3c50bed6bc0f5d3609dab21a39dda2cb8b494aae8",
+            "page": "https://hbj.wuhan.gov.cn/fbjd_19/xxgkml/zkly/202112/t20211206_1867068.html"
+          }
+        ]
+      }
+    },
+    "山西": {
+      "2025": {
+        "listings": 5149,
+        "places": 6005,
+        "files": [
+          {
+            "file": "morejobs21n0x27.xls",
+            "url": "https://jcgov.gov.cn/dtxx/gsgg/202501/P020250106634614397595.xls",
+            "sha256": "f674d7a344e1d8ed0daca045c7f25109df8d930d6c16210a0f6e6b71bdea40a2",
+            "page": "https://jcgov.gov.cn/dtxx/gsgg/202501/t20250106_2083733.shtml"
+          }
+        ]
+      }
+    }
+  },
+  "graduate": {
+    "seu": {
+      "2008": {
+        "name": "东南大学",
+        "file": "kao3n2.html",
+        "url": "https://yzb.seu.edu.cn/2012/0313/c6675a65125/page.htm",
+        "sha256": "11797f96b6119e7fb4f44d58a9910881ee0ebdb77bda0b18a0eeacfd0081ade9"
+      },
+      "2009": {
+        "name": "东南大学",
+        "file": "kao3n3.html",
+        "url": "https://yzb.seu.edu.cn/2012/0313/c29932a65126/page.htm",
+        "sha256": "bcf39440de34f286a94be57ae21dd20beb341d65b4d067faab22eef1e613860d"
+      },
+      "2010": {
+        "name": "东南大学",
+        "file": "kao3n1.html",
+        "url": "https://yzb.seu.edu.cn/2012/0229/c29932a65123/page.htm",
+        "sha256": "ea195dace421125c0ff2ee53960d4db05a0712d655e487d67c52644afd050866"
+      }
+    },
+    "cufe": {
+      "2006": {
+        "name": "中央财经大学",
+        "file": "kao19n7.html",
+        "url": "https://gs.cufe.edu.cn/info/1032/3012.htm",
+        "sha256": "4c1fb8ada7074f599c91b90c9d3059970fe1c3c747762f5aadd9107fbb2a7ab0"
+      },
+      "2007": {
+        "name": "中央财经大学",
+        "file": "kao19n15.html",
+        "url": "https://gs.cufe.edu.cn/info/1032/3014.htm",
+        "sha256": "2e2a8eeb14ad35316bbe0f6221ce2f5a1544c6e4afeb3d77e58e8bc80b015985"
+      },
+      "2008": {
+        "name": "中央财经大学",
+        "file": "historykao0n1.html",
+        "url": "https://gs.cufe.edu.cn/info/1032/3016.htm",
+        "sha256": "af71368ae4b28aabe70bca2a730c1a3d4c31f0986bf9ca7500ec86c2e305a148"
+      },
+      "2009": {
+        "name": "中央财经大学",
+        "file": "kao3n9.html",
+        "url": "https://gs.cufe.edu.cn/info/1032/3058.htm",
+        "sha256": "17c707428da29e19169a7ff220d080859efdc6327c8134565d8580241bca5de7"
+      },
+      "2010": {
+        "name": "中央财经大学",
+        "file": "historykao0n2.html",
+        "url": "https://gs.cufe.edu.cn/info/1032/3056.htm",
+        "sha256": "7c236cae3e47f03c93a40e29e8d621007b586db677f7991e23d2e9bb08a49d63"
+      },
+      "2011": {
+        "name": "中央财经大学",
+        "file": "kao3n5.html",
+        "url": "https://gs.cufe.edu.cn/info/1032/3054.htm",
+        "sha256": "675adc3360ade0fd4bb87089e0a4d23e75e9357e7baac195e9593cc6a522ec70"
+      },
+      "2012": {
+        "name": "中央财经大学",
+        "file": "kao19n0.html",
+        "url": "https://gs.cufe.edu.cn/info/1032/3052.htm",
+        "sha256": "0075373f3036d9cf07a7d91baa55b4b8795973b7380ffc143f94a2c15d04edbb"
+      },
+      "2013": {
+        "name": "中央财经大学",
+        "file": "kao19n2.html",
+        "url": "https://gs.cufe.edu.cn/info/1032/3049.htm",
+        "sha256": "5d66afcddedd0ff02118ba8855f2c5271747f88e3ec88b6c0e5ce3c8e9cf0f30"
+      },
+      "2014": {
+        "name": "中央财经大学",
+        "file": "kao19n8.html",
+        "url": "https://gs.cufe.edu.cn/info/1032/3047.htm",
+        "sha256": "8eb365d6d7fdb4bc7da7a65357fc83f506a5c8f3336467f47f005ee5d887dd20"
+      }
+    },
+    "shisu": {
+      "2008": {
+        "name": "上海外国语大学",
+        "file": "historykao19n0.html",
+        "url": "https://info.shisu.edu.cn/14/36/c447a5174/page.htm",
+        "sha256": "50120f3502e7742b5479c22ac5b4b5a6d87e177eff96f8fcfc52d4e75d24d10b"
+      },
+      "2009": {
+        "name": "上海外国语大学",
+        "file": "historykao19n1.html",
+        "url": "https://info.shisu.edu.cn/14/37/c447a5175/page.htm",
+        "sha256": "123c3b1e1f400296ca70fbac492af6aced7b13214ebf22411bd896e418b52040"
+      }
+    },
+    "spu": {
+      "2010": {
+        "name": "沈阳药科大学",
+        "file": "historykao5n3.html",
+        "url": "https://ogrs.syphu.edu.cn/info/1021/1484.htm",
+        "sha256": "5cd413f9c66121606280592bc25f07ff0c6e53fc852a6b37bb5c814f22ea3eed"
+      },
+      "2013": {
+        "name": "沈阳药科大学",
+        "file": "kao2n13.html",
+        "url": "https://grs.syphu.edu.cn/info/1022/1716.htm",
+        "sha256": "f91f26f20e62915ae65e2805bb97c7168934918afae59ffc99aad021539a0ade"
+      }
+    },
+    "upc": {
+      "2014": {
+        "name": "中国石油大学（华东）",
+        "file": "kao1n7x78.xls",
+        "url": "https://gs.upc.edu.cn/_upload/article/files/5f/2e/0dda86d346d088c669282e851467/e8ab72b3-9702-4fc4-a8c2-38c4e20d265b.xls",
+        "sha256": "b83afd5ec224db539814972bcfede25d9008dfbd0b78075304b6b3d088056817"
+      },
+      "2015": {
+        "name": "中国石油大学（华东）",
+        "file": "kao1n7x73.xls",
+        "url": "https://gs.upc.edu.cn/_upload/article/files/72/9d/af13300b4c418a7e0b0dae1786ca/a4fe5983-c4e0-4603-8c71-b8fd9f44e6a6.xls",
+        "sha256": "022f328eddc7ca9b7b68630bb2af740cdf328a35360b9d2b40c0a1741c5281e8"
+      }
+    }
+  }
+}

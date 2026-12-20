@@ -22,7 +22,7 @@ export const labels = computed(() => ({
 export const titles = computed(() => ({
   college: t('College entrance', '普通高考'),
   graduate: t('Graduate entrance', '硕士研究生招生考试'),
-  civil: t('Civil service', '国家公务员考试'),
+  civil: t('Civil service', '公务员考试'),
 }))
 export const measure = (k) =>
   k === 'civil'

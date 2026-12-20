@@ -1,0 +1,1502 @@
+{
+  "2020/zsml_ss_yx_00001.pdf": {
+    "name": "数学科学学院",
+    "sha256": "30e4c91be701d309cd3e461c10bfaab1d75dd69d707328d39618db3e0af5ac4d",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00001.pdf"
+  },
+  "2020/zsml_ss_yx_00004.pdf": {
+    "name": "物理学院",
+    "sha256": "f9f3ce0c6c94efb7d90cc2a8e6b122d59d16c3ecabf736e2542ef27d23c61398",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00004.pdf"
+  },
+  "2020/zsml_ss_yx_00012.pdf": {
+    "name": "地球与空间科学学院",
+    "sha256": "5494e2a34f7437a4f5d88685c3ce5ae7d5d8a4178df0fac6efc1069abda81eb4",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00012.pdf"
+  },
+  "2020/zsml_ss_yx_00016.pdf": {
+    "name": "心理与认知科学学院",
+    "sha256": "5f41573a08da1e97dff69b8ea66a9b7bd07c10ed87cca2468c1ab30dd785f8e4",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00016.pdf"
+  },
+  "2020/zsml_ss_yx_00017.pdf": {
+    "name": "软件与微电子学院",
+    "sha256": "17a21f5dd49e2e6b0d98875b38ef550c135b38734ce9724ba03e2ed5b74c1a5b",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00017.pdf"
+  },
+  "2020/zsml_ss_yx_00018.pdf": {
+    "name": "新闻与传播学院",
+    "sha256": "122469c7f6d8bd7312d2d4cee70b553b4f5d65e16c4e589ac53ec75291c322c6",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00018.pdf"
+  },
+  "2020/zsml_ss_yx_00020.pdf": {
+    "name": "中国语言文学系",
+    "sha256": "6d5e87bf01c2c81ea5d2e27ccfbde8e5cad3ce1452fc32b717639d71d2913ef7",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00020.pdf"
+  },
+  "2020/zsml_ss_yx_00021.pdf": {
+    "name": "历史学系",
+    "sha256": "5d09672f8865660ab781ac5bf0df4d072e79e4c5097dd49a710fedd836b81a3b",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00021.pdf"
+  },
+  "2020/zsml_ss_yx_00022.pdf": {
+    "name": "考古文博学院",
+    "sha256": "f0969752bee537a15926b4b435f8a4e674fd3a526953dedf4096c4c08bc4b884",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00022.pdf"
+  },
+  "2020/zsml_ss_yx_00023.pdf": {
+    "name": "哲学系（宗教学系）",
+    "sha256": "bd4db1c0e78c6e94d4fe7dc7f3fc2b1cf38f67a63a0ae3fc8f9c77948b203927",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00023.pdf"
+  },
+  "2020/zsml_ss_yx_00024.pdf": {
+    "name": "国际关系学院",
+    "sha256": "6f54c00000301d2d04c76d88eebf247f8536bed6a2eba491407c78d841e54ef9",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00024.pdf"
+  },
+  "2020/zsml_ss_yx_00025.pdf": {
+    "name": "经济学院",
+    "sha256": "1a01e886b36a8c6b4c583e6fa9d2a006962f56fd0a37a1d9b2137544a53fc6b6",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00025.pdf"
+  },
+  "2020/zsml_ss_yx_00028.pdf": {
+    "name": "光华管理学院",
+    "sha256": "374a52768606256c5a13c14752056d0d230bb9dab9ac6107823aeb2075f4f5df",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00028.pdf"
+  },
+  "2020/zsml_ss_yx_00029.pdf": {
+    "name": "法学院",
+    "sha256": "d7ada86834c84f7be969a4605041c489d72d1a2e18aac4c4400e2c89884bd5b8",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00029.pdf"
+  },
+  "2020/zsml_ss_yx_00030.pdf": {
+    "name": "信息管理系",
+    "sha256": "b394599cc327c5ff2be83fae3a79a041b40ab7efe125f7a4ddf9cf134b9d704f",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00030.pdf"
+  },
+  "2020/zsml_ss_yx_00031.pdf": {
+    "name": "社会学系",
+    "sha256": "1d00e725f02e39b60692c53cc2811beedaee5d104174c78aa61e558b4303ecfb",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00031.pdf"
+  },
+  "2020/zsml_ss_yx_00032.pdf": {
+    "name": "政府管理学院",
+    "sha256": "12666b3269ce4203a0bc55d1298bb938dcda8d5791ce1391fd9344ff7565b8dc",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00032.pdf"
+  },
+  "2020/zsml_ss_yx_00039.pdf": {
+    "name": "外国语学院",
+    "sha256": "075507ff365ca7766f97fa9604a134511fcbade437775e902a79486ba37172a6",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00039.pdf"
+  },
+  "2020/zsml_ss_yx_00040.pdf": {
+    "name": "马克思主义学院",
+    "sha256": "c820c5b49a15bad0192c189f79368322b4adcea011787badf86c86c3832b9306",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00040.pdf"
+  },
+  "2020/zsml_ss_yx_00041.pdf": {
+    "name": "体育教研部",
+    "sha256": "5687bfef13e249372ad72627b2b4f27abbddd2e82808fa4fa097930267d3078a",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00041.pdf"
+  },
+  "2020/zsml_ss_yx_00043.pdf": {
+    "name": "艺术学院",
+    "sha256": "9dab1627e5a7cbe069b21a9c1bc374e5d506114ae5168cd46f9b9a2e0787e804",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00043.pdf"
+  },
+  "2020/zsml_ss_yx_00044.pdf": {
+    "name": "对外汉语教育学院",
+    "sha256": "92830c85897f179c10f07d8b93d66dea6ad4481963426fe56bd53762e15cd761",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00044.pdf"
+  },
+  "2020/zsml_ss_yx_00047.pdf": {
+    "name": "深圳研究生院",
+    "sha256": "4316921fe7375e54bc1d22aa2003f73e8980d0fec97a0b7abcaf8ef40c68e3f6",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00047.pdf"
+  },
+  "2020/zsml_ss_yx_00048.pdf": {
+    "name": "信息科学技术学院",
+    "sha256": "d9b730ed9ebdfe30ccbafabc35457eec9db65d25bbfb3fb122cc965ab42def99",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00048.pdf"
+  },
+  "2020/zsml_ss_yx_00062.pdf": {
+    "name": "国家发展研究院",
+    "sha256": "8a9d5954156a1b096a813c54bb2d8fa32164ebc816ce1bffaa0275afafc37094",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00062.pdf"
+  },
+  "2020/zsml_ss_yx_00067.pdf": {
+    "name": "教育学院",
+    "sha256": "b689ca70447d90c73dda7e33a5b7caabbcdf9d9d5e1497c2a9e9a8edf4e5938c",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00067.pdf"
+  },
+  "2020/zsml_ss_yx_00068.pdf": {
+    "name": "人口研究所",
+    "sha256": "f60c71731f81530413616341c11e5dbf521c3bda728b1d051526af4de6d72dc9",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00068.pdf"
+  },
+  "2020/zsml_ss_yx_00084.pdf": {
+    "name": "前沿交叉学科研究院",
+    "sha256": "c35c4892f6936135531d17340c056a52c88dcdcca30c2e6f6f075bdda2eeef6e",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00084.pdf"
+  },
+  "2020/zsml_ss_yx_00086.pdf": {
+    "name": "工学院",
+    "sha256": "09ba2b037f71add1543ded5acdb9cd0f2aaa26615b10544dc0f3b39dc3c73e68",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00086.pdf"
+  },
+  "2020/zsml_ss_yx_00126.pdf": {
+    "name": "城市与环境学院",
+    "sha256": "06a3b924b1c43ed7780f61de23d4aee2aae37d30b9257304f3f50545bf2ce65a",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00126.pdf"
+  },
+  "2020/zsml_ss_yx_00127.pdf": {
+    "name": "环境科学与工程学院",
+    "sha256": "b2779a04a46ed163e27e5832125a1d167dec997ebd57c478c377270ced617d30",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00127.pdf"
+  },
+  "2020/zsml_ss_yx_00192.pdf": {
+    "name": "歌剧研究院",
+    "sha256": "8f55aaff9cfaf8d24a0c5fa9829bec1cbd949fb278a68f16c732301a91374a8f",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00192.pdf"
+  },
+  "2020/zsml_ss_yx_00195.pdf": {
+    "name": "建筑与景观设计学院",
+    "sha256": "98736375540c925be1d1dee1eb7a399ae9b5a09d8d79559303dd3ef3ee2dc45c",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00195.pdf"
+  },
+  "2020/zsml_ss_yx_00206.pdf": {
+    "name": "新媒体研究院",
+    "sha256": "937988ab0fe2c135b4b7a23b72dab3f9a998ff6b825d226e40f364a76804c084",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00206.pdf"
+  },
+  "2020/zsml_ss_yx_00208.pdf": {
+    "name": "燕京学堂",
+    "sha256": "bc180bb87cb1cabf4d763cb97227c2e1b001b25bac38511206a05c2dad61dbd2",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00208.pdf"
+  },
+  "2020/zsml_ss_yx_00221.pdf": {
+    "name": "习近平新时代中国特色社会主义思想研究院",
+    "sha256": "db25325b20a54ae7421167df05f1b0ae5e761e2c99b4b39ba560191c84e438ba",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2020/yx/zsml_ss_yx_00221.pdf"
+  },
+  "2021/zsml_ss_yx_00001.pdf": {
+    "name": "数学科学学院",
+    "sha256": "f4d73b50c53e5074f00d494b18a5e93bb7cdd71dd59e559438409f1af2add75f",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00001.pdf"
+  },
+  "2021/zsml_ss_yx_00004.pdf": {
+    "name": "物理学院",
+    "sha256": "6cc0f940ffc11ed2bde00055dbe0b00abe52663866ccb578f6ec488d490d335d",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00004.pdf"
+  },
+  "2021/zsml_ss_yx_00012.pdf": {
+    "name": "地球与空间科学学院",
+    "sha256": "d7730cd9df51686c025805c0b05eb70d7095d40a461e5d224708661ca9472398",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00012.pdf"
+  },
+  "2021/zsml_ss_yx_00016.pdf": {
+    "name": "心理与认知科学学院",
+    "sha256": "4b10bd1f324d921c7fa90240c919b42b9933d2d43798fa2b1dd8866d31e72e6f",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00016.pdf"
+  },
+  "2021/zsml_ss_yx_00017.pdf": {
+    "name": "软件与微电子学院",
+    "sha256": "e4e94020a5a79dda039c2c32b82841b5fa04c2a79d1bc43318aae5773792daaa",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00017.pdf"
+  },
+  "2021/zsml_ss_yx_00018.pdf": {
+    "name": "新闻与传播学院",
+    "sha256": "b18e8b3691f76304c074777f3190d07bb8a8865950b67ae18d1564cae0a78d7c",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00018.pdf"
+  },
+  "2021/zsml_ss_yx_00020.pdf": {
+    "name": "中国语言文学系",
+    "sha256": "f86ca0f9df99ee55597e2a2ba30040a74be6a8954e0eda9ba2180631d7d78166",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00020.pdf"
+  },
+  "2021/zsml_ss_yx_00021.pdf": {
+    "name": "历史学系",
+    "sha256": "fe266347af95d327374e5dea29a2632e7069404fafd9ad4cfe5a77ff2dd8f631",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00021.pdf"
+  },
+  "2021/zsml_ss_yx_00022.pdf": {
+    "name": "考古文博学院",
+    "sha256": "1f54cfa8734a010ecaab92bb990562191add166ec0dd485d787113e9ed992d2c",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00022.pdf"
+  },
+  "2021/zsml_ss_yx_00023.pdf": {
+    "name": "哲学系（宗教学系）",
+    "sha256": "70d09e3e88769e9e13c684cd6734303fc5faf412eb87d1c10a288f1b0e866b99",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00023.pdf"
+  },
+  "2021/zsml_ss_yx_00024.pdf": {
+    "name": "国际关系学院",
+    "sha256": "c628a0cf19bbff998d52133983295e5950f4bd49383ed033500f251261642a9e",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00024.pdf"
+  },
+  "2021/zsml_ss_yx_00025.pdf": {
+    "name": "经济学院",
+    "sha256": "9211ebd152cbc508a9b866f221e5f45a2b9ef1b467de3ce949e8533488f8b6c3",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00025.pdf"
+  },
+  "2021/zsml_ss_yx_00028.pdf": {
+    "name": "光华管理学院",
+    "sha256": "0a1438cb6b0cad3528507844808fc8ef99a5b5e72cc6300a92063f7e93b0cd89",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00028.pdf"
+  },
+  "2021/zsml_ss_yx_00029.pdf": {
+    "name": "法学院",
+    "sha256": "89653fa23c58fdc812843d9e9e94e8519dcf1fd642158104f6b95b2bea644f68",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00029.pdf"
+  },
+  "2021/zsml_ss_yx_00030.pdf": {
+    "name": "信息管理系",
+    "sha256": "dd9a1c29cd477d2a27233f50ea9cbe3c149e12e00ff27f4422e73f36d46032f7",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00030.pdf"
+  },
+  "2021/zsml_ss_yx_00031.pdf": {
+    "name": "社会学系",
+    "sha256": "d0d7f63be36ee2315100694c4ca3a415fd3e4075fb910f27fa030d21c5399b16",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00031.pdf"
+  },
+  "2021/zsml_ss_yx_00032.pdf": {
+    "name": "政府管理学院",
+    "sha256": "628cda4b3afb824e59eb67e3e321a606da4e0df7e90045965abdee95a8a9f51b",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00032.pdf"
+  },
+  "2021/zsml_ss_yx_00039.pdf": {
+    "name": "外国语学院",
+    "sha256": "19132adedb28314383150efd49ed78a0c8736a9475a854d7cdf8f63a0a053939",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00039.pdf"
+  },
+  "2021/zsml_ss_yx_00040.pdf": {
+    "name": "马克思主义学院",
+    "sha256": "87f34841ef82baa43b0b1e0c4d907c6b48a7ec34f48af39f7201db2cd8de34a3",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00040.pdf"
+  },
+  "2021/zsml_ss_yx_00041.pdf": {
+    "name": "体育教研部",
+    "sha256": "24ee617b46e480b6f8a296daa4cd95d80928b3dddbef64fe496fcf8df0712ec0",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00041.pdf"
+  },
+  "2021/zsml_ss_yx_00043.pdf": {
+    "name": "艺术学院",
+    "sha256": "def99d1bf8299f78b0270b0edd129e2fd08a70ed95d2d7d03900d4e437c50bd6",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00043.pdf"
+  },
+  "2021/zsml_ss_yx_00044.pdf": {
+    "name": "对外汉语教育学院",
+    "sha256": "4631d0e619ebf46666387fa8f335251356f496f9e046d9fb4cf77091abefd4cd",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00044.pdf"
+  },
+  "2021/zsml_ss_yx_00047.pdf": {
+    "name": "深圳研究生院",
+    "sha256": "6b5091b70817ce86ad57ce7e875712d91fdd2a9a0ad8341946e4081876a6f290",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00047.pdf"
+  },
+  "2021/zsml_ss_yx_00048.pdf": {
+    "name": "信息科学技术学院",
+    "sha256": "947d096e6aa8d97bb634d6d466516f68bff87910b609ff263e0897685f2907aa",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00048.pdf"
+  },
+  "2021/zsml_ss_yx_00062.pdf": {
+    "name": "国家发展研究院",
+    "sha256": "2dbb6ec02d4e2dc51f82989a8dafec5d0912f2cd0ec955a7af035be231c6a25d",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00062.pdf"
+  },
+  "2021/zsml_ss_yx_00067.pdf": {
+    "name": "教育学院",
+    "sha256": "66b4f0079d9f55507926a0591d82de8081670f28e53b0eb31198de52903afc44",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00067.pdf"
+  },
+  "2021/zsml_ss_yx_00068.pdf": {
+    "name": "人口研究所",
+    "sha256": "19d74b2254ae90c932057ed6607a79e2d6bc252fb882c0009ee4a7e7832c2aee",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00068.pdf"
+  },
+  "2021/zsml_ss_yx_00084.pdf": {
+    "name": "前沿交叉学科研究院",
+    "sha256": "c1d654189d909275dfff412bb6b6f96fbd4ba62edf647525816fce017f6aa0ad",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00084.pdf"
+  },
+  "2021/zsml_ss_yx_00086.pdf": {
+    "name": "工学院",
+    "sha256": "2398b9f48e22fc208c45f3d9d41c83fe14c9f07e2d82d1629191d66696bff5c5",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00086.pdf"
+  },
+  "2021/zsml_ss_yx_00126.pdf": {
+    "name": "城市与环境学院",
+    "sha256": "9e9e82df90712edbd91b7d4be6ce5089101ff360afc7980c1d48949b200bf1c3",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00126.pdf"
+  },
+  "2021/zsml_ss_yx_00127.pdf": {
+    "name": "环境科学与工程学院",
+    "sha256": "16fe4f13f9b52ea55752085975f3658c8aaea68cb557e3e19ec5f59880368dbc",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00127.pdf"
+  },
+  "2021/zsml_ss_yx_00192.pdf": {
+    "name": "歌剧研究院",
+    "sha256": "d1fe31456027e732a693641fe23892849d75c1ab5f4a85b7c47c57b0e8608bd6",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00192.pdf"
+  },
+  "2021/zsml_ss_yx_00195.pdf": {
+    "name": "建筑与景观设计学院",
+    "sha256": "d09d8e60d57a57e80c66339997055b0ea2e8b2307d510b455e0a22b448b4efa2",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00195.pdf"
+  },
+  "2021/zsml_ss_yx_00206.pdf": {
+    "name": "新媒体研究院",
+    "sha256": "50598f8608c6cd3fb6b58ee0f6f7ce1fd5f8834f6a9ee01d6f62d69f3a2c291d",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00206.pdf"
+  },
+  "2021/zsml_ss_yx_00208.pdf": {
+    "name": "燕京学堂",
+    "sha256": "7521a00758501613105baab92f5f49e5ae16a0702b7c40886d084d9ae051d68e",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2021/yx/zsml_ss_yx_00208.pdf"
+  },
+  "2022/zsml_ss_yx_00001.pdf": {
+    "name": "数学科学学院",
+    "sha256": "c31abcc4909ae8ad3fd15ca2c45eb9f112e850a716c7b555f9cd369ae3af7015",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00001.pdf"
+  },
+  "2022/zsml_ss_yx_00004.pdf": {
+    "name": "物理学院",
+    "sha256": "1e13bcba2fc9b312dd7a5787e405e47f1a74c42530c9d126a0a43df4bf1cd201",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00004.pdf"
+  },
+  "2022/zsml_ss_yx_00012.pdf": {
+    "name": "地球与空间科学学院",
+    "sha256": "622f2c045aa7a39448e64087acebde049597e7e499f683fccdb7915ff0dd230e",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00012.pdf"
+  },
+  "2022/zsml_ss_yx_00016.pdf": {
+    "name": "心理与认知科学学院",
+    "sha256": "7a991829a709623652411e85a4ec966d9a4153ee880a4d4576284b510219c025",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00016.pdf"
+  },
+  "2022/zsml_ss_yx_00017.pdf": {
+    "name": "软件与微电子学院",
+    "sha256": "fe66dc8dec9f1164f95b05a783a33ebef3f11c35dda14cc4a72f014c20808bfb",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00017.pdf"
+  },
+  "2022/zsml_ss_yx_00018.pdf": {
+    "name": "新闻与传播学院",
+    "sha256": "e3c6c587ddc537314b02f63fff2120ceeab80f623951dbcc3acfa9826e0e86c1",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00018.pdf"
+  },
+  "2022/zsml_ss_yx_00020.pdf": {
+    "name": "中国语言文学系",
+    "sha256": "12f27f29ed678f0236cff5d56b366ce02157d154f949e53576c278df5b87375e",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00020.pdf"
+  },
+  "2022/zsml_ss_yx_00021.pdf": {
+    "name": "历史学系",
+    "sha256": "f50ca4682879234fc8794259a2f04717be615489338adffb53b01acf81542f55",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00021.pdf"
+  },
+  "2022/zsml_ss_yx_00022.pdf": {
+    "name": "考古文博学院",
+    "sha256": "e92377e2b079dba8ffbc0faebba44ba56961251cf6f64512d0a6dbb18b11cbe3",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00022.pdf"
+  },
+  "2022/zsml_ss_yx_00023.pdf": {
+    "name": "哲学系（宗教学系）",
+    "sha256": "a89873bd52673d6adbe45006941b7ec6b29b1ae03b5168a4fbcd92a40f8a4636",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00023.pdf"
+  },
+  "2022/zsml_ss_yx_00024.pdf": {
+    "name": "国际关系学院",
+    "sha256": "41c50b2ebc2296c0325234675cb5fc55e191d090007f4c34a23671c7f3b4a51f",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00024.pdf"
+  },
+  "2022/zsml_ss_yx_00025.pdf": {
+    "name": "经济学院",
+    "sha256": "15d93a5e502dc9c7eef935cc5339d5571ce9acefb3018e8443e2c6e45d58d2a1",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00025.pdf"
+  },
+  "2022/zsml_ss_yx_00028.pdf": {
+    "name": "光华管理学院",
+    "sha256": "a4f9ff68e56dd452cc95df49b960b37ddb0ccb579f2533e2f9dbbd0d1c777a2d",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00028.pdf"
+  },
+  "2022/zsml_ss_yx_00029.pdf": {
+    "name": "法学院",
+    "sha256": "a98bed863763678bbf6fcb5b977ec61c6e3a4609a452e0ac5fcdc847c978d1e0",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00029.pdf"
+  },
+  "2022/zsml_ss_yx_00030.pdf": {
+    "name": "信息管理系",
+    "sha256": "0d30e093864b59fbc04bf4f6b424b0b4b83b0fb959ef368d20b030af214a8d31",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00030.pdf"
+  },
+  "2022/zsml_ss_yx_00031.pdf": {
+    "name": "社会学系",
+    "sha256": "5a5efe14038ba53e6b6dfb72bd95efc6fe1ba519179de0f61ac2168fb0c74460",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00031.pdf"
+  },
+  "2022/zsml_ss_yx_00032.pdf": {
+    "name": "政府管理学院",
+    "sha256": "dcad15d90cd2c1db73f4edfa305443de8753d7f1906e2634db054efa2e67b81b",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00032.pdf"
+  },
+  "2022/zsml_ss_yx_00039.pdf": {
+    "name": "外国语学院",
+    "sha256": "99a4bbd6796ec28952a2f7ae0ab2def460e3df9c5df35ead0c9f001b8c9b92bf",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00039.pdf"
+  },
+  "2022/zsml_ss_yx_00040.pdf": {
+    "name": "马克思主义学院",
+    "sha256": "8f7f5c5d1844e79aada2857ac2fec52e67d19e79dfd32254c95a3cbb5b34050d",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00040.pdf"
+  },
+  "2022/zsml_ss_yx_00041.pdf": {
+    "name": "体育教研部",
+    "sha256": "31226e4dcabbb4e63e90b99596183aebb3171d68f66fb5e26362b57c2e2f040c",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00041.pdf"
+  },
+  "2022/zsml_ss_yx_00043.pdf": {
+    "name": "艺术学院",
+    "sha256": "1b5098a5ee5811e062c23157fc1bb469b3413b6bb2c0d174fa30ddc556d9a554",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00043.pdf"
+  },
+  "2022/zsml_ss_yx_00044.pdf": {
+    "name": "对外汉语教育学院",
+    "sha256": "1d87669fe651ec22511ce3485e6c47226cf03f4b3ed344a7bdcb70d91a052a43",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00044.pdf"
+  },
+  "2022/zsml_ss_yx_00047.pdf": {
+    "name": "深圳研究生院",
+    "sha256": "45a7c09d1aa93f57720f70cdf7a75744d0e0ecc83201c6579af531a23e411142",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00047.pdf"
+  },
+  "2022/zsml_ss_yx_00048.pdf": {
+    "name": "信息科学技术学院",
+    "sha256": "81b5dd8e8032ff623bfbc4a3ef77cd8a74b460c05372e31e512e6b561e3baa34",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00048.pdf"
+  },
+  "2022/zsml_ss_yx_00062.pdf": {
+    "name": "国家发展研究院",
+    "sha256": "50c910b8c5f2f19399eab1702f9710e8e3d0b39835d119a9edd52b825e7eccd0",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00062.pdf"
+  },
+  "2022/zsml_ss_yx_00067.pdf": {
+    "name": "教育学院",
+    "sha256": "a155d09f9c5f6abe345a01ab4e12dc3c2889f2b73ae98481cf7c9c274221711a",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00067.pdf"
+  },
+  "2022/zsml_ss_yx_00068.pdf": {
+    "name": "人口研究所",
+    "sha256": "d8d5e1a9b48db96e2e755f83ea88612681e43fa42e1dbd55e36fe7fb47cc2472",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00068.pdf"
+  },
+  "2022/zsml_ss_yx_00084.pdf": {
+    "name": "前沿交叉学科研究院",
+    "sha256": "59b99f7c0c94f90d19bdf43d65300d72780ddb67ece62f704673e23f6a7328fa",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00084.pdf"
+  },
+  "2022/zsml_ss_yx_00086.pdf": {
+    "name": "工学院",
+    "sha256": "5cce2a894fda054b30a9f37aa9ddf851178200970dddb145c46502b2d465c723",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00086.pdf"
+  },
+  "2022/zsml_ss_yx_00126.pdf": {
+    "name": "城市与环境学院",
+    "sha256": "d58119571d85d25a832274424f460345b4166b83d3cbc3a0840efea96c0128c0",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00126.pdf"
+  },
+  "2022/zsml_ss_yx_00127.pdf": {
+    "name": "环境科学与工程学院",
+    "sha256": "bb5d4f38c3d3eb0e859d52507835c3e58e3bcbd7a293e58b847657506869aaf7",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00127.pdf"
+  },
+  "2022/zsml_ss_yx_00192.pdf": {
+    "name": "歌剧研究院",
+    "sha256": "5defa512fbfbc21df1712e895790f488af46cf82ad98daedde9513a5d9752baf",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00192.pdf"
+  },
+  "2022/zsml_ss_yx_00195.pdf": {
+    "name": "建筑与景观设计学院",
+    "sha256": "244ebdacfb0191d8f65162af5e5cfff560ef8e6d64d2742fbe626e1c5662bfad",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00195.pdf"
+  },
+  "2022/zsml_ss_yx_00206.pdf": {
+    "name": "新媒体研究院",
+    "sha256": "9d73645ac9f90d5c4c4b035555e53c08988c3907eec57dfba87607a3981db8a7",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00206.pdf"
+  },
+  "2022/zsml_ss_yx_00208.pdf": {
+    "name": "燕京学堂",
+    "sha256": "bad690330758f187b5420e3cc9bcde7f529cc6c9e09094deb4303d688f9a53e0",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00208.pdf"
+  },
+  "2022/zsml_ss_yx_00221.pdf": {
+    "name": "习近平新时代中国特色社会主义思想研究院",
+    "sha256": "3e838e32455d0b68f47c29b75e662493d8af1479f4a95f839092e661f8089ac0",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2022/yx/zsml_ss_yx_00221.pdf"
+  },
+  "2023/zsml_ss_yx_00001.pdf": {
+    "name": "数学科学学院",
+    "sha256": "74cadd28eb56a943643fe27ca93ae6338443aa9be4cf4348d7705b2d4a32a3ed",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00001.pdf"
+  },
+  "2023/zsml_ss_yx_00004.pdf": {
+    "name": "物理学院",
+    "sha256": "3cf60fb4677b6cb26696f4dfcbdbfef6830136a604fc482342306d3a3b58616c",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00004.pdf"
+  },
+  "2023/zsml_ss_yx_00012.pdf": {
+    "name": "地球与空间科学学院",
+    "sha256": "2b8c4715b5679643400f5d512eb25960550855ecd86ddad34fce8b3d6f3f5b2b",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00012.pdf"
+  },
+  "2023/zsml_ss_yx_00016.pdf": {
+    "name": "心理与认知科学学院",
+    "sha256": "b39bb0765c48e6092d81dd666271b45e87bfc5cc01559e5c505f2daeede1eaad",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00016.pdf"
+  },
+  "2023/zsml_ss_yx_00017.pdf": {
+    "name": "软件与微电子学院",
+    "sha256": "e5e0ec43519c1cc13486a38a6bbebe612142c03bc65aa6391277742c46594ad4",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00017.pdf"
+  },
+  "2023/zsml_ss_yx_00018.pdf": {
+    "name": "新闻与传播学院",
+    "sha256": "00bfd97a1109c43f0be7d7683db14eea3a2ac25334d9d13399bb5108fba13907",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00018.pdf"
+  },
+  "2023/zsml_ss_yx_00020.pdf": {
+    "name": "中国语言文学系",
+    "sha256": "6348d4a1a2d3370b5d3ff0b14b15b99e0dcf2707e643dcc02f8c1832656660bc",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00020.pdf"
+  },
+  "2023/zsml_ss_yx_00021.pdf": {
+    "name": "历史学系",
+    "sha256": "dc1e6b568a946758f9b69b3c3d35ac4b80970281f5d9d0269066978813466293",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00021.pdf"
+  },
+  "2023/zsml_ss_yx_00022.pdf": {
+    "name": "考古文博学院",
+    "sha256": "ca3db4c2f1271774300eff9c4baad89e633f56d6314849cbf641c17e8e1a49ea",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00022.pdf"
+  },
+  "2023/zsml_ss_yx_00023.pdf": {
+    "name": "哲学系（宗教学系）",
+    "sha256": "f3222f556e62b4a40cb20ca9eed37915690ed1c4b18c3bb7d0ccd9d5d72bc55b",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00023.pdf"
+  },
+  "2023/zsml_ss_yx_00024.pdf": {
+    "name": "国际关系学院",
+    "sha256": "c2aac0b8bfb26ca7b0228fcf43d2e66688068b84197fb427aa539948e3bd476c",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00024.pdf"
+  },
+  "2023/zsml_ss_yx_00025.pdf": {
+    "name": "经济学院",
+    "sha256": "64ed14cf30da0b665cf6a6b3af93a40561957febadaa4da0e6540c29424c84d0",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00025.pdf"
+  },
+  "2023/zsml_ss_yx_00028.pdf": {
+    "name": "光华管理学院",
+    "sha256": "bac4c91f6106ae2a786ea1dd00ea28ec54bf53e398f733808b4c2c4bc4b38136",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00028.pdf"
+  },
+  "2023/zsml_ss_yx_00029.pdf": {
+    "name": "法学院",
+    "sha256": "f9bd66baf6ff96078490a10eebf9bcc585820ad85e38ca119f18f7f1f9a5f576",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00029.pdf"
+  },
+  "2023/zsml_ss_yx_00030.pdf": {
+    "name": "信息管理系",
+    "sha256": "94c2d4b04c0c086497cc18b34cd507606672e2b114d8316c3907d2b7ca0815f2",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00030.pdf"
+  },
+  "2023/zsml_ss_yx_00031.pdf": {
+    "name": "社会学系",
+    "sha256": "3e91394347b82d178b2de85aa19fe1479921cddb1b65a17aa6c7c9b430a47bd6",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00031.pdf"
+  },
+  "2023/zsml_ss_yx_00032.pdf": {
+    "name": "政府管理学院",
+    "sha256": "59e3abe266d3317e4550b5b90395aa83f45c517ac9a65b7208db2539b019a4c6",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00032.pdf"
+  },
+  "2023/zsml_ss_yx_00039.pdf": {
+    "name": "外国语学院",
+    "sha256": "ae22b6d0209f027997eb10f799ba7c7fb8774f4fe2ea690ee971cea8641354fe",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00039.pdf"
+  },
+  "2023/zsml_ss_yx_00040.pdf": {
+    "name": "马克思主义学院",
+    "sha256": "873156880355935822f7d541046bd6d56f2b9541b3589365ee6ba501d53760a4",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00040.pdf"
+  },
+  "2023/zsml_ss_yx_00041.pdf": {
+    "name": "体育教研部",
+    "sha256": "64ad686886ea718c92d8abce8fa6a6402bab1626524167672f1af20b392c18c0",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00041.pdf"
+  },
+  "2023/zsml_ss_yx_00043.pdf": {
+    "name": "艺术学院",
+    "sha256": "6453df0fef35fbdfc9847f11fb875a410b85d010284857628e6e756f0e2f9a6e",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00043.pdf"
+  },
+  "2023/zsml_ss_yx_00044.pdf": {
+    "name": "对外汉语教育学院",
+    "sha256": "d264d18eb9a72c86ab9edb2815fac574cf7d480f9e8d0f312e232e8c6130bdf6",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00044.pdf"
+  },
+  "2023/zsml_ss_yx_00047.pdf": {
+    "name": "深圳研究生院",
+    "sha256": "69df9146ca3054030e9554ec31dfbfd7226c7fa38fee56b0b6719563642927dc",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00047.pdf"
+  },
+  "2023/zsml_ss_yx_00062.pdf": {
+    "name": "国家发展研究院",
+    "sha256": "973ffce6eb64270ba7c6a0da75237661589d043c0d92626dc15e15370daa47d9",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00062.pdf"
+  },
+  "2023/zsml_ss_yx_00067.pdf": {
+    "name": "教育学院",
+    "sha256": "6c37c430e32a38c902225117c2aa6cf676dcfed56b1cc01180634dfe532710a8",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00067.pdf"
+  },
+  "2023/zsml_ss_yx_00068.pdf": {
+    "name": "人口研究所",
+    "sha256": "f1aa3736891b6fce8ca73d2ccf8622ad4522f32e995179531b7414e363bfe08a",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00068.pdf"
+  },
+  "2023/zsml_ss_yx_00084.pdf": {
+    "name": "前沿交叉学科研究院",
+    "sha256": "b452e630a4b55ec24dc6a00b20af6dc2ff044c0b31f4a0a9744e7ed7093a5e2a",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00084.pdf"
+  },
+  "2023/zsml_ss_yx_00086.pdf": {
+    "name": "工学院",
+    "sha256": "621ef1c29337007e326fb080da4a01addd781e197c1409da49340aeb43b9ecb1",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00086.pdf"
+  },
+  "2023/zsml_ss_yx_00100.pdf": {
+    "name": "集成电路学院",
+    "sha256": "55e06d22028afa4e5dc3e46f96a9f8e2154e8ad2cabbe9eb3951a55fbfcb87c4",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00100.pdf"
+  },
+  "2023/zsml_ss_yx_00101.pdf": {
+    "name": "计算机学院",
+    "sha256": "ac772860eefc72e36c032243696479e866e69a5a8a06712561fc2d0b9352dc32",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00101.pdf"
+  },
+  "2023/zsml_ss_yx_00106.pdf": {
+    "name": "智能学院",
+    "sha256": "5c29e192e019e1f27c1068a15b45d210b213c290f6024435343b227445dd6fb0",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00106.pdf"
+  },
+  "2023/zsml_ss_yx_00107.pdf": {
+    "name": "电子学院",
+    "sha256": "b316eb5e7b8d53292271517ddf2e01aff9596b7ebc4cef61b8ec00ed001dfa71",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00107.pdf"
+  },
+  "2023/zsml_ss_yx_00126.pdf": {
+    "name": "城市与环境学院",
+    "sha256": "ba12bee6b7a674aff6fd83e9c8808392c15bd1cd67d5f831a1a6a298dcd2e2de",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00126.pdf"
+  },
+  "2023/zsml_ss_yx_00127.pdf": {
+    "name": "环境科学与工程学院",
+    "sha256": "056cb823d42fc15d2f9a5fec7156323c1e4ee32ef9acae1b34adca1be2e2681e",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00127.pdf"
+  },
+  "2023/zsml_ss_yx_00192.pdf": {
+    "name": "歌剧研究院",
+    "sha256": "40c7d688e1603dbd8295b9f3f5df7a551ab1974fbf140ee996ff65db6b5e8d8b",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00192.pdf"
+  },
+  "2023/zsml_ss_yx_00195.pdf": {
+    "name": "建筑与景观设计学院",
+    "sha256": "bec6523990ad1f994ebe37d165371f636a0b36c4966c827306a896be9b3c4ae3",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00195.pdf"
+  },
+  "2023/zsml_ss_yx_00206.pdf": {
+    "name": "新媒体研究院",
+    "sha256": "aa18c2050d4aaefa199628cd59c2e552a6717d75fb01cb8775d25e9ccd4dfeb3",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00206.pdf"
+  },
+  "2023/zsml_ss_yx_00208.pdf": {
+    "name": "燕京学堂",
+    "sha256": "28d8ac76877b58891d9b550c3d6cd421a838c493793fd3bf9708ad12268281bc",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00208.pdf"
+  },
+  "2023/zsml_ss_yx_00221.pdf": {
+    "name": "习近平新时代中国特色社会主义思想研究院",
+    "sha256": "cb1dfa7a09edf167d6905079c24b951202c698591ec1dccff68b993309455ffc",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00221.pdf"
+  },
+  "2023/zsml_ss_yx_00232.pdf": {
+    "name": "材料科学与工程学院",
+    "sha256": "115f46e6c8926fceb54c5b165590c184a9351a947a4833e2e06c219886a48ba5",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00232.pdf"
+  },
+  "2023/zsml_ss_yx_00233.pdf": {
+    "name": "未来技术学院",
+    "sha256": "9c6726697b4d81ba5771b9088580b2e916e74151d347bc5414724e586ca3e909",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2023/yx/zsml_ss_yx_00233.pdf"
+  },
+  "2024/zsml_ss_yx_00001.pdf": {
+    "name": "数学科学学院",
+    "sha256": "42e92306d1980e54b89d9d61058b4f920d308eb179a8369742beaadd192eb1d5",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00001.pdf"
+  },
+  "2024/zsml_ss_yx_00004.pdf": {
+    "name": "物理学院",
+    "sha256": "65efa31dd5f23035535d45ef13dad798a02410315d914423ef61bdfb62a958fa",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00004.pdf"
+  },
+  "2024/zsml_ss_yx_00012.pdf": {
+    "name": "地球与空间科学学院",
+    "sha256": "d6d6a610962d9786858bb3c5f2dcc3c25bd68852d0a81f0209a5bc6ccb2d71b5",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00012.pdf"
+  },
+  "2024/zsml_ss_yx_00016.pdf": {
+    "name": "心理与认知科学学院",
+    "sha256": "c3cf1573b2e95ec2b38c7034c03ba50a50505b47cbde5418018c183a10a3c1f4",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00016.pdf"
+  },
+  "2024/zsml_ss_yx_00017.pdf": {
+    "name": "软件与微电子学院",
+    "sha256": "cc6ef48f6fa8db7aafa2fbd773cd6ddbf80f972b67c245856a62911bfd87daf9",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00017.pdf"
+  },
+  "2024/zsml_ss_yx_00018.pdf": {
+    "name": "新闻与传播学院",
+    "sha256": "51f6b812f77e78a5b71d5f25afd9000868f8cfbf11b1d7f43a11239ebe76c981",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00018.pdf"
+  },
+  "2024/zsml_ss_yx_00020.pdf": {
+    "name": "中国语言文学系",
+    "sha256": "2af48772fa4ef010bd33be04642745ab9908c2a236f73a9c1b4e341a062c958c",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00020.pdf"
+  },
+  "2024/zsml_ss_yx_00021.pdf": {
+    "name": "历史学系",
+    "sha256": "bb19a30dc141cdcc47a6ddb8f07b60945a9b884fb0f953d3d3dac278ab77089d",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00021.pdf"
+  },
+  "2024/zsml_ss_yx_00022.pdf": {
+    "name": "考古文博学院",
+    "sha256": "dac5ad7c12c6ecc4316bca5d4045e12353a49a0ae8a1b9c9e1a2ca847709cc74",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00022.pdf"
+  },
+  "2024/zsml_ss_yx_00023.pdf": {
+    "name": "哲学系（宗教学系）",
+    "sha256": "bfff3396d19ab8c5eaafa254defc24063889bd985a7e1cc8a39b41d08408ebde",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00023.pdf"
+  },
+  "2024/zsml_ss_yx_00024.pdf": {
+    "name": "国际关系学院",
+    "sha256": "92179cd9902d1720b9af15ab4e6bdeebcf8fe869c0740eed98cdebff63993595",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00024.pdf"
+  },
+  "2024/zsml_ss_yx_00025.pdf": {
+    "name": "经济学院",
+    "sha256": "61bc7f9a2ad32156a34796006a041322bf9155c4642a310fe7a2206d6d65f90a",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00025.pdf"
+  },
+  "2024/zsml_ss_yx_00028.pdf": {
+    "name": "光华管理学院",
+    "sha256": "067bcfb5fd7a7a503cfad0f3dc9009a2c504c5f45c7aa0c759ea8d16cdf02b85",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00028.pdf"
+  },
+  "2024/zsml_ss_yx_00029.pdf": {
+    "name": "法学院",
+    "sha256": "d0ef2a2fba85d8e1ff71a0cbf68970b97556d3186172f6534c8f92acece9d1fa",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00029.pdf"
+  },
+  "2024/zsml_ss_yx_00030.pdf": {
+    "name": "信息管理系",
+    "sha256": "d27e0021c58c2ac6d82467c201620c67527db3bfc67cc903cc00b29575d787fe",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00030.pdf"
+  },
+  "2024/zsml_ss_yx_00031.pdf": {
+    "name": "社会学系",
+    "sha256": "298f298a08b77639d28a2248f655cebd270ea728b9623d9860e254b255451f1f",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00031.pdf"
+  },
+  "2024/zsml_ss_yx_00032.pdf": {
+    "name": "政府管理学院",
+    "sha256": "50efb0f20dbb01718a50fd105b217c1780712ad0a5430cab981e3bcce280dd8f",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00032.pdf"
+  },
+  "2024/zsml_ss_yx_00039.pdf": {
+    "name": "外国语学院",
+    "sha256": "0ef491294072d31842ab2fabe03ba926ef38eae3f49f6ad4c5e81de99579c9e3",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00039.pdf"
+  },
+  "2024/zsml_ss_yx_00040.pdf": {
+    "name": "马克思主义学院",
+    "sha256": "edb595a2e1a51500d89a069366b91281f6d6a91293f638ad7f4d9357a8470490",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00040.pdf"
+  },
+  "2024/zsml_ss_yx_00041.pdf": {
+    "name": "体育教研部",
+    "sha256": "19988b71464a189034b782ff65896aedecb8ab64e382c2a4d75c9b425fcd0937",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00041.pdf"
+  },
+  "2024/zsml_ss_yx_00043.pdf": {
+    "name": "艺术学院",
+    "sha256": "27193420e408461b847bc6882502307b1d54a56e1c51e088a24ea2b2dff01c56",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00043.pdf"
+  },
+  "2024/zsml_ss_yx_00044.pdf": {
+    "name": "对外汉语教育学院",
+    "sha256": "51feba60a80ab582fe3d7d689d0a9c2fbb6b214cfca5281c4126f9a478cd1ce7",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00044.pdf"
+  },
+  "2024/zsml_ss_yx_00047.pdf": {
+    "name": "深圳研究生院",
+    "sha256": "5f4311328a64e10f722b3c0da23194cac3543823545274814eaddc5782ec855f",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00047.pdf"
+  },
+  "2024/zsml_ss_yx_00062.pdf": {
+    "name": "国家发展研究院",
+    "sha256": "ddab76baeb09a89536f794c87f5a8de39d72d6ada5061a381522c3ffdd1cd024",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00062.pdf"
+  },
+  "2024/zsml_ss_yx_00067.pdf": {
+    "name": "教育学院",
+    "sha256": "9447d0b0311175720bd0475fd7dd8e45b1b6eb0aec125a3b1501191bec240c58",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00067.pdf"
+  },
+  "2024/zsml_ss_yx_00068.pdf": {
+    "name": "人口研究所",
+    "sha256": "347ff390d5bc78beda5fa031aa1cde0d11c7356282754fd55c62da0ac856dbe4",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00068.pdf"
+  },
+  "2024/zsml_ss_yx_00084.pdf": {
+    "name": "前沿交叉学科研究院",
+    "sha256": "2f7e79dd98cbdf437c2c83ef9f943c89c3596af12442f48bc16bfd141ded9291",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00084.pdf"
+  },
+  "2024/zsml_ss_yx_00086.pdf": {
+    "name": "工学院",
+    "sha256": "28b88827827840959f876eb52f623328d740f62fe177defb0148c0da35b337a0",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00086.pdf"
+  },
+  "2024/zsml_ss_yx_00100.pdf": {
+    "name": "集成电路学院",
+    "sha256": "392c8dbcb51a641f2acd6cb02925a88e1f14ef9332107c9a0b0ee8a144334770",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00100.pdf"
+  },
+  "2024/zsml_ss_yx_00101.pdf": {
+    "name": "计算机学院",
+    "sha256": "7e4a74e2c30ed4a38770b7a76df021cc9ae7f5bd7611fece38fd0a0dc3fb2a91",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00101.pdf"
+  },
+  "2024/zsml_ss_yx_00106.pdf": {
+    "name": "智能学院",
+    "sha256": "3dc1fc4ad79b5be27b21df290f5dc10a1cedef26fdc416070c25bfb3f9fd45c3",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00106.pdf"
+  },
+  "2024/zsml_ss_yx_00107.pdf": {
+    "name": "电子学院",
+    "sha256": "c6690e3d7f3b34305c2cc12b2f298e46fbe13716c4c43b2e6206ff01bafda110",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00107.pdf"
+  },
+  "2024/zsml_ss_yx_00126.pdf": {
+    "name": "城市与环境学院",
+    "sha256": "0fde63cfb2e754b058efa522d84de8c090094c19dfc64f0e3dd11071e8f5300c",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00126.pdf"
+  },
+  "2024/zsml_ss_yx_00127.pdf": {
+    "name": "环境科学与工程学院",
+    "sha256": "2ef3bbaca62a17f166d151d64605e7307ceed69ced0cd43e01b20f0ff70ee907",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00127.pdf"
+  },
+  "2024/zsml_ss_yx_00192.pdf": {
+    "name": "歌剧研究院",
+    "sha256": "ce7cbc97f3cf92df5bc281060321454c0e7fd1cfa63e9f9b792daa875c79d7a8",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00192.pdf"
+  },
+  "2024/zsml_ss_yx_00195.pdf": {
+    "name": "建筑与景观设计学院",
+    "sha256": "54b375822d9d4b09ea6d95c658ea2a4a7eb9904f9e54000d3db71b7c48de42b0",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00195.pdf"
+  },
+  "2024/zsml_ss_yx_00206.pdf": {
+    "name": "新媒体研究院",
+    "sha256": "70c24bf993963e37365b241923e9aad2b2a9af9070a111da3d894a84b379791d",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00206.pdf"
+  },
+  "2024/zsml_ss_yx_00208.pdf": {
+    "name": "燕京学堂",
+    "sha256": "edb4869ab06092f138f0311431e68153d6f9e171801173eff14e9085b6d70006",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00208.pdf"
+  },
+  "2024/zsml_ss_yx_00221.pdf": {
+    "name": "习近平新时代中国特色社会主义思想研究院",
+    "sha256": "df19fe7b0cc6a90772be64674e8008308f79d8ee00115f3fe3d3cd8d6025c8b4",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2024/yx/zsml_ss_yx_00221.pdf"
+  },
+  "2025/zsml_ss_yx_00001.pdf": {
+    "name": "数学科学学院",
+    "sha256": "4d0c466016eb87aa302b84212e8a061e3de93295ccfb59f8941b6968c9d969a2",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00001.pdf"
+  },
+  "2025/zsml_ss_yx_00004.pdf": {
+    "name": "物理学院",
+    "sha256": "197233cf068c8d2bf882964725d2c7a9eb37747055952ee037a566ecd6d011c5",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00004.pdf"
+  },
+  "2025/zsml_ss_yx_00012.pdf": {
+    "name": "地球与空间科学学院",
+    "sha256": "25ca69170a195bbe6b1bf5ef56dff42c3e05ed6deda6693531bd1cf29c09bb4c",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00012.pdf"
+  },
+  "2025/zsml_ss_yx_00016.pdf": {
+    "name": "心理与认知科学学院",
+    "sha256": "0988ea1635b86a732cacf2f0045e51ba24f4d29ecc75351b3cf6491e2289ceb5",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00016.pdf"
+  },
+  "2025/zsml_ss_yx_00017.pdf": {
+    "name": "软件与微电子学院",
+    "sha256": "feb9b0e1efc4f68e23084b1e87cc2099c05eb1ca89296b5c8078b0c750844f89",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00017.pdf"
+  },
+  "2025/zsml_ss_yx_00018.pdf": {
+    "name": "新闻与传播学院",
+    "sha256": "9355ec2b865b4fed0c62386227e953d5ef61351d77e5619a427210a71bb8aa60",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00018.pdf"
+  },
+  "2025/zsml_ss_yx_00020.pdf": {
+    "name": "中国语言文学系",
+    "sha256": "5ef0ba46a56d345bd1cb542b1920b8c78c2a7aeaac11a2e7b6c110904a145081",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00020.pdf"
+  },
+  "2025/zsml_ss_yx_00021.pdf": {
+    "name": "历史学系",
+    "sha256": "c175daceaa89b5a3625adb526a1fa4d6dfb89e03e9fbb4486afef68b77d9fd20",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00021.pdf"
+  },
+  "2025/zsml_ss_yx_00022.pdf": {
+    "name": "考古文博学院",
+    "sha256": "e64712485dafa7ae4dcdf1e914ee2583edec050b764a84c58098d173b654ad6c",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00022.pdf"
+  },
+  "2025/zsml_ss_yx_00023.pdf": {
+    "name": "哲学系（宗教学系）",
+    "sha256": "dd50cf7e86787a2e306f6829987f1377b94cacad76a7ac72e6de37c2cdf16018",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00023.pdf"
+  },
+  "2025/zsml_ss_yx_00024.pdf": {
+    "name": "国际关系学院",
+    "sha256": "e463c47a96cd1211d6fb98cce8f9d071531d38ce89c6d6b482a945ac71fc2c7b",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00024.pdf"
+  },
+  "2025/zsml_ss_yx_00025.pdf": {
+    "name": "经济学院",
+    "sha256": "3961ff5f36b0fef616967ac730288c14cb1ededec736ff33a67f9a94948659b0",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00025.pdf"
+  },
+  "2025/zsml_ss_yx_00028.pdf": {
+    "name": "光华管理学院",
+    "sha256": "712b903f4131862bd529f75fc4787c474853eb9553516fa50a2253356a97c741",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00028.pdf"
+  },
+  "2025/zsml_ss_yx_00029.pdf": {
+    "name": "法学院",
+    "sha256": "bd321cac02899d4e51aa81130235854ba674f5f680f71eeef09f112c3d294f04",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00029.pdf"
+  },
+  "2025/zsml_ss_yx_00030.pdf": {
+    "name": "信息管理系",
+    "sha256": "89f1c7693c7f41c3eba342ab6a7ecb31269e3612c229643269ae02cc7077b7ed",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00030.pdf"
+  },
+  "2025/zsml_ss_yx_00031.pdf": {
+    "name": "社会学系",
+    "sha256": "a1e51b4845fca716b982d56943a0fe3f8f9f801f654adf64222484193a158b9a",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00031.pdf"
+  },
+  "2025/zsml_ss_yx_00032.pdf": {
+    "name": "政府管理学院",
+    "sha256": "5b5adb4058135adc50aee4a10ccdf2d46bae597bc4d4872515e517a8ab50dadb",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00032.pdf"
+  },
+  "2025/zsml_ss_yx_00039.pdf": {
+    "name": "外国语学院",
+    "sha256": "74768718e4b5eb6fa618550dc681a3ff254dd81eaadb9b30eee5a819d8724708",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00039.pdf"
+  },
+  "2025/zsml_ss_yx_00040.pdf": {
+    "name": "马克思主义学院",
+    "sha256": "63ba0cb55623d8a64d3e6224d71517e81df9f37b9b4d8d4d392c03f3f1e5325c",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00040.pdf"
+  },
+  "2025/zsml_ss_yx_00041.pdf": {
+    "name": "体育教研部",
+    "sha256": "8da1056dc819b1ad09bc4ab5100c97b12c981364ea0901148dc91487d4370c35",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00041.pdf"
+  },
+  "2025/zsml_ss_yx_00043.pdf": {
+    "name": "艺术学院",
+    "sha256": "0b854ade650a3183835775a919c42076831773f0f1e0aff79f0c60c4e79b509b",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00043.pdf"
+  },
+  "2025/zsml_ss_yx_00044.pdf": {
+    "name": "对外汉语教育学院",
+    "sha256": "8d05195e1f7c45c10d662b4163cf2e848476f23e571babd36d9d2cc3ca31e935",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00044.pdf"
+  },
+  "2025/zsml_ss_yx_00047.pdf": {
+    "name": "深圳研究生院",
+    "sha256": "d0598bb24bbbcf7bf955bdef0af57eb00acc928cd41399fa51f01814d7484ed7",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00047.pdf"
+  },
+  "2025/zsml_ss_yx_00062.pdf": {
+    "name": "国家发展研究院",
+    "sha256": "583ee57d8b22b58c575057f5c284137be4ae653080c16e469d45029f34a31b0c",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00062.pdf"
+  },
+  "2025/zsml_ss_yx_00067.pdf": {
+    "name": "教育学院",
+    "sha256": "83761c99157c99f31f3f907cd21a08393d8457b773d09beb2dda003424088b8d",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00067.pdf"
+  },
+  "2025/zsml_ss_yx_00068.pdf": {
+    "name": "人口研究所",
+    "sha256": "9cb886aff3587568b78df073a8bd840d32378d4934cd00c3446233f03b182fb4",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00068.pdf"
+  },
+  "2025/zsml_ss_yx_00084.pdf": {
+    "name": "前沿交叉学科研究院",
+    "sha256": "ae6b0757940ebdb9a10e0c830fc1632ca4b4b8c85942ada61b4db849010b0264",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00084.pdf"
+  },
+  "2025/zsml_ss_yx_00086.pdf": {
+    "name": "工学院",
+    "sha256": "ed2c2499f180a6a4921c8704342477435749fb3eecc7e015b5dfd7f3d70793df",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00086.pdf"
+  },
+  "2025/zsml_ss_yx_00100.pdf": {
+    "name": "集成电路学院",
+    "sha256": "b16a81d52a47aa2519e923cd678a569158aecbe62e1659c69df77758a25e9234",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00100.pdf"
+  },
+  "2025/zsml_ss_yx_00101.pdf": {
+    "name": "计算机学院",
+    "sha256": "c277fc815053b2a57a325324a2b7862dfb8c32e7a6d76d5e20ff82ce59a67131",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00101.pdf"
+  },
+  "2025/zsml_ss_yx_00106.pdf": {
+    "name": "智能学院",
+    "sha256": "fc0f14dc5f589fb896bc321f96f53bfce782d063d3c1added5d293b9499b80cd",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00106.pdf"
+  },
+  "2025/zsml_ss_yx_00107.pdf": {
+    "name": "电子学院",
+    "sha256": "bec05572bef923052ac0e1811faef35f87f7ae46c386e2c406b361337ae09d8d",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00107.pdf"
+  },
+  "2025/zsml_ss_yx_00126.pdf": {
+    "name": "城市与环境学院",
+    "sha256": "a65c20c332dfe518dd27e4c33e593a361e80307115f1eae0adfa0de380819540",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00126.pdf"
+  },
+  "2025/zsml_ss_yx_00127.pdf": {
+    "name": "环境科学与工程学院",
+    "sha256": "ce4f30bcf96809b6c2b5d05d78081f6e4a83f86b3f593c699ef7e2f18ddc6bc5",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00127.pdf"
+  },
+  "2025/zsml_ss_yx_00192.pdf": {
+    "name": "歌剧研究院",
+    "sha256": "611813550fd2622c477fc4b38d3d87eceaee62f8073ef06f4679fb1c85af7a18",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00192.pdf"
+  },
+  "2025/zsml_ss_yx_00195.pdf": {
+    "name": "建筑与景观设计学院",
+    "sha256": "ea395359cf188e158b468cb72e9386ce611d0d13d19f2103a5839bf2a205702d",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00195.pdf"
+  },
+  "2025/zsml_ss_yx_00206.pdf": {
+    "name": "新媒体研究院",
+    "sha256": "239b5dc45822465e61795a4f3bedaa83bbdd867a2d0e1f90192056d4f2119846",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00206.pdf"
+  },
+  "2025/zsml_ss_yx_00221.pdf": {
+    "name": "习近平新时代中国特色社会主义思想研究院",
+    "sha256": "b24fc59af8c165aa5cc37d167c038a7dfd08f3aa1235b291d8cff63b0c19396b",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2025/yx/zsml_ss_yx_00221.pdf"
+  },
+  "2026/zsml_ss_yx_00001.pdf": {
+    "name": "数学科学学院",
+    "sha256": "e60cf9cfd367920db32e1ee1d68218deefc1c7327dce09133bb3b57a50bc2599",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00001.pdf"
+  },
+  "2026/zsml_ss_yx_00003.pdf": {
+    "name": "力学与工程科学学院",
+    "sha256": "22eb5f157162926cb9e1ca165d36065a2310fd171b785dce354563578941e5ce",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00003.pdf"
+  },
+  "2026/zsml_ss_yx_00004.pdf": {
+    "name": "物理学院",
+    "sha256": "ff1006b950e79b8d0c285d251a633364dd8bb78489b70356b2db0b2eaf5f1fe3",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00004.pdf"
+  },
+  "2026/zsml_ss_yx_00012.pdf": {
+    "name": "地球与空间科学学院",
+    "sha256": "eab4f795c4d9bee186638f0f5588e58a25e5c641a00b9e61ccca432befdc55b6",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00012.pdf"
+  },
+  "2026/zsml_ss_yx_00016.pdf": {
+    "name": "心理与认知科学学院",
+    "sha256": "65c00164e8b9dab852b7730a35162471e835c12e046afd559d9ea0483c88556b",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00016.pdf"
+  },
+  "2026/zsml_ss_yx_00017.pdf": {
+    "name": "软件与微电子学院",
+    "sha256": "be7d25f4d70ccd82177318af83a9332af5734dabca3ab0ec3910e98394d50f05",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00017.pdf"
+  },
+  "2026/zsml_ss_yx_00018.pdf": {
+    "name": "新闻与传播学院",
+    "sha256": "24f6f12c04b1c16b05e3214355811f338d9a8453802b7fca423f301454ad32ca",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00018.pdf"
+  },
+  "2026/zsml_ss_yx_00020.pdf": {
+    "name": "中国语言文学系",
+    "sha256": "7ba5040a76253484d6e765e5ec2e57cc0e9b92c005d71dea1da36a0a25fe42e6",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00020.pdf"
+  },
+  "2026/zsml_ss_yx_00021.pdf": {
+    "name": "历史学系",
+    "sha256": "e7e67a6140ccba3273c50774a9026637204003477f4fa303e36b628b7cc8eec4",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00021.pdf"
+  },
+  "2026/zsml_ss_yx_00022.pdf": {
+    "name": "考古文博学院",
+    "sha256": "bcc11d654008bd3d920a7305cf95597087e7adc0d4c90da6278b325c93b50ee0",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00022.pdf"
+  },
+  "2026/zsml_ss_yx_00023.pdf": {
+    "name": "哲学系（宗教学系）",
+    "sha256": "6d36341dc05fbacaf71fd8a39a986470e4185aa045ff2b467754a3a634585150",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00023.pdf"
+  },
+  "2026/zsml_ss_yx_00024.pdf": {
+    "name": "国际关系学院",
+    "sha256": "1727c8fada20ab1d6b41a5f09c6eb08a89aba8978cf82932b9512217755458ae",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00024.pdf"
+  },
+  "2026/zsml_ss_yx_00025.pdf": {
+    "name": "经济学院",
+    "sha256": "fbe8e68310921294a65d483a8d9f9ffd596617d16dc7bb4bf27600b309fb5f21",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00025.pdf"
+  },
+  "2026/zsml_ss_yx_00028.pdf": {
+    "name": "光华管理学院",
+    "sha256": "6f7aac530c74cbf98b377c7aef0222d71f018fdc30016c4113d8e6be47d3c849",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00028.pdf"
+  },
+  "2026/zsml_ss_yx_00029.pdf": {
+    "name": "法学院",
+    "sha256": "c0aa2f121436af07ae9ace34132264cf7cb6a889e6a279c0d03d4c37b032188f",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00029.pdf"
+  },
+  "2026/zsml_ss_yx_00030.pdf": {
+    "name": "信息管理系",
+    "sha256": "d9c8e629dc02fb3b8a1ed6fdc3a5487700896e0de71f5ac67db8c682c088c3ab",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00030.pdf"
+  },
+  "2026/zsml_ss_yx_00031.pdf": {
+    "name": "社会学系",
+    "sha256": "2e14f6400e5a74aad4dd9a74c6c0a76fa34c5c81dffbaf489e702da36ed9b452",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00031.pdf"
+  },
+  "2026/zsml_ss_yx_00032.pdf": {
+    "name": "政府管理学院",
+    "sha256": "24449ac7081a64bcb34ba8c7edc1b2da9f877b7aa6c460023eb40d9f20f3792e",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00032.pdf"
+  },
+  "2026/zsml_ss_yx_00039.pdf": {
+    "name": "外国语学院",
+    "sha256": "cde0811faf261d5903ab9189efbba26f8eb6f37921da51c35259575619efcd34",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00039.pdf"
+  },
+  "2026/zsml_ss_yx_00040.pdf": {
+    "name": "马克思主义学院",
+    "sha256": "5ad74ac8abc95f64f5850aed185b8e8d23ad3d2cc035b2c106453e8979af9018",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00040.pdf"
+  },
+  "2026/zsml_ss_yx_00041.pdf": {
+    "name": "体育教研部",
+    "sha256": "cae15e1c8f2a48e5f90c66e11960c559b3cfed8ca9aef35d13d1ce2ff55c269b",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00041.pdf"
+  },
+  "2026/zsml_ss_yx_00043.pdf": {
+    "name": "艺术学院",
+    "sha256": "ac484ed0a8d64c70aa55d375b7317b71ac1696c3f0bcc56216d6258da7f3ad39",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00043.pdf"
+  },
+  "2026/zsml_ss_yx_00044.pdf": {
+    "name": "对外汉语教育学院",
+    "sha256": "6b4e20ff376f8fc9f7fafaa4eb99fddc5f5576656d476e40f396927d115d55b5",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00044.pdf"
+  },
+  "2026/zsml_ss_yx_00047.pdf": {
+    "name": "深圳研究生院",
+    "sha256": "17d40be985be50c31ec0d4b6db0ab1479ab911f0bef416597602fe3065cb5fc4",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00047.pdf"
+  },
+  "2026/zsml_ss_yx_00062.pdf": {
+    "name": "国家发展研究院",
+    "sha256": "278129b85555b5f43f135015f716fbddbed1210655f1492b47603d86d6d9f726",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00062.pdf"
+  },
+  "2026/zsml_ss_yx_00067.pdf": {
+    "name": "教育学院",
+    "sha256": "a3b1612699ca94a7bc07a8a3f1d9a003a9bd8b66be21e98232beae8a7d778158",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00067.pdf"
+  },
+  "2026/zsml_ss_yx_00068.pdf": {
+    "name": "人口研究所",
+    "sha256": "a9cb3981ce4b9299221ac7fd30bf9e9c856e9ec79572d11ebce72a539913a053",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00068.pdf"
+  },
+  "2026/zsml_ss_yx_00084.pdf": {
+    "name": "前沿交叉学科研究院",
+    "sha256": "fb64b825142acb4a952b8fc7853a5021ca0fed6c97c3ce5ea3cf48e5219b6b22",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00084.pdf"
+  },
+  "2026/zsml_ss_yx_00100.pdf": {
+    "name": "集成电路学院",
+    "sha256": "4f0ff7db5b6000c352ccadd0bcc2df63157780ca4d8fd8d54f295a284166b556",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00100.pdf"
+  },
+  "2026/zsml_ss_yx_00101.pdf": {
+    "name": "计算机学院",
+    "sha256": "b4ac3e2e97480c1387500784511b5f80a2338ff61e718a0ca8f273052f997d39",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00101.pdf"
+  },
+  "2026/zsml_ss_yx_00106.pdf": {
+    "name": "智能学院",
+    "sha256": "f59c30875090f954b47c878bfb9928a553fd7e4d9c307fe60ef8e82c18d70997",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00106.pdf"
+  },
+  "2026/zsml_ss_yx_00107.pdf": {
+    "name": "电子学院",
+    "sha256": "883c3633e04f38fed8682d6a164058ac06492b18cdd4402b53e5d82ad6f90a0c",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00107.pdf"
+  },
+  "2026/zsml_ss_yx_00126.pdf": {
+    "name": "城市与环境学院",
+    "sha256": "78373b100019d84f1201f115c4347e41b4e0ce84dfe30d86219e7dd7b4b1ef58",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00126.pdf"
+  },
+  "2026/zsml_ss_yx_00127.pdf": {
+    "name": "环境科学与工程学院",
+    "sha256": "6a021652bd8634395ef89f5b48d3657d68998cabed96b99c4b6d4b529e21b7e3",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00127.pdf"
+  },
+  "2026/zsml_ss_yx_00195.pdf": {
+    "name": "建筑与景观设计学院",
+    "sha256": "3b77c9070a8b5389fe2ec7e1d587470235a9cc05b4de71068c2f0928325102e7",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00195.pdf"
+  },
+  "2026/zsml_ss_yx_00206.pdf": {
+    "name": "新媒体研究院",
+    "sha256": "07aa390cff4026ad7d7abadbfaabfe8cec36252e1c50435cad9140e7d4498bfa",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00206.pdf"
+  },
+  "2026/zsml_ss_yx_00221.pdf": {
+    "name": "习近平新时代中国特色社会主义思想研究院",
+    "sha256": "81affc450e224f02186cfeabbdf651d7235a7bd471bb313756502ee9eb5fc44d",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00221.pdf"
+  },
+  "2026/zsml_ss_yx_00240.pdf": {
+    "name": "先进制造与机器人学院",
+    "sha256": "c38c25c89718835f538fdb758235ff7b17297e0616af1e48e51980ff8537e68c",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2026/yx/zsml_ss_yx_00240.pdf"
+  },
+  "2027/zsml_ss_yx_00001.pdf": {
+    "name": "数学科学学院",
+    "sha256": "15bd186476ddf4085714183dcd714405c5f29b7f02c953149cd4673937159178",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00001.pdf"
+  },
+  "2027/zsml_ss_yx_00003.pdf": {
+    "name": "力学与工程科学学院",
+    "sha256": "eaf2850640e66685a188bf919131b2e8c1df0b8b4d83a5e332dd915b2eb3561d",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00003.pdf"
+  },
+  "2027/zsml_ss_yx_00004.pdf": {
+    "name": "物理学院",
+    "sha256": "b62fece15d996a93c8f718810a24157b1fe23a0f13b895d1335fac1a1a54f780",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00004.pdf"
+  },
+  "2027/zsml_ss_yx_00012.pdf": {
+    "name": "地球与空间科学学院",
+    "sha256": "85f8cde22a1213d120a92c9a21666370591418d299b08f16c2ed933192fb7a7c",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00012.pdf"
+  },
+  "2027/zsml_ss_yx_00016.pdf": {
+    "name": "心理与认知科学学院",
+    "sha256": "338b77296937f0ddd20cec31db7292028b0cf1e671f755b20d3035bd9c99ea02",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00016.pdf"
+  },
+  "2027/zsml_ss_yx_00017.pdf": {
+    "name": "软件与微电子学院",
+    "sha256": "107d58329a0e683208fbe005ce981f015dd33473399977b43811c1e3ea1122fb",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00017.pdf"
+  },
+  "2027/zsml_ss_yx_00018.pdf": {
+    "name": "新闻与传播学院",
+    "sha256": "5fae0e987b7d10b14767033535c7d88455f6aca8e79b7f7fa7326003ca2b4c6a",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00018.pdf"
+  },
+  "2027/zsml_ss_yx_00020.pdf": {
+    "name": "中国语言文学系",
+    "sha256": "2bbd321092ad31e45e1e14669b8af0edd6f6af2a248930fd988203fc8f8654fc",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00020.pdf"
+  },
+  "2027/zsml_ss_yx_00021.pdf": {
+    "name": "历史学系",
+    "sha256": "9ceb0dc127fe7369316000687f46c70ec814e655f4e7beb07eb4ecfd452f9ff3",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00021.pdf"
+  },
+  "2027/zsml_ss_yx_00022.pdf": {
+    "name": "考古文博学院",
+    "sha256": "43089a88ac393a4a358754ab98c4360cf22f1aa4e4469a84ab94021585da3af5",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00022.pdf"
+  },
+  "2027/zsml_ss_yx_00023.pdf": {
+    "name": "哲学系（宗教学系）",
+    "sha256": "7a163e5efad4c5aefc70bfe4aa134f4dd56757bbcd398d3b435cfdf89a162a40",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00023.pdf"
+  },
+  "2027/zsml_ss_yx_00024.pdf": {
+    "name": "国际关系学院",
+    "sha256": "6ed08679b91cdc3c3057a026f4cb0c35fae84b68356e658b4d1ce0adb4b721f8",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00024.pdf"
+  },
+  "2027/zsml_ss_yx_00025.pdf": {
+    "name": "经济学院",
+    "sha256": "9e6ac3993a713af91fa7b2b8fe489a49695ee8a47c80b65348f6dfcfa0552432",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00025.pdf"
+  },
+  "2027/zsml_ss_yx_00028.pdf": {
+    "name": "光华管理学院",
+    "sha256": "15931ebdb7ded9d6a0171c376d8a4148fb40d5c0c6f695136d26b02fcf1ba089",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00028.pdf"
+  },
+  "2027/zsml_ss_yx_00029.pdf": {
+    "name": "法学院",
+    "sha256": "ee872b0f273cf76a6a92381ba09642ab2eb36ecdab3d776d619c097472ee82d6",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00029.pdf"
+  },
+  "2027/zsml_ss_yx_00030.pdf": {
+    "name": "信息管理系",
+    "sha256": "e929fe18dba24d7d2629b8abc12977ef71d5b1e9cfbea4c3260777fe40a48661",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00030.pdf"
+  },
+  "2027/zsml_ss_yx_00031.pdf": {
+    "name": "社会学系",
+    "sha256": "93ae63e44acb3026a8f3c2b3d5fe5323b988b9a68c38547f7fafa0a363279451",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00031.pdf"
+  },
+  "2027/zsml_ss_yx_00032.pdf": {
+    "name": "政府管理学院",
+    "sha256": "e9e0f37c2f77c885107b553d899d63f3ee1003884e201d6ceb2ca210c9507e93",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00032.pdf"
+  },
+  "2027/zsml_ss_yx_00039.pdf": {
+    "name": "外国语学院",
+    "sha256": "8c52e9496d1b32cece5d1fad70d9697681d0f9392dc657c6261faa12568743ea",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00039.pdf"
+  },
+  "2027/zsml_ss_yx_00040.pdf": {
+    "name": "马克思主义学院",
+    "sha256": "62bedea562e47f640b00c038994759286968af61f78262488e6a9cc2af19d0c4",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00040.pdf"
+  },
+  "2027/zsml_ss_yx_00041.pdf": {
+    "name": "体育教研部",
+    "sha256": "5aa0fd4dba372cea554f72d027dc80a03d67b45138f171d86161d357fd2b036c",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00041.pdf"
+  },
+  "2027/zsml_ss_yx_00043.pdf": {
+    "name": "艺术学院",
+    "sha256": "26453f5e2a67543f67e3635aa074e174b7df0090b9e738c98fc9deced1a5b55d",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00043.pdf"
+  },
+  "2027/zsml_ss_yx_00044.pdf": {
+    "name": "对外汉语教育学院",
+    "sha256": "6706bfbcef6f2512c742677b65fa628696ce0eb9b6c9c0eb944cf15c4303273f",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00044.pdf"
+  },
+  "2027/zsml_ss_yx_00047.pdf": {
+    "name": "深圳研究生院",
+    "sha256": "b372915fc1d9a79108c90e1297f0348e109885aa0a8b51c3c26d297690341065",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00047.pdf"
+  },
+  "2027/zsml_ss_yx_00062.pdf": {
+    "name": "国家发展研究院",
+    "sha256": "6a1fc395d7b305f3eced6ef4e35cab3a3213b077f557b6df3751f006bf582a56",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00062.pdf"
+  },
+  "2027/zsml_ss_yx_00067.pdf": {
+    "name": "教育学院",
+    "sha256": "60ca44a44eb8b64cd4a8a1a21d27a4c02198af2fbd0a4046f02c67ba602089ea",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00067.pdf"
+  },
+  "2027/zsml_ss_yx_00068.pdf": {
+    "name": "人口研究所",
+    "sha256": "9633f38c2fabf6cd8157a3720a0df00daf789f24de1c2f8765966429c7274022",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00068.pdf"
+  },
+  "2027/zsml_ss_yx_00100.pdf": {
+    "name": "集成电路学院",
+    "sha256": "f681591b33f0a37352db1811073acc4da82e8c7a57bb4392d69fa36f5a8e25c7",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00100.pdf"
+  },
+  "2027/zsml_ss_yx_00101.pdf": {
+    "name": "计算机学院",
+    "sha256": "01475aeda15bf40df0caa81609865747f78200a5e5ed989a9d7d577d707d18d5",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00101.pdf"
+  },
+  "2027/zsml_ss_yx_00106.pdf": {
+    "name": "智能学院",
+    "sha256": "fe585ff1d25a2d21faa208590cc70a6ab767d4d271cfe27950c82a2b38cfbac5",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00106.pdf"
+  },
+  "2027/zsml_ss_yx_00107.pdf": {
+    "name": "电子学院",
+    "sha256": "906c05bdb9b6e35c8dc33ed2826e625343f0a95a5cf983c4f9fc4225d4466f66",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00107.pdf"
+  },
+  "2027/zsml_ss_yx_00126.pdf": {
+    "name": "城市与环境学院",
+    "sha256": "5773f87606f84bc043c1070ee33ccad1d6bf5d89af6aadbd7328d1fa9c6e5137",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00126.pdf"
+  },
+  "2027/zsml_ss_yx_00127.pdf": {
+    "name": "环境科学与工程学院",
+    "sha256": "9de157ae200a9b8132e4e8f0d99d5c2b415afd044065b25d4126deb47ae01d0d",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00127.pdf"
+  },
+  "2027/zsml_ss_yx_00195.pdf": {
+    "name": "建筑与景观设计学院",
+    "sha256": "44f95184a6dae536733c91a3af556fb2cd1233027129ef0b9d55ed775e589c6d",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00195.pdf"
+  },
+  "2027/zsml_ss_yx_00206.pdf": {
+    "name": "新媒体研究院",
+    "sha256": "573bd2e8076e1326d7de90b201f51f2e68f8cb4e022b99be16e1c420726fd94e",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00206.pdf"
+  },
+  "2027/zsml_ss_yx_00221.pdf": {
+    "name": "习近平新时代中国特色社会主义思想研究院",
+    "sha256": "382859122ab0279532bfb262443bf07f6c691795b6afa81cf9cb47d81f758a85",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00221.pdf"
+  },
+  "2027/zsml_ss_yx_00240.pdf": {
+    "name": "先进制造与机器人学院",
+    "sha256": "81037df7e688ddcd2a2c6049114199962c5aa76d1f7b080ac538882208b4e2b6",
+    "url": "https://admission.pku.edu.cn/zsxx/sszs/zyml/2027/yx/zsml_ss_yx_00240.pdf"
+  }
+}

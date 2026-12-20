@@ -1,0 +1,440 @@
+{
+  "湖南": {
+    "2020": {
+      "page": "https://www.hxw.gov.cn/content/2020/06/22/12121941.html",
+      "files": {
+        "hnan4t1.xls": {
+          "url": "https://img.hxw.gov.cn/2020/06-22/84bc6d7f-0288-4b91-9c79-6dc889954c16.xls",
+          "sha256": "23c1e5e3d91da6b6a4833bdf4510c426496091f739b6586db79c79932519f2d4"
+        },
+        "hnan4t2.xlsx": {
+          "url": "https://img.hxw.gov.cn/2020/06-22/4b5fd94a-5e0b-4cd6-82cd-d22d806efe58.xlsx",
+          "sha256": "428be767d8d9f8694684fa4dadd13838f7af39fa979f633e0ce41fd7144e5c46"
+        },
+        "hnan4t3.xls": {
+          "url": "https://img.hxw.gov.cn/2020/06-22/8db94f6b-b08d-47b9-bfb9-a244e0d9bb82.xls",
+          "sha256": "2ac172042f96240fea1a61e574b02f6f12936e5662ac2d2395d628594d228ccb"
+        },
+        "hnan4t4.xls": {
+          "url": "https://img.hxw.gov.cn/2020/06-22/90fa21a0-9a53-4bdf-9a2e-04d5d463ccb8.xls",
+          "sha256": "b0f328f4277004a8c86fe9bf562a77cb20d0541780954c06c0197d9d6c77b437"
+        }
+      },
+      "listings": 2827,
+      "places": 7110
+    },
+    "2021": {
+      "page": "https://www.hxw.gov.cn/topic/132/index.html",
+      "files": {
+        "hnold0t3.xlsx": {
+          "url": "https://img.hxw.gov.cn/2021/02-24/e75e2861-d029-4b42-bdcc-788543bb0ac7.xlsx",
+          "sha256": "2220af471a3a8e68825f4d2bf65ce7a1103fd7751329303f72468c75582a3988"
+        },
+        "hnold0t4.xlsx": {
+          "url": "https://img.hxw.gov.cn/2021/02-25/9c33da48-de15-456d-bf9f-9c04146212aa.xlsx",
+          "sha256": "fe7760c1dd99b0da3a187cc8f2f40c3d4268b5bfff5731ea008f0a31783d8a9d"
+        },
+        "hnold0t5.xlsx": {
+          "url": "https://img.hxw.gov.cn/2021/02-26/44d5c6c3-6672-4858-a04a-47c3141a9040.xlsx",
+          "sha256": "681c0a324626b75e882a307746a33687f30f6a3eb5d97d62cbf204fbc58beaae"
+        },
+        "hnold0t6.xlsx": {
+          "url": "https://img.hxw.gov.cn/2021/02-25/d7b555e1-20b4-487a-aa95-bc4803d8aa43.xlsx",
+          "sha256": "fdc1b4a00e4af6e06040b45314e36b033db5099cd80de83b68fe96835e0485f3"
+        }
+      },
+      "listings": 2754,
+      "places": 5621
+    },
+    "2022": {
+      "page": "https://www.hxw.gov.cn/content/2022/02/18/13638362.html",
+      "files": {
+        "hnan1t1.xlsx": {
+          "url": "https://img.hxw.gov.cn/2022/02-18/47551f7e-cf15-4a69-99a1-163ad869db08.xlsx",
+          "sha256": "2454deda3905919646624e8762d041053041d5758f97b283c50755a6c0007b8b"
+        },
+        "hnan1t2.xlsx": {
+          "url": "https://img.hxw.gov.cn/2022/02-18/f71bc561-681d-47c5-8b96-875099de6978.xlsx",
+          "sha256": "e9c149189c571873fd5d7f28e1da4bfc15a8e5308f262e5b556d8c92ed868ee3"
+        },
+        "hnan1t3.xls": {
+          "url": "https://img.hxw.gov.cn/2022/02-18/305c7d54-f249-45b2-8ef6-24167c01c305.xls",
+          "sha256": "5111e401f3da261a4ce7da66f3e27fd7706a6fc8b378fd05ce28b814148faa6f"
+        },
+        "hnan1t4.xls": {
+          "url": "https://img.hxw.gov.cn/2022/02-18/955a68ec-455f-429b-885a-c917892657d6.xls",
+          "sha256": "1f7c208993e127c4db01094b68f8ca0b1d72c3e0f45d3bd9741cf23c35c78c74"
+        }
+      },
+      "listings": 3982,
+      "places": 8362
+    },
+    "2023": {
+      "page": "https://www.hxw.gov.cn/content/2023/01/12/14091900.html",
+      "files": {
+        "hnan0t1.xlsx": {
+          "url": "https://img.hxw.gov.cn/2023/01-12/d26426ca-6147-4f55-b19d-2a9a4d0e0bac.xlsx",
+          "sha256": "1bc82faf47fa1b02cac6f2065c1b1b23d02f484be98302d5271b145bf2839bba"
+        },
+        "hnan0t2.xlsx": {
+          "url": "https://img.hxw.gov.cn/2023/01-12/3b8040b0-81d1-4eb0-8f38-195e4f0e782b.xlsx",
+          "sha256": "e357018d56d8badf0c369aea43c08abb657e99f84d928458acf6b9339f80a823"
+        },
+        "hnan0t3.xlsx": {
+          "url": "https://img.hxw.gov.cn/2023/01-12/af1370a5-9504-4c67-ae20-40b38a7fbe1f.xlsx",
+          "sha256": "688ed0048325127e7fcf53b4757bfbcfdda9b208e38cdfa66ae52f9e8db9d992"
+        },
+        "hnan0t4.xls": {
+          "url": "https://img.hxw.gov.cn/2023/01-12/83935f46-0ae4-4a4b-b8fa-e08f57df79b5.xls",
+          "sha256": "1e91a8dcdef0b43ac7ca65b4f5f0f923cd2b7feef9df1a36e1b0816c1fb80660"
+        }
+      },
+      "listings": 4316,
+      "places": 7621
+    },
+    "2024": {
+      "page": "https://www.hxw.gov.cn/topic/247/index.html",
+      "files": {
+        "hnan2t3.xlsx": {
+          "url": "https://img.hxw.gov.cn/2024/02-04/76634ce5-7549-4f0b-9efa-c2032232f24a.xlsx",
+          "sha256": "d1924aca6122523cdccb607ae419b96d1b2d9d71a2133426cc7d44d26bfbf0f2"
+        },
+        "hnan2t4.xlsx": {
+          "url": "https://img.hxw.gov.cn/2024/02-04/7aa32d85-b10c-467b-ad83-15d81d028724.xlsx",
+          "sha256": "8855c521eb4a21c04626cca458fa22acc57837131b89c9bb58b3c7540bc30a43"
+        },
+        "hnan2t5.xlsx": {
+          "url": "https://img.hxw.gov.cn/2024/02-04/eed90950-e5b4-46a5-b764-ae8e04e7a9b5.xlsx",
+          "sha256": "c1213b116d94cc755008017a93ef9fb646076e9ba772f549f3ac729ef4ab9be7"
+        },
+        "hnan2t6.xlsx": {
+          "url": "https://img.hxw.gov.cn/2024/02-04/fdfdadf5-c2f0-4d35-8f28-c4286ef923fd.xlsx",
+          "sha256": "82d8fd04bee831fa8345e5b360801094fff438b1043a2dc58d89c52946996076"
+        }
+      },
+      "listings": 6585,
+      "places": 10393
+    },
+    "2025": {
+      "page": "https://www.hxw.gov.cn/content/2025/01/25/14689129.html",
+      "files": {
+        "hn3t1.xlsx": {
+          "url": "https://img.hxw.gov.cn/2025/01-25/26553517-6895-4f70-9ac7-d937c7f0df6c.xlsx",
+          "sha256": "edb56b73928afde683e38a95ac92975706b08286e30012a5a846fa7ba3cabcf2"
+        }
+      },
+      "listings": 7252,
+      "places": 10691
+    },
+    "2026": {
+      "page": "https://www.hxw.gov.cn/content/2026/01/13/14851200.html?moban=zzzt",
+      "files": {
+        "hn2t1.xlsx": {
+          "url": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+          "sha256": "ba270290809e7651403dbfd0a370e606caa798c9e87424ef26d4deb5f4ab3402"
+        }
+      },
+      "listings": 7080,
+      "places": 10198
+    }
+  },
+  "宁夏": {
+    "2020": {
+      "page": "https://www.nxdjw.gov.cn/nxdjgsgg/202007/t20200708_4823920.html",
+      "files": {
+        "nx7t1.xls": {
+          "url": "https://www.nxdjw.gov.cn/nxdjgsgg/202007/W020200708347949968787.xls",
+          "sha256": "e39d2bbb929275697ffb6f36c1bb8dbbe2c1ff3c3f0b194344c1401e4750f0d8"
+        }
+      },
+      "listings": 877,
+      "places": 1323
+    },
+    "2021": {
+      "page": "https://www.nxdjw.gov.cn/nxdjgsgg/202102/t20210219_4861815.html",
+      "files": {
+        "nx5t1.xls": {
+          "url": "https://www.nxdjw.gov.cn/nxdjgsgg/202102/W020210219649813890625.xls",
+          "sha256": "8f5d2cafa17aa05b81d58bf80bcf94572000ac20cf1e1a3a8ea2fa5a9e7df9ed"
+        }
+      },
+      "listings": 757,
+      "places": 1096
+    },
+    "2022": {
+      "page": "https://www.nxdjw.gov.cn/nxdjgsgg/202202/t20220219_4906307.html",
+      "files": {
+        "nx4t1.xls": {
+          "url": "https://www.nxdjw.gov.cn/nxdjgsgg/202202/W020220219308833542656.xls",
+          "sha256": "579f516507cbd7a4d330aa675eb552b801d192d5a9bbfb7ae2c53fd769a8998d"
+        }
+      },
+      "listings": 764,
+      "places": 1147
+    },
+    "2023": {
+      "page": "https://nxdjw.gov.cn/nxdjgsgg/202301/t20230128_4951589.html",
+      "files": {
+        "nx1t1.xls": {
+          "url": "https://nxdjw.gov.cn/nxdjgsgg/202301/W020230128412518693030.xls",
+          "sha256": "556b944c0347978f710bba4731ae3b789524b5438db88d677983cc53bdca33b8"
+        }
+      },
+      "listings": 894,
+      "places": 1305
+    },
+    "2024": {
+      "page": "https://nxdjw.gov.cn/nxdjgsgg/202402/t20240218_4989736.html",
+      "files": {
+        "nx3t1.xls": {
+          "url": "https://nxdjw.gov.cn/nxdjgsgg/202402/W020240218329391324061.xls",
+          "sha256": "d0c5c8d386c6170b1b9893791c9a24ac7fe035a351fd56bf1feb53b49bd530d9"
+        }
+      },
+      "listings": 984,
+      "places": 1324
+    },
+    "2025": {
+      "page": "https://nxdjw.gov.cn/nxdjgsgg/202502/t20250205_5041863.html",
+      "files": {
+        "nx0t1.xls": {
+          "url": "https://nxdjw.gov.cn/nxdjgsgg/202502/W020250205369198503210.xls",
+          "sha256": "5f4b615961b0449a15e3ba7bd50b7f371e78fe88bc7a102ffb18653929d20ddb"
+        }
+      },
+      "listings": 856,
+      "places": 1134
+    },
+    "2026": {
+      "page": "https://nxdjw.gov.cn/nxdjgsgg/202601/t20260129_5081504.html",
+      "files": {
+        "nx26t.xls": {
+          "url": "https://nxdjw.gov.cn/nxdjgsgg/202601/W020260129608218278214.xls",
+          "sha256": "2b711377a4e7c416ce7cb52deb94e769a5d5c24b1061913a06b35f6255113d57"
+        }
+      },
+      "listings": 757,
+      "places": 984
+    }
+  },
+  "重庆": {
+    "2023": {
+      "page": "https://jw.cq.gov.cn/zwgk_209/fdzdgknr/zkly/gwyzl/202303/t20230324_11809466_wap.html",
+      "files": {
+        "cq8t0.xlsx": {
+          "url": "https://jw.cq.gov.cn/zwgk_209/fdzdgknr/zkly/gwyzl/202303/W020230324649265531099.xlsx",
+          "sha256": "1a2fbf55cc88b4f6d269238b9019b4bc8df5deb6d5c5706c053499b3b4e952d0"
+        }
+      },
+      "listings": 2987,
+      "places": 3919
+    },
+    "2025": {
+      "page": "https://jgswj.cq.gov.cn/zfxxgkzl/zfxxgkml/gwyzlxx/202503/t20250314_14404926.html",
+      "files": {
+        "sc2t0.xlsx": {
+          "url": "https://jgswj.cq.gov.cn/zfxxgkzl/zfxxgkml/gwyzlxx/202503/W020251215617400681275.xlsx",
+          "sha256": "bbca31cd30eda0631fa57559c6266b2ea3e0958652ff59de73b886d3fd844981"
+        }
+      },
+      "listings": 3883,
+      "places": 5517
+    },
+    "2026": {
+      "page": "https://jgswj.cq.gov.cn/zfxxgkzl/zfxxgkml/gwyzlxx/202603/t20260309_15511195.html",
+      "files": {
+        "sc1t0.xlsx": {
+          "url": "https://jgswj.cq.gov.cn/zfxxgkzl/zfxxgkml/gwyzlxx/202603/P020260309378154742840.xlsx",
+          "sha256": "8416e80ef0d52d6403bbdf13819dc47971e46a9ec7dced3b98ea677ba377aee9"
+        }
+      },
+      "listings": 3223,
+      "places": 4150
+    }
+  },
+  "山西": {
+    "2023": {
+      "page": "https://www.qinyuan.gov.cn/qyxxgk/zfxxgk/zfxxgkml/rsxx_235787/202305/t20230522_2751306.html",
+      "files": {
+        "shanxi3t0.xls": {
+          "url": "https://www.qinyuan.gov.cn/qyxxgk/zfxxgk/zfxxgkml/rsxx_235787/202305/P020240807602221965693.xls",
+          "sha256": "f36dd853399e28114ba153ce7e510b033f1eaa5df2df9632315a85e8aae45439"
+        }
+      },
+      "listings": 3736,
+      "places": 4425
+    },
+    "2024": {
+      "page": "https://www.qinxian.gov.cn/qxxgk/zfxxgk/zfxxgkml/gwyzk/202403/t20240327_2881405.html",
+      "files": {
+        "shanxi1t0.xls": {
+          "url": "https://www.qinxian.gov.cn/qxxgk/zfxxgk/zfxxgkml/gwyzk/202403/P020240327383525477238.xls",
+          "sha256": "1754e986a18e5c17ed079394bfc6c8a7c2aacf6fd3f2c72a7859770c88f72ef2"
+        }
+      },
+      "listings": 4160,
+      "places": 4936
+    }
+  },
+  "新疆": {
+    "2023": {
+      "page": "https://rst.xinjiang.gov.cn/xjrst/c112487/202301/2407430440e34190849b87d708c8be91.shtml",
+      "files": {
+        "xja1t0.xls": {
+          "url": "https://rst.xinjiang.gov.cn/xjrst/c112487/202301/2407430440e34190849b87d708c8be91/files/1.%E6%96%B0%E7%96%86%E7%BB%B4%E5%90%BE%E5%B0%94%E8%87%AA%E6%B2%BB%E5%8C%BA2023%E5%B9%B4%E5%BA%A6%E9%9D%A2%E5%90%91%E7%A4%BE%E4%BC%9A%E5%85%AC%E5%BC%80%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E3%80%81%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E8%81%8C%E4%BD%8D%E8%A1%A8-20230120125913317.xls",
+          "sha256": "222bd8ac59ea10c87eff6cdfbeb1a7d87cc9554020e0432de2bb94ca2a68e1f9"
+        }
+      },
+      "listings": 2880,
+      "places": 3781
+    },
+    "2024": {
+      "page": "https://rst.xinjiang.gov.cn/xjrst/c112487/202402/dcb23347f88d4d56a738a009c6e3076e.shtml",
+      "files": {
+        "xja0t0.xls": {
+          "url": "https://rst.xinjiang.gov.cn/xjrst/c112487/202402/dcb23347f88d4d56a738a009c6e3076e/files/1.%E6%96%B0%E7%96%86%E7%BB%B4%E5%90%BE%E5%B0%94%E8%87%AA%E6%B2%BB%E5%8C%BA2024%E5%B9%B4%E5%BA%A6%E9%9D%A2%E5%90%91%E7%A4%BE%E4%BC%9A%E5%85%AC%E5%BC%80%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E8%81%8C%E4%BD%8D%E8%A1%A8-20240204141754619.xls",
+          "sha256": "1f664620081062ddb4502a25093ce578abbd9359d70b7430d3714633346905b3"
+        }
+      },
+      "listings": 2864,
+      "places": 3917
+    },
+    "2025": {
+      "page": "https://rst.xinjiang.gov.cn/xjrst/c112746/202501/648ff911ff754c538f214cca48400703.shtml",
+      "files": {
+        "xj0t0.xls": {
+          "url": "https://rst.xinjiang.gov.cn/xjrst/c112746/202501/648ff911ff754c538f214cca48400703/files/1.%E6%96%B0%E7%96%86%E7%BB%B4%E5%90%BE%E5%B0%94%E8%87%AA%E6%B2%BB%E5%8C%BA2025%E5%B9%B4%E5%BA%A6%E9%9D%A2%E5%90%91%E7%A4%BE%E4%BC%9A%E5%85%AC%E5%BC%80%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E8%81%8C%E4%BD%8D%E8%A1%A8.xls",
+          "sha256": "576a91dd0b4412d1e6e0619d526c6d48ebc055c7056cfe77b4c7d688261a7cb8"
+        }
+      },
+      "listings": 4299,
+      "places": 5599
+    },
+    "2026": {
+      "page": "https://rst.xinjiang.gov.cn/xjrst/c112487/202602/4e88e7fdf39f4faca7451ca207215388.shtml",
+      "files": {
+        "xjt2t0.xls": {
+          "url": "https://rst.xinjiang.gov.cn/xjrst/c112487/202602/4e88e7fdf39f4faca7451ca207215388/files/%E9%99%84%E4%BB%B61%EF%BC%9A%E6%96%B0%E7%96%86%E7%BB%B4%E5%90%BE%E5%B0%94%E8%87%AA%E6%B2%BB%E5%8C%BA2026%E5%B9%B4%E5%BA%A6%E9%9D%A2%E5%90%91%E7%A4%BE%E4%BC%9A%E5%85%AC%E5%BC%80%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E8%81%8C%E4%BD%8D%E8%A1%A8.xls",
+          "sha256": "a1cc46475be15ab8e7c1657068857427f209d4ffb0880ea49e052c81fdebd3bb"
+        }
+      },
+      "listings": 3010,
+      "places": 3937
+    }
+  },
+  "云南": {
+    "2026": {
+      "page": "https://www.yjx.gov.cn/yjxzfxxgk/gwyzl/20260203/1647432.html",
+      "files": {
+        "yn0t0.xlsx": {
+          "url": "https://www.yjx.gov.cn/u/cms/yjxzfxxgk/202602/03104519v5o0.xlsx",
+          "sha256": "fa6811d272aeedac1378bf9919d2eabe01dec96ba4f761d7d7580ddf4dba77a2"
+        }
+      },
+      "listings": 6940,
+      "places": 8925
+    }
+  },
+  "贵州": {
+    "2025": {
+      "page": "https://www.cqdx.gov.cn/web/article/1476964077395050496/web/content_1476964077395050496.html",
+      "files": {
+        "gz1t1.xlsx": {
+          "url": "https://www.cqdx.gov.cn/stacteresource/30056/REPRINT/SIMPLE/DOCUMENT/2025/9/23/1771105be21c42d1a0faf877a7f1b4ef.xlsx",
+          "sha256": "4d30e8255e52dd2890c19f8d2acc9c5ff9938d2b8a9f8c8ae509e61ef015e6b2"
+        },
+        "gz1t2.xlsx": {
+          "url": "https://www.cqdx.gov.cn/stacteresource/30056/REPRINT/SIMPLE/DOCUMENT/2025/9/23/01fdbd1872c04d18aae750f3600f3754.xlsx",
+          "sha256": "280494031bf065759bf00c1a64c60e6e2753623f56553de6eacfd5dda12a6064"
+        }
+      },
+      "listings": 5262,
+      "places": 6719
+    }
+  },
+  "黑龙江": {
+    "2024": {
+      "page": "https://www.songling.gov.cn/songling/c100294/202404/c13_281471.shtml",
+      "files": {
+        "hlg3t0.xlsx": {
+          "url": "https://www.songling.gov.cn/songling/c100294/202404/281471/files/1.%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%812024%E5%B9%B4%E5%BA%A6%E5%90%84%E7%BA%A7%E6%9C%BA%E5%85%B3%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E6%8B%9B%E5%BD%95%E8%AE%A1%E5%88%92%EF%BC%88%E7%9C%81%E5%B8%82%E7%BA%A7%E7%BB%BC%E5%90%88%E7%AE%A1%E7%90%86%E7%B1%BB%EF%BC%89.xlsx",
+          "sha256": "3b9429ed23b730f00da46e5bb1a52f5e0fa7d28a30c88862ceb1c1a48daece5e"
+        },
+        "hlg3t1.xlsx": {
+          "url": "https://www.songling.gov.cn/songling/c100294/202404/281471/files/2.%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%812024%E5%B9%B4%E5%BA%A6%E5%90%84%E7%BA%A7%E6%9C%BA%E5%85%B3%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E6%8B%9B%E5%BD%95%E8%AE%A1%E5%88%92%EF%BC%88%E5%8E%BF%E4%B9%A1%E7%BA%A7%E7%BB%BC%E5%90%88%E7%AE%A1%E7%90%86%E7%B1%BB%EF%BC%89.xlsx",
+          "sha256": "b0217055c16030cdde286209b663d4be04d300de2034d9e0e71a66e73ef78ba7"
+        },
+        "hlg3t2.xlsx": {
+          "url": "https://www.songling.gov.cn/songling/c100294/202404/281471/files/3.%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%812024%E5%B9%B4%E5%BA%A6%E5%90%84%E7%BA%A7%E6%9C%BA%E5%85%B3%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E6%8B%9B%E5%BD%95%E8%AE%A1%E5%88%92%EF%BC%88%E8%A1%8C%E6%94%BF%E6%89%A7%E6%B3%95%E7%B1%BB%EF%BC%89.xlsx",
+          "sha256": "07327edca8b576882d279c7092dc86a35ba50594cfcd1b6bd3754f2eb7c41149"
+        },
+        "hlg3t3.xlsx": {
+          "url": "https://www.songling.gov.cn/songling/c100294/202404/281471/files/4.%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%812024%E5%B9%B4%E5%BA%A6%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E7%89%B9%E8%AD%A6%E6%8B%9B%E5%BD%95%E8%AE%A1%E5%88%92.xlsx",
+          "sha256": "0f664a4b64658bcaa9074b9e809fadc2424e7b990ee75a9aec618045554bd616"
+        }
+      },
+      "listings": 5841,
+      "places": 7768
+    },
+    "2025": {
+      "page": "https://www.dxal.gov.cn/dxal/c100025/202502/c13_304977.shtml",
+      "files": {
+        "hj1t0.xlsx": {
+          "url": "https://www.dxal.gov.cn/dxal/c100025/202502/304977/files/1.%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%812025%E5%B9%B4%E5%BA%A6%E5%90%84%E7%BA%A7%E6%9C%BA%E5%85%B3%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E8%AE%A1%E5%88%92%EF%BC%88%E7%9C%81%E5%B8%82%E7%BA%A7%E7%BB%BC%E5%90%88%E7%AE%A1%E7%90%86%E7%B1%BB%EF%BC%89.xlsx",
+          "sha256": "2864928c925322baf03bd4e4b14b076c2811aafb0610f50f733539eddd3add3e"
+        },
+        "hj1t1.xlsx": {
+          "url": "https://www.dxal.gov.cn/dxal/c100025/202502/304977/files/2.%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%812025%E5%B9%B4%E5%BA%A6%E5%90%84%E7%BA%A7%E6%9C%BA%E5%85%B3%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E8%AE%A1%E5%88%92%EF%BC%88%E5%8E%BF%E4%B9%A1%E7%BA%A7%E7%BB%BC%E5%90%88%E7%AE%A1%E7%90%86%E7%B1%BB%EF%BC%89%20(1).xlsx",
+          "sha256": "b7ad1ae84de53fdd2d33b8e5556665d4a8b8a9f9b8228ce3a43a18632c111ed6"
+        },
+        "hj1t2.xlsx": {
+          "url": "https://www.dxal.gov.cn/dxal/c100025/202502/304977/files/3.%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%812025%E5%B9%B4%E5%BA%A6%E5%90%84%E7%BA%A7%E6%9C%BA%E5%85%B3%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E8%AE%A1%E5%88%92%EF%BC%88%E8%A1%8C%E6%94%BF%E6%89%A7%E6%B3%95%E7%B1%BB%EF%BC%89.xlsx",
+          "sha256": "6b6e2f752a27028e6bc297904a6f76f1d8abc709043e25dfa4d96316e3156bd2"
+        },
+        "hj1t3.xlsx": {
+          "url": "https://www.dxal.gov.cn/dxal/c100025/202502/304977/files/4.%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E5%AE%9A%E5%90%91%E6%8B%9B%E5%BD%95%E4%BC%98%E7%A7%80%E6%9D%91%EF%BC%88%E7%A4%BE%E5%8C%BA%EF%BC%89%E5%85%9A%E7%BB%84%E7%BB%87%E4%B9%A6%E8%AE%B0%E8%81%8C%E4%BD%8D.xlsx",
+          "sha256": "68fa31ef4e83317ad437ba876aabfee37fc35903d946793e62bf89185f014600"
+        }
+      },
+      "listings": 6423,
+      "places": 7878
+    }
+  },
+  "江西": {
+    "2024": {
+      "page": "https://www.jdzcjq.gov.cn/zwgk/fdzdgknr/rsxx/zkly/t975942.shtml",
+      "files": {
+        "js2t0.xlsx": {
+          "url": "https://www.jdzcjq.gov.cn/zwgk/fdzdgknr/rsxx/zkly/P020240729550945230331.xlsx",
+          "sha256": "c25120a22b75fadc7532101ede0258f1140a7045bd1b10268639bf7c5e957024"
+        }
+      },
+      "listings": 6042,
+      "places": 7504
+    }
+  },
+  "海南": {
+    "2025": {
+      "page": "https://www.cqdx.gov.cn/web/article/1476963996610744320/web/content_1476963996610744320.html",
+      "files": {
+        "haiold0t1.xls": {
+          "url": "https://www.cqdx.gov.cn/stacteresource/30056/REPRINT/SIMPLE/DOCUMENT/2025/9/23/bcf1f24e939746579402e236622f2271.xls",
+          "sha256": "4867ab60531f20840c84ae4d06769fd3045654ace1bbebe2c2432d2c7116af3b"
+        }
+      },
+      "listings": 1122,
+      "places": 1752
+    },
+    "2026": {
+      "page": "https://jy.sanya.gov.cn/jyqsite/gwyzkxx/202601/c2e59fd378834331ad0a125a1b944253.shtml",
+      "files": {
+        "hai1t0.xls": {
+          "url": "https://jy.sanya.gov.cn/jyqsite/gwyzkxx/202601/c2e59fd378834331ad0a125a1b944253/files/8e7bb9ee129e4e75b666e6cf3f75c993.xls",
+          "sha256": "0ed11ed741739589ee09cfd8c101298cdf74d3090a394af28cbb995a9ce80155"
+        }
+      },
+      "listings": 1098,
+      "places": 1538
+    }
+  }
+}

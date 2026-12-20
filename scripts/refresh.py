@@ -54,25 +54,46 @@ def fetch(url, robots=False):
 def table(html,kind):
     soup=BeautifulSoup(html,'html.parser')
     expected={'hs':'普通高中教育学生数','ug':'高等教育普通本科学生数','pg':'高等学校（机构）研究生数'}
-    check(soup.title and soup.title.get_text().replace('(','（').replace(')','）').startswith(expected[kind]),'Unexpected table')
+    title=soup.title.get_text().replace('(','（').replace(')','）') if soup.title else ''
+    combined=kind=='ug' and title.replace('、','').startswith('高等教育普通本专科学生数')
+    check(title.startswith(expected[kind]) or combined or
+          (kind=='hs' and title.startswith('普通高中学生数')),'Unexpected table')
     result={}
     for row in soup.select('tr'):
         cells=[re.sub(r'\s+','',td.get_text()) for td in row.find_all(['td','th'],recursive=False)]
         if len(cells)<8: continue
         name=re.sub('[A-Za-z]+','',cells[0])
+        if name=='合计' and kind=='hs': name='总计'
         if name not in NAMES+['总计']: continue
         check(name not in result,'Duplicate region')
-        check(len(cells) in {'hs':[8],'ug':[9,10],'pg':[18]}[kind], 'Changed table layout')
+        if combined:
+            # 2013–20 totals include short-cycle programmes. Only the separate
+            # undergraduate columns match the later series. No separate female count.
+            check(len(cells)==18 and all(int(cells[i])==int(cells[i+2])+int(cells[i+3])
+                  for i in (1,6,10)), 'Invalid undergraduate splits')
+            result[name]=dict(bachelorGrads=int(cells[3]),bachelorNew=int(cells[8]),
+                              bachelor=int(cells[12]),bachelorF=None)
+            continue
+        check(len(cells) in {'hs':[8,9],'ug':[9,10],'pg':[18]}[kind], 'Changed table layout')
         cols={'hs':[1,3,4],'ug':[1,4,len(cells)-4,len(cells)-3],'pg':[9,10,11]}[kind]
         keys={'hs':['highGrads','high','highF'],'ug':['bachelorGrads','bachelorNew','bachelor','bachelorF'],
               'pg':['masterNew','postgrad','postgradF']}[kind]
         values=[int(cells[i]) for i in cols]
         check(min(values)>0 and values[-2]>=values[-1],'Bad totals')
-        if kind=='pg':check(int(cells[6])==int(cells[8])+int(cells[9]), 'Masters subtotal mismatch')
+        if kind=='pg':
+            for start in (1,6,10):
+                check(int(cells[start]) == int(cells[start+2])+int(cells[start+3])
+                      and 0 <= int(cells[start+1]) <= int(cells[start]), 'Graduate subtotal mismatch')
+            # Maintain the existing series, then add the published stage breakdowns.
+            keys += ['masterGrads','doctorGrads','pgNew','pgNewF','doctorNew','doctor','master']
+            values += [int(cells[i]) for i in (4,3,6,7,8,12,13)]
         result[name]=dict(zip(keys,values))
     total=result.pop('总计')
     check(set(result)==set(NAMES),'Incomplete geography')
     for key,n in total.items():
+        if n is None:
+            check(all(row[key] is None for row in result.values()), 'Partial female data')
+            continue
         check(sum(r[key] for r in result.values())==n,'National total mismatch '+key)
     return result
 
@@ -128,6 +149,8 @@ def refresh(all_years=False):
     verified=failures=0
     for kind,years in sources.items():
         for year,url in sorted(years.items()):
+            # The reviewed historical series is a fixed release, not a live news article.
+            if kind in ('college','graduate','civil') and int(year)<2020: continue
             if not all_years and year!=max(years) and year in data[kind]: continue
             try:
                 value=region_set({k:fetch(v) for k,v in url.items()}) if kind=='regional' else parse(fetch(url),kind,year)

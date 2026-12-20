@@ -1,0 +1,201 @@
+{
+  "sdb17x1.txt": {
+    "series": "sd",
+    "year": 2017,
+    "url": "https://www.sdzk.cn/Floadup/file/20190604/6369524152823732606383820.pdf",
+    "hash": "1d2f302cae646b7889cdf63b24e60122426a6779b8d8ad4421624299c022fd9b",
+    "pdf": "59caaa21caa09562e731e2a9ef54ac6720137ad81614520d218177ac045ea732"
+  },
+  "sdb18x.txt": {
+    "series": "sd",
+    "year": 2018,
+    "url": "https://www.sdzk.cn/Floadup/file/20180904/6367166912891189276078599.pdf",
+    "hash": "aa2e29457dba106899382fcbb0a4fe377be5ece7b7494c92edb393ea488d6de3",
+    "pdf": "64dc0043519ad364df1b4b92d1350f6aa61691d64de2a2072084533f7351c59a"
+  },
+  "sdb19x1.xls": {
+    "series": "sd",
+    "year": 2019,
+    "url": "https://www.sdzk.cn/Floadup/file/20190624/6369699140568753067508172.xls",
+    "hash": "da1c2c446a0d2b20f7e593737c547ece7eb31105dbd15352b3025c92ac7118b1"
+  },
+  "sdb20x0.xls": {
+    "series": "sd",
+    "year": 2020,
+    "url": "https://www.sdzk.cn/Floadup/file/20200726/6373137724431062332329137.xls",
+    "hash": "4cd5362110c5b27b356e0a17dd0d0e3e72a6114270835221d7e808886c4c1abc"
+  },
+  "sdb21x1.xls": {
+    "series": "sd",
+    "year": 2021,
+    "url": "https://www.sdzk.cn/Floadup/file/20210625/6376023552787296505320142.xls",
+    "hash": "22bcbf5204ce0ab9f16d154c807cd1f583198d42ff089acdde98a34521b2921c"
+  },
+  "sdb22x1.xls": {
+    "series": "sd",
+    "year": 2022,
+    "url": "https://www.sdzk.cn/Floadup/file/20220626/6379183893483079468961719.xls",
+    "hash": "14879e51028593ac2a84589e6e1e7ef6cc2a7e83cb0641d72384fb1db7be0b25"
+  },
+  "dhu22.html": {
+    "series": "dhu",
+    "year": 2022,
+    "url": "https://yjszs.dhu.edu.cn/2022/0923/c8883a300123/page.htm",
+    "hash": "18aa6449e93ab844ab7b8b1eda180fc15a4172730a3f89d782b46afd05897cfe",
+    "count": 83
+  },
+  "dhu23.html": {
+    "series": "dhu",
+    "year": 2023,
+    "url": "https://yjszs.dhu.edu.cn/2023/0925/c8883a330267/page.htm",
+    "hash": "f195030a58b28b2a02a692f11a721577fe7fd28f6dd75768326b02d610e3d168",
+    "count": 89
+  },
+  "dhu24.html": {
+    "series": "dhu",
+    "year": 2024,
+    "url": "https://yjszs.dhu.edu.cn/2024/0928/c8883a351310/page.htm",
+    "hash": "d66d8434e3acd138e1390af9b0f07aab7cd9a02574195b407f6b0f7cfc1d6c5a",
+    "count": 74
+  },
+  "dhu25.html": {
+    "series": "dhu",
+    "year": 2025,
+    "url": "https://yjszs.dhu.edu.cn/2025/0904/c8883a364754/page.htm",
+    "hash": "bc16e401a67c935a2e8cbc874fb12370f474907655f8ae561c9743d45f91084c",
+    "count": 76
+  },
+  "ujs23.html": {
+    "series": "ujs",
+    "year": 2023,
+    "url": "https://yz.ujs.edu.cn/info/1014/5057.htm",
+    "hash": "e8a95c371c254aa6ac02f1dcfb027008d798bedfed9f9ba63eefacf51e59a3b6",
+    "count": 189
+  },
+  "ujs24.html": {
+    "series": "ujs",
+    "year": 2024,
+    "url": "https://yz.ujs.edu.cn/info/1014/6087.htm",
+    "hash": "33399e86d8097b650333ac43d1673144daff1d6eabe8f461a91b5a4dcd4fcb76",
+    "count": 186
+  },
+  "ujs25.html": {
+    "series": "ujs",
+    "year": 2025,
+    "url": "https://yz.ujs.edu.cn/info/1014/7517.htm",
+    "hash": "4f91da6c2643667a83fb1972b4d9ffffb23c732c2c06798610221f5b0858c1d1",
+    "count": 196
+  },
+  "ujs26.html": {
+    "series": "ujs",
+    "year": 2026,
+    "url": "https://yz.ujs.edu.cn/info/1014/8467.htm",
+    "hash": "6741db8e9103205a2a705f4100a9b39bae16938eb521a8b26cf307cc505cd343",
+    "count": 222
+  },
+  "ecnu24.txt": {
+    "series": "ecnu",
+    "year": 2024,
+    "url": "https://yjszs.ecnu.edu.cn/_upload/article/files/2c/9b/0907bdc54a74bbbe322551e98070/c41ea01f-6506-43c6-9265-b5c2fbfb7db2.pdf",
+    "hash": "8db649691da1e7004ab63d85c401ad046929ec487794358bc2342a650e0faa5f",
+    "pdf": "1a4c2008486d6eb1c49d6347707f6679114adff634e94243959901856682175a",
+    "count": 143
+  },
+  "ecnu25.txt": {
+    "series": "ecnu",
+    "year": 2025,
+    "url": "https://yjszs.ecnu.edu.cn/_upload/article/files/65/3d/30ec54874671a58ad74ff0d94397/8c49329d-5fc8-4834-bd8a-428d32226bb0.pdf",
+    "hash": "4a44d28c3c96653190c2e9d4eec7591c1d57684e016ec9a2b43cd95cb2d46721",
+    "pdf": "638d590ab6ba650b4a17e20ee2fcc19096e5c71f9095287645452e279607b243",
+    "count": 144
+  },
+  "ymu23.txt": {
+    "series": "ymu",
+    "year": 2023,
+    "url": "https://web.ymu.edu.cn/__local/F/24/99/AAF195BCEBC062D349ADBCED16F_90F5CE41_359B0.pdf",
+    "hash": "1d8ab01e942de3796e2341e5ab1ef4d2140aa27521c860e4550d44b23eab05f4",
+    "pdf": "5e841cf44112fba0964cc6ae08e4cdfb1f6fb3464cc75073d6399d63eb48b219",
+    "count": 97
+  },
+  "ymu25.txt": {
+    "series": "ymu",
+    "year": 2025,
+    "url": "https://web.ymu.edu.cn/__local/7/E7/0D/00CCB81CA6A5F8835612EF3FEEB_5FB678CD_17357.pdf",
+    "hash": "31c18438c35b69c0628eec8c195143ed5957a87b49b8ec179ac87b457a4e71f7",
+    "pdf": "dffafea369c6e79181e25031df84382e86ece9103de263c86ca99673e6bf0d08",
+    "count": 95
+  },
+  "scnu21.html": {
+    "series": "scnu",
+    "year": 2021,
+    "url": "https://yz.scnu.edu.cn/a/20210917/477.html",
+    "hash": "5a0adeab1fbb7d8a1d861816387debddf62076a47d23fc536c638dfac0d20181",
+    "count": 221
+  },
+  "scnu22.html": {
+    "series": "scnu",
+    "year": 2022,
+    "url": "https://yz.scnu.edu.cn/a/20220916/520.html",
+    "hash": "58ac72caa8f0d51573734738746b711978f24f604740a8e4ff9707eb33366375",
+    "count": 219
+  },
+  "scnu23.html": {
+    "series": "scnu",
+    "year": 2023,
+    "url": "https://yz.scnu.edu.cn/a/20230906/566.html",
+    "hash": "42303ff6399b4f32467c5f07a316167f8ff7e3ed9002a3f159d44f2c67c1b8ac",
+    "count": 224
+  },
+  "scnu24.html": {
+    "series": "scnu",
+    "year": 2024,
+    "url": "https://yz.scnu.edu.cn/a/20240902/612.html",
+    "hash": "89b892f0a54dddd030d4370418784f672b015bd8ee23e370be5ef15b7d191889",
+    "count": 221
+  },
+  "scnu25.html": {
+    "series": "scnu",
+    "year": 2025,
+    "url": "https://yz.scnu.edu.cn/a/20251015/658.html",
+    "hash": "84dc3c59ba80cfc8f5b582066228ea759d77187372883eca1c7962288790625b",
+    "count": 204
+  },
+  "scnu26.html": {
+    "series": "scnu",
+    "year": 2026,
+    "url": "https://yz.scnu.edu.cn/a/20260928/687.html",
+    "hash": "ab21a03bc9c76b54260225fc7341cfb28ff1b5a8f79f14ecb7111ec212d88f53",
+    "count": 143
+  },
+  "hznu.html": {
+    "series": "hznu",
+    "year": 2023,
+    "url": "https://yjs.hznu.edu.cn/c/2022-11-19/2784573.shtml",
+    "hash": "9c68a62e9a65ac07249ceb7115078f4be9d023204b7b729626c7bf05ac6cddca",
+    "count": 101
+  },
+  "sdb23x.xls": {
+    "series": "sd",
+    "year": 2023,
+    "url": "https://www.sdzk.cn/Floadup/file/20230625/6382330466178390033845468.xls",
+    "hash": "74121c4034e5c550f6dd49b1b89197a81e453d42af348beb6616a9e839581f69"
+  },
+  "sdb24x.xls": {
+    "series": "sd",
+    "year": 2024,
+    "url": "https://www.sdzk.cn/Floadup/file/20240625/6385492724297110442689837.xls",
+    "hash": "51e84bd57fc9da620f079d8f2fab54a0cfbb188e5d4723c397690cbcf9265523"
+  },
+  "sdb25x.xls": {
+    "series": "sd",
+    "year": 2025,
+    "url": "https://www.sdzk.cn/Floadup/file/20250625/6388646133710894671069456.xls",
+    "hash": "b04759698c8f6022628f2ee514c9181313f472fcb962b2d65dd62cc038fbbe0b"
+  },
+  "sdb26x.xls": {
+    "series": "sd",
+    "year": 2026,
+    "url": "https://www.sdzk.cn/Floadup/file/20260625/6391799529165570082629463.xls",
+    "hash": "707cabfd571f1f4362833c379b3fd0351e5a8f6db16a2341d30de2dc59adf59e"
+  }
+}

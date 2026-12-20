@@ -1,0 +1,192 @@
+{
+  "烟台2025.xlsx": {
+    "year": 2025,
+    "city": "烟台",
+    "count": 581,
+    "places": 849,
+    "page": "https://ytdangjian.yantai.gov.cn/art/2024/11/5/art_101633_18568.html",
+    "url": "https://ytdangjian.yantai.gov.cn/api-gateway/jpaas-web-server/front/document/file-download?fileUrl=/cms_files/jcms1/web203/site/attach/0/a942f83bb865481d8162148f5a3fa852.xlsx",
+    "sha256": "767a931970d5e42b70eb14e82eef779131414c7050f81cf028923403b30fa089",
+    "copy": false
+  },
+  "烟台2026.xlsx": {
+    "year": 2026,
+    "city": "烟台",
+    "count": 608,
+    "places": 835,
+    "page": "https://ytdangjian.yantai.gov.cn/art/2025/11/5/art_101633_19171.html",
+    "url": "https://ytdangjian.yantai.gov.cn/api-gateway/jpaas-web-server/front/document/file-download?fileUrl=/cms_files/jcms1/web203/site/attach/0/4b9d6cf077c54a72a5cf6075fda92f6f.xlsx",
+    "sha256": "25a94a8ece843f6112d91c6a60698a3b00468b8278bb062cec6ff416aac06f75",
+    "copy": false
+  },
+  "烟台2027.xlsx": {
+    "year": 2027,
+    "city": "烟台",
+    "count": 458,
+    "places": 567,
+    "page": "https://www.yantai.gov.cn/col/col51398/art/2026/art_3b554fc988ee4169a8451590af97ad25.html",
+    "url": "https://ytdangjian.yantai.gov.cn/api-gateway/jpaas-web-server/front/document/download?fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6IthuoCBEeIUlM3rgdSvVTyTRENJKoYk3xrErAPaXcah9LjoYEuwVhLbYxGCKAq7F9iHTZ%2BYb%2FUdspEWN91eIODv8PFJDzTKu2GDkixeXzXWX%2B9gZRUmXGuG7DG8mrWPsWsgziH2FQgvTRQFcXo0aw8%3D&fileName=2027%E5%B9%B4%E5%BA%A6%E7%83%9F%E5%8F%B0%E5%B8%82%E5%90%84%E7%BA%A7%E6%9C%BA%E5%85%B3%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E8%81%8C%E4%BD%8D%E8%A1%A8.xlsx",
+    "sha256": "d7dcd3137cbb3865573d766d6f95478ae5e3795ae41f56078d2678740627897a",
+    "copy": false
+  },
+  "临沂2027.xlsx": {
+    "year": 2027,
+    "city": "临沂",
+    "count": 433,
+    "places": 501,
+    "page": "https://linyi.dtdjzx.gov.cn/web/p883/tzgg1/131259.html",
+    "url": "https://dyjyzyk.dtdjzx.gov.cn/zyk-shengnei/uploads/ueditor/file/2026-11-04/3852078846517983245.xlsx?downloadName=3852078846517983245",
+    "sha256": "ccd0954256163310fc9fb0c4330aee7fcc4c8717d70c438ef284821b983a78b3",
+    "copy": false
+  },
+  "威海2027.xlsx": {
+    "year": 2027,
+    "city": "威海",
+    "count": 161,
+    "places": 193,
+    "page": "https://wh.dtdjzx.gov.cn/web/p1012/lygwy/131252.html",
+    "url": "https://dyjyzyk.dtdjzx.gov.cn/zyk-shengnei/uploads/ueditor/file/2026-11-04/3852078044516718739.xls?downloadName=3852078044516718739",
+    "sha256": "5a866c53ec982013fde065ff9b5ac9a34a0e98ab64abda2caaf7bebefc64a749",
+    "copy": false
+  },
+  "德州2027.xlsx": {
+    "year": 2027,
+    "city": "德州",
+    "count": 335,
+    "places": 403,
+    "page": "https://dz.dtdjzx.gov.cn/web/p922/gggs/131236.html",
+    "url": "https://dyjyzyk.dtdjzx.gov.cn/zyk-shengnei/uploads/ueditor/file/2026-11-04/3852053833786071259.xlsx?downloadName=3852053833786071259",
+    "sha256": "952a016774847be4a6cb122019de88a18e62112683a7ffb01d47d2bd50168715",
+    "copy": false
+  },
+  "日照2027.xlsx": {
+    "year": 2027,
+    "city": "日照",
+    "count": 119,
+    "places": 131,
+    "page": "https://www.rzzzb.gov.cn/web/articles?id=3045",
+    "url": "https://www.rzzzb.gov.cn/ueditor/jsp/upload/file/20261104/1793765135383090444.xlsx",
+    "sha256": "8e1a4cefa7195ad12f4130e271b5654a051cc6e5ec95dbb81cf54b499eb3cc1c",
+    "copy": false
+  },
+  "枣庄2027.xlsx": {
+    "year": 2027,
+    "city": "枣庄",
+    "count": 310,
+    "places": 390,
+    "page": "https://zz.dtdjzx.gov.cn/web/p958/lygwytz/131265.html",
+    "url": "https://dyjyzyk.dtdjzx.gov.cn/zyk-shengnei/uploads/ueditor/file/2026-11-04/3852083491525110360.xlsx?downloadName=3852083491525110360",
+    "sha256": "a5ec3247403af0594c60977dd6f2678da54d81b7ca73a5f840837eadaef173fc",
+    "copy": false
+  },
+  "泰安2027.xlsx": {
+    "year": 2027,
+    "city": "泰安",
+    "count": 316,
+    "places": 444,
+    "page": "https://taian.dtdjzx.gov.cn/web/p896/lytzgg/131270.html",
+    "url": "https://dyjyzyk.dtdjzx.gov.cn/zyk-shengnei/uploads/ueditor/file/2026-11-04/3852084745655560381.xlsx?downloadName=3852084745655560381",
+    "sha256": "ec629bce8764985ec64dab9944fa8ef7562bb338f6e666281b4fe20c3acffbbe",
+    "copy": false
+  },
+  "济南2027.xlsx": {
+    "year": 2027,
+    "city": "济南",
+    "count": 537,
+    "places": 637,
+    "page": "https://jinan.dtdjzx.gov.cn/web/p582/tzgg/131292.html",
+    "url": "https://dyjyzyk.dtdjzx.gov.cn/zyk-shengnei/uploads/ueditor/file/2026-11-04/3852102869427697423.xlsx?downloadName=3852102869427697423",
+    "sha256": "ea4cb24e7653f6e928dcea5a4319f3c154d7c74ed05b286925b96e9996a77c70",
+    "copy": false
+  },
+  "淄博2027.xlsx": {
+    "year": 2027,
+    "city": "淄博",
+    "count": 315,
+    "places": 366,
+    "page": "https://zb.dtdjzx.gov.cn/web/p926/gwygl/131275.html",
+    "url": "https://dyjyzyk.dtdjzx.gov.cn/zyk-shengnei/uploads/ueditor/file/2026-11-04/3852070222223648064.xlsx?downloadName=3852070222223648064",
+    "sha256": "653ddf0812fb8dc6626b3a18f03f03221a8d1a2b4686a6e65077f4c4f728d690",
+    "copy": false
+  },
+  "省直2027.xlsx": {
+    "year": 2027,
+    "city": "省直",
+    "count": 210,
+    "places": 392,
+    "page": "https://www.dtdjzx.gov.cn/web/dtdjzx/lyxgxz/131238.html",
+    "url": "https://dyjyzyk.dtdjzx.gov.cn/zyk-shengnei/uploads/ueditor/file/2026-11-04/3852065468852481734.xlsx",
+    "sha256": "96f310f7be95b730dd720c09cb4803cc12d7472efc582c8b30b60cdde6a46886",
+    "copy": false
+  },
+  "菏泽2027.xlsx": {
+    "year": 2027,
+    "city": "菏泽",
+    "count": 416,
+    "places": 817,
+    "page": "https://hz.dtdjzx.gov.cn/web/p819/hzdtzg/131282.html",
+    "url": "https://dyjyzyk.dtdjzx.gov.cn/zyk-shengnei/uploads/ueditor/file/2026-11-04/3852099052191619163.xlsx?downloadName=3852099052191619163",
+    "sha256": "963facc588dbfe97f7f864a1e4472cbf869d7062cd5dba20fe05aef8a5e7fb3a",
+    "copy": false
+  },
+  "青岛2027.xlsx": {
+    "year": 2027,
+    "city": "青岛",
+    "count": 438,
+    "places": 624,
+    "page": "http://zzb.qingdao.gov.cn/ztzl/gwykszl/tzgg/202611/t20261104_10768268.html",
+    "url": "https://static.gongkaoleida.com/2026/upload/file/2026/1104/6aeaac6a5e551.xlsx",
+    "sha256": "63c5d754c642919c0aa343355bedda2586d43961b6f50446ed142490dce64c52",
+    "copy": true
+  },
+  "东营2027.xlsx": {
+    "year": 2027,
+    "city": "东营",
+    "count": 161,
+    "places": 185,
+    "page": "http://www.dongyingdj.gov.cn/home/article/index/id/29677/cid/45",
+    "url": "https://static.gongkaoleida.com/2026/attach/7787488/8d12b3ab04b812f2a57bae21e456d648ff9f87b6.xlsx",
+    "sha256": "f302e8e8125e21cd47ce08094e786bb44adccbf48b74bcfdce5dd2ec3d8b24c7",
+    "copy": true
+  },
+  "潍坊2027.xlsx": {
+    "year": 2027,
+    "city": "潍坊",
+    "count": 410,
+    "places": 639,
+    "page": "http://www.wfzzb.cn/html/gwy/News-D8F7ED716B1B4B3498219AD7DCF658CB.html",
+    "url": "https://static.gongkaoleida.com/2026/upload/file/2026/1104/6aead6e70b5bb.xlsx",
+    "sha256": "ba8e1da7cdde6383811003fbed987fffb3d8993602473699e258be23ceee4284",
+    "copy": true
+  },
+  "聊城2027.xlsx": {
+    "year": 2027,
+    "city": "聊城",
+    "count": 323,
+    "places": 373,
+    "page": "https://www.lczgw.gov.cn/32889.html",
+    "url": "https://static.gongkaoleida.com/2026/upload/file/2026/1104/6aeaac16861f8.xlsx",
+    "sha256": "c332b4474c05296a3464a765dfa8d8b2dfe2c76e5c3720f192f082ba248be53b",
+    "copy": true
+  },
+  "济宁2027.xlsx": {
+    "year": 2027,
+    "city": "济宁",
+    "count": 387,
+    "places": 513,
+    "page": "http://jnswzzb.jndq.gov.cn/art/2026/11/4/art_36306_2708610.html",
+    "url": "https://static.gongkaoleida.com/2026/upload/file/2026/1104/6aeab492c589b.xlsx",
+    "sha256": "9ba77757582fc47eb153f5532cf2f22bf659fa03b03df6fae52a3ced772ec737",
+    "copy": true
+  },
+  "滨州2027.xlsx": {
+    "year": 2027,
+    "city": "滨州",
+    "count": 188,
+    "places": 223,
+    "page": "http://www.bzzzb.gov.cn/contents/365/34819.html",
+    "url": "https://static.gongkaoleida.com/2026/upload/file/2026/1104/6aeae4534d023.xlsx",
+    "sha256": "b8fa695935329d8543b09af603119d1d2b1916ed232deb3c8913b6d87084fb36",
+    "copy": true
+  }
+}

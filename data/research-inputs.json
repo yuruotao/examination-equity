@@ -1,0 +1,416 @@
+{
+  "census_city_2010-2020_v1.csv": {
+    "url": "https://raw.githubusercontent.com/leiii/census/0ba0f1efae092f4aa6569ef38e53b3bb4d2f0087/data/census/census_city_2010-2020_v1.csv",
+    "hash": "cef8ba063a7cda6f6eed99cd71cfa18aeed2ef09bc517a514810df874e99913a",
+    "blob": "https://api.github.com/repos/leiii/census/git/blobs/360724579dd06bce8478966a1e378acc6d15669a"
+  },
+  "census_county_2010-2020_v1.csv": {
+    "url": "https://raw.githubusercontent.com/leiii/census/0ba0f1efae092f4aa6569ef38e53b3bb4d2f0087/data/census/census_county_2010-2020_v1.csv",
+    "hash": "fad846ca900fc6c15c0c81d2217efef3e41ac2d1cec25c693c28d6959fba56a8",
+    "blob": "https://api.github.com/repos/leiii/census/git/blobs/efc7dc2acc91b1d0f53acb25e526284105c82f9a"
+  },
+  "hdu20.txt": {
+    "url": "https://grs.hdu.edu.cn/_upload/article/files/7c/18/850682e141da83582ec950ef193d/b1ddae88-9281-42fa-ae9f-3a67555f7fa8.pdf",
+    "hash": "0e27ed0324636878734d8e9f71e5eedb4c5b6ffd3a32a83bf4db30b3216d2236",
+    "pdf": "8bf723577c2b271d712e775e77369b3804b1af144d69bdbb59567645f874f91c"
+  },
+  "hdu21.txt": {
+    "url": "https://grs.hdu.edu.cn/_upload/article/files/7c/18/850682e141da83582ec950ef193d/7de5bae5-9b8c-4c1e-80b4-8a4d9e08c039.pdf",
+    "hash": "413d562628c902faaddfa02dd6a2706bc30abfe41f36513f0c1b72025adcd1e9",
+    "pdf": "6596954523858d16e7bd6e0f93801544446e41eea7ffc35d3426177fa9067d78"
+  },
+  "hdu22.txt": {
+    "url": "https://grs.hdu.edu.cn/_upload/article/files/eb/a0/3bca4151493eb552e487d9ab3b4b/1005f6c5-0c9d-4d46-a208-e03589b016d3.pdf",
+    "hash": "018e58d7c930ad9fde8f9b85f09d6a920fb06424570c26c8ee940807d1d5f959",
+    "pdf": "7f413d98fff237ee896394a92a583b182cde3a0b4ea535c750c0d97d666886fa"
+  },
+  "hdu23.txt": {
+    "url": "https://grs.hdu.edu.cn/_upload/article/files/ba/3f/45f9eb754f878951d880fb38a86d/1ad79cf8-b441-4759-b8b4-1032c7e7e944.pdf",
+    "hash": "1071959da620745f2e10306e62c4c7edd3ee1f1293a1454318f55bccb96f9e01",
+    "pdf": "282c0ae6c2b6ca8d4e072a61d0b027d0c45a4d778f0c2898afd364e8be0fccad"
+  },
+  "hdu24.txt": {
+    "url": "https://grs.hdu.edu.cn/_upload/article/files/ba/3f/45f9eb754f878951d880fb38a86d/7eb59126-66c3-4024-b7d8-f24fd6a4f593.pdf",
+    "hash": "ae47d848bb296cb286a9cb63b9289e526adfe297cfcf9911b839ca0e0051221d",
+    "pdf": "f397baaa556dac8c64e6f58b928280627ecaa03a0b8fe6ef53c1d21a31ca80b0"
+  },
+  "hdu25.txt": {
+    "url": "https://grs.hdu.edu.cn/_upload/article/files/07/15/238146c64b47a728ead4a60be766/a423e6e0-64af-4b7b-9e21-18c9985b1c0c.pdf",
+    "hash": "6e10ff3bbaed08e62f8b7ebd579bbd762029053b6d456d477e45ab01962b1110",
+    "pdf": "6ab6132a357a7bfba79d0b2efe28f07deab4640175df285e2ab8b00fceeef6d2"
+  },
+  "hdu26.txt": {
+    "url": "https://grs.hdu.edu.cn/_upload/article/files/5c/06/383e4fad40fb80292f0632927165/bb749fd9-7a99-4f41-ba77-9c00b1b112f0.pdf",
+    "hash": "d7ae4715ddcc54a42d9503a37bfb7119a3e2f7019296bb7e2c146c798fd6a21a",
+    "pdf": "dce151f199afa9a4c3ab08bf2a8eca6cde23234fb425ecb8ff2340be6bd11de9"
+  },
+  "jobs2019.xls": {
+    "url": "https://raw.githubusercontent.com/xhowu/guokao-jobs-map/b5508f4a40b84aa2a7a5473e8ed699b6ea83af16/data/%E6%8B%9B%E8%80%83%E7%AE%80%E7%AB%A0/%E4%B8%AD%E5%A4%AE%E6%9C%BA%E5%85%B3%E5%8F%8A%E5%85%B6%E7%9B%B4%E5%B1%9E%E6%9C%BA%E6%9E%842019%E5%B9%B4%E5%BA%A6%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E6%8B%9B%E8%80%83%E7%AE%80%E7%AB%A0.xls",
+    "hash": "8616d99b2be077f2ff0f1158fb30639c886f74ecc6602da774312727077f97d6",
+    "blob": "https://api.github.com/repos/xhowu/guokao-jobs-map/git/blobs/1e32c4175a47edade8da6da871e7e77ed9833104"
+  },
+  "jobs2020.xlsx": {
+    "url": "https://raw.githubusercontent.com/xhowu/guokao-jobs-map/b5508f4a40b84aa2a7a5473e8ed699b6ea83af16/data/%E6%8B%9B%E8%80%83%E7%AE%80%E7%AB%A0/%E4%B8%AD%E5%A4%AE%E6%9C%BA%E5%85%B3%E5%8F%8A%E5%85%B6%E7%9B%B4%E5%B1%9E%E6%9C%BA%E6%9E%842020%E5%B9%B4%E5%BA%A6%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E6%8B%9B%E8%80%83%E7%AE%80%E7%AB%A0.xlsx",
+    "hash": "4fd22194a115578f60310f253b333508220860ceb0aa165d7737d4ee593267fc",
+    "blob": "https://api.github.com/repos/xhowu/guokao-jobs-map/git/blobs/b31fe908d240e04a45b1d370b06c5cd72230102d"
+  },
+  "jobs2021.xls": {
+    "url": "https://raw.githubusercontent.com/xhowu/guokao-jobs-map/b5508f4a40b84aa2a7a5473e8ed699b6ea83af16/data/%E6%8B%9B%E8%80%83%E7%AE%80%E7%AB%A0/%E4%B8%AD%E5%A4%AE%E6%9C%BA%E5%85%B3%E5%8F%8A%E5%85%B6%E7%9B%B4%E5%B1%9E%E6%9C%BA%E6%9E%842021%E5%B9%B4%E5%BA%A6%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E6%8B%9B%E8%80%83%E7%AE%80%E7%AB%A0.xls",
+    "hash": "44866cc5f621eca570034b34653f8ee4f85e07c08ff7c08f66626b0d7bb1cd70",
+    "blob": "https://api.github.com/repos/xhowu/guokao-jobs-map/git/blobs/f069fcdf3e8ee326a7ed93f8eab7effb2c1cddd5"
+  },
+  "jobs2022.xls": {
+    "url": "https://raw.githubusercontent.com/xhowu/guokao-jobs-map/b5508f4a40b84aa2a7a5473e8ed699b6ea83af16/data/%E6%8B%9B%E8%80%83%E7%AE%80%E7%AB%A0/%E4%B8%AD%E5%A4%AE%E6%9C%BA%E5%85%B3%E5%8F%8A%E5%85%B6%E7%9B%B4%E5%B1%9E%E6%9C%BA%E6%9E%842022%E5%B9%B4%E5%BA%A6%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E6%8B%9B%E8%80%83%E7%AE%80%E7%AB%A0.xls",
+    "hash": "592cac824e5c577d469e67e7c6f92229ffa1c7a1a96e46308b841a3fd982c566",
+    "blob": "https://api.github.com/repos/xhowu/guokao-jobs-map/git/blobs/21a145089bd0e6d4e7285e413029a7e47189fcd0"
+  },
+  "jobs2023.xls": {
+    "url": "https://raw.githubusercontent.com/xhowu/guokao-jobs-map/b5508f4a40b84aa2a7a5473e8ed699b6ea83af16/data/%E6%8B%9B%E8%80%83%E7%AE%80%E7%AB%A0/%E4%B8%AD%E5%A4%AE%E6%9C%BA%E5%85%B3%E5%8F%8A%E5%85%B6%E7%9B%B4%E5%B1%9E%E6%9C%BA%E6%9E%842023%E5%B9%B4%E5%BA%A6%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E6%8B%9B%E8%80%83%E7%AE%80%E7%AB%A0.xls",
+    "hash": "9106a8d6386a6b4a98c99242f21c2963944e76015255ac682011a45cd305c15a",
+    "blob": "https://api.github.com/repos/xhowu/guokao-jobs-map/git/blobs/1d034e927c69481d36bb75992d908f3d77cf965a"
+  },
+  "jobs2024.xls": {
+    "url": "https://raw.githubusercontent.com/xhowu/guokao-jobs-map/b5508f4a40b84aa2a7a5473e8ed699b6ea83af16/data/%E6%8B%9B%E8%80%83%E7%AE%80%E7%AB%A0/%E4%B8%AD%E5%A4%AE%E6%9C%BA%E5%85%B3%E5%8F%8A%E5%85%B6%E7%9B%B4%E5%B1%9E%E6%9C%BA%E6%9E%842024%E5%B9%B4%E5%BA%A6%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E6%8B%9B%E8%80%83%E7%AE%80%E7%AB%A0.xls",
+    "hash": "2bed5ef9948efaa003022f047bfdf614d14bc5e5f843c30394bc3a80cf7c995a",
+    "blob": "https://api.github.com/repos/xhowu/guokao-jobs-map/git/blobs/5a9145d0588343d15449f9217d02d1ba2ca2927c"
+  },
+  "jobs2025.xls": {
+    "url": "https://raw.githubusercontent.com/xhowu/guokao-jobs-map/b5508f4a40b84aa2a7a5473e8ed699b6ea83af16/data/%E6%8B%9B%E8%80%83%E7%AE%80%E7%AB%A0/%E4%B8%AD%E5%A4%AE%E6%9C%BA%E5%85%B3%E5%8F%8A%E5%85%B6%E7%9B%B4%E5%B1%9E%E6%9C%BA%E6%9E%842025%E5%B9%B4%E5%BA%A6%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E6%8B%9B%E8%80%83%E7%AE%80%E7%AB%A0.xls",
+    "hash": "c495838cb48d7a7a0b57a05bbdd9a41c5191da52cee9df60c31bda414655fdaa",
+    "blob": "https://api.github.com/repos/xhowu/guokao-jobs-map/git/blobs/f487d1c93947d23cac5990afdb564c9c06d14c92"
+  },
+  "jobs2026.xls": {
+    "url": "https://raw.githubusercontent.com/xhowu/guokao-jobs-map/b5508f4a40b84aa2a7a5473e8ed699b6ea83af16/data/%E6%8B%9B%E8%80%83%E7%AE%80%E7%AB%A0/%E4%B8%AD%E5%A4%AE%E6%9C%BA%E5%85%B3%E5%8F%8A%E5%85%B6%E7%9B%B4%E5%B1%9E%E6%9C%BA%E6%9E%842026%E5%B9%B4%E5%BA%A6%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E6%8B%9B%E8%80%83%E7%AE%80%E7%AB%A0.xls",
+    "hash": "c9152a70d4f439183af7b07f3a5f20b4c2e049b3a397d226f1171a46ab8beb3b",
+    "blob": "https://api.github.com/repos/xhowu/guokao-jobs-map/git/blobs/8c088b67075f81a8de6c6077d3385c730f8740f9"
+  },
+  "jobs2027.xls": {
+    "url": "https://raw.githubusercontent.com/xhowu/guokao-jobs-map/b5508f4a40b84aa2a7a5473e8ed699b6ea83af16/data/%E6%8B%9B%E8%80%83%E7%AE%80%E7%AB%A0/%E4%B8%AD%E5%A4%AE%E6%9C%BA%E5%85%B3%E5%8F%8A%E5%85%B6%E7%9B%B4%E5%B1%9E%E6%9C%BA%E6%9E%842027%E5%B9%B4%E5%BA%A6%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E6%8B%9B%E8%80%83%E7%AE%80%E7%AB%A0.xls",
+    "hash": "6b3da70baabe31a4a202c6b1179040db7003a956bc85c79cd35e3fb739d9520a",
+    "blob": "https://api.github.com/repos/xhowu/guokao-jobs-map/git/blobs/9887579bb08bffe1f3136be2a90c03f054aeb581"
+  },
+  "nw25.txt": {
+    "url": "https://yjsy.nwnu.edu.cn/_upload/article/files/cc/3a/dc1c5f1e4925ade1485ce3c3286d/2fe08849-218b-44d1-8034-0dcbd31e9729.pdf",
+    "hash": "abf8c0e2dff9c9e762efda79b80f545dd7f4edeae26b93d1d57e5f8816f50391",
+    "pdf": "ca98e7b7f8f9504aeb881f445f06ab8339419fbfced5448eb2b3344592723afc"
+  },
+  "p0.txt": {
+    "url": "https://yz.usst.edu.cn/_upload/article/files/9b/4f/7d5ccca04ae19b8e29ff6646ac80/747e6cfa-2039-4620-a62e-e26d41e55f80.pdf",
+    "hash": "c7dd51ab2ca8538c0461dc5ef596c566726f2ebcdee55a337803ba37fd7a0d5b",
+    "pdf": "d3bfcdd25f520fee6f75b7590d2dd110651ece0b2516b1ed0fb9dfda582ae599"
+  },
+  "p1.txt": {
+    "url": "https://yjsy.nwnu.edu.cn/_upload/article/files/d1/47/5c95ac764b91879fda6720bc4483/5b4d04e6-4218-44f2-b430-31f8de768c62.pdf",
+    "hash": "831533f1db8857412bfe5643eee166f6fe305e16420854715718538ba88c826b",
+    "pdf": "606b1c6ddaf8d746007f095740bef7f146743e5833161ed33c3548f50d664d90"
+  },
+  "pop.html": {
+    "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901083.html",
+    "hash": "ec2824533d23aa2278a9c2b2f662646a3b9c796e577e5b26247cbde21f6468d4"
+  },
+  "sdfile26.xls": {
+    "url": "https://www.sdzk.cn/Floadup/file/20260719/6392007688153010366643145.xls",
+    "hash": "1f7914e7eed3937bbd7f620722484a1d2bcae7f40b601e16f402d541a3195fdb",
+    "page": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=7312"
+  },
+  "se2011.html": {
+    "url": "https://yzb.seu.edu.cn/2012/0229/c6675a65124/page.htm",
+    "hash": "97c04bde4bb448cea11cfabbefdcdceadbd83343265044ad8dbbbb2edc376411"
+  },
+  "se2012.html": {
+    "url": "https://yzb.seu.edu.cn/2012/0523/c6675a65127/page.htm",
+    "hash": "f0ec1e5ff640b4090f4867b7d123f6cea955e081b5f53e7aab7a486bf6a55025"
+  },
+  "se2013.html": {
+    "url": "https://yzb.seu.edu.cn/2013/0627/c6675a65128/page.htm",
+    "hash": "f6a71d34a91a2915a63cef944bb4f8e839f1fcdf119d7060a2a77d1ecddf3ea7"
+  },
+  "se2014.html": {
+    "url": "https://yzb.seu.edu.cn/2014/0618/c6675a65129/page.htm",
+    "hash": "10f55a1917edc51f6f8e384e8075f92d17f0a67c4fc41df25d1fb5a7870cd3ef"
+  },
+  "se2015.html": {
+    "url": "https://yzb.seu.edu.cn/2015/0603/c6675a125622/page.htm",
+    "hash": "84794d0dea86ea577e2cafeccb5da47710d459fde706e268d0c76b90bee0a069"
+  },
+  "se2016.html": {
+    "url": "https://yzb.seu.edu.cn/2016/0622/c6675a162123/page.htm",
+    "hash": "333ff65c9cfa925e202703587769f86071bb43debd310659f4865f18aa18ba6f"
+  },
+  "se2017.html": {
+    "url": "https://yzb.seu.edu.cn/2017/0613/c6675a191568/page.htm",
+    "hash": "691aab13050b2beac8357978157764afd27e26885c4789b9a37a01ae2f64528e"
+  },
+  "se2018.html": {
+    "url": "https://yzb.seu.edu.cn/2018/0511/c6675a216440/page.htm",
+    "hash": "94338ac0bf3a1f468a28e8f01f3c04fabfe4d67163e3529ffd8f713b5c0266c3"
+  },
+  "se2019.html": {
+    "url": "https://yzb.seu.edu.cn/2019/0618/c6675a278118/page.htm",
+    "hash": "41eccad30611dc116f92cb05c28d3f6dc861925f9b7b7b753abc9cef1fa2d3df"
+  },
+  "se2020.html": {
+    "url": "https://yzb.seu.edu.cn/2020/0812/c6675a342079/page.htm",
+    "hash": "e35b558c16ea9c5030024dd2d48743db3fb63ebf19c70e0ec481ecf9d37c32d9"
+  },
+  "se2021.html": {
+    "url": "https://yzb.seu.edu.cn/2021/0630/c6675a376225/page.htm",
+    "hash": "8ef7060c1da54d8294e0c23c83128e5e00486214d6b836922fe45b0b3d329960"
+  },
+  "se2023.html": {
+    "url": "https://yzb.seu.edu.cn/2023/0726/c6675a455894/page.htm",
+    "hash": "f7b9386d8743d263c113ddc0bb35c383ebcea4945b807cdc6231f78bbd87d3ed"
+  },
+  "se2024.html": {
+    "url": "https://yzb.seu.edu.cn/2024/0813/c6675a499642/page.htm",
+    "hash": "ebc920b5df0c187e41ed20eeeb5f1a32a461dad6ba1ee3e832937a316ec79efc"
+  },
+  "se2025.html": {
+    "url": "https://yzb.seu.edu.cn/2025/0905/c6675a538418/page.htm",
+    "hash": "360b915fec82f884c76fca68627abc5ad447a320bbf5d8479742f67d469b5eaf"
+  },
+  "se2026.html": {
+    "url": "https://yzb.seu.edu.cn/2026/0928/c6675a584562/page.htm",
+    "hash": "c39f55ac822348a53e424ee9a9f2e0dd46748ede9ea9005d49bb992cad8f516d"
+  },
+  "se22p.txt": {
+    "url": "https://yzb.seu.edu.cn/_upload/article/files/7e/53/a359594c4120b584d7c15c5d684b/0f9d45c5-f85b-4102-a82b-0c1c7def0852.pdf",
+    "hash": "45338484115a726e9b89a47debb8bd74f9beb50810b9d8ea58f5da4bd9ea60b6",
+    "pdf": "b3958612fc9709a442d0e0cb27baf36b644976343c0c0c3f12f6be56346568c4"
+  },
+  "us22.txt": {
+    "url": "https://yz.usst.edu.cn/_upload/article/files/a7/59/163827bd4b7e94c4aff5b78bd63c/f4c49acf-ad3c-4e34-970d-1a598aa3bf3f.pdf",
+    "hash": "7de4a2ce9618cb75dff469a79461db9eba81d81b25d83a5b34cce811e09748f7",
+    "pdf": "3fbfd7ac6734c6056a94825c5c16ffeef53ccc4e61ef3571ae718a63de44f284"
+  },
+  "us23.txt": {
+    "url": "https://yz.usst.edu.cn/_upload/article/files/70/2b/8b11c8f541508b59f3b03fb3e09c/936f026a-361f-4847-b983-418fa14c214d.pdf",
+    "hash": "895377a526892dc45dcf29bb607c80e2774eedc22dde40e2e65b6daaa5e37df3",
+    "pdf": "6506d67315a4402aa44e8d4247d1abbd7a39c8eb84aac12bc1b1ecf93103e5a5"
+  },
+  "verify25.xls": {
+    "url": "https://www.xjhc.gov.cn/xjhc/c116834/202410/a29382e11a674da3be3353af65f9fcc5/files/0536cef86e2b46ddad6aae5a3780089e.xls",
+    "hash": "07ae6cab368cd21b7a1ac3e8150fe9a3d39ad5171ce76135ff3cccfe50c3e77e"
+  },
+  "zjfile18.xls": {
+    "url": "https://www.zjzs.net/picture/0/plug-in/ueditor/jsp/upload/20180717/66131531802317784.xls",
+    "hash": "45ba63784520ca0ed269441ad1d4e55c2ac0b5c5f32f330292c7a08ce096b5b5",
+    "page": "https://www.zjzs.net/art/2018/7/17/art_45_7211.html"
+  },
+  "zjfile19.xls": {
+    "url": "https://www.zjzs.net/picture/0/plug-in/ueditor/jsp/upload/20190717/2671563334659476.xls",
+    "hash": "7eef301c5d795f74dd19493ee1636f0608f8c5c8e684b7e727d51abe10485b39",
+    "page": "https://www.zjzs.net/art/2019/7/17/art_45_7207.html"
+  },
+  "zjfile20.xls": {
+    "url": "https://www.zjzs.net/picture/0/plug-in/ueditor/jsp/upload/20200819/15321597809414268.xls",
+    "hash": "1f837d48b89b67c4b369d1ea70739e21ada3c7bab43d732ac6552b1f0c41b4a7",
+    "page": "https://www.zjzs.net/art/2020/8/19/art_45_7200.html"
+  },
+  "zjfile21.rar": {
+    "url": "https://www.zjzs.net/picture/0/plug-in/ueditor/jsp/upload/20210719/16811626661690633.rar",
+    "hash": "ff72e017ba7deec11e61800c2bd0e4461366567933c2545945a05fea3ce53ff6",
+    "page": "https://www.zjzs.net/art/2021/7/19/art_45_7191.html"
+  },
+  "zjfile22.rar": {
+    "url": "https://www.zjzs.net/picture/0/plug-in/ueditor/jsp/upload/2022719/1658197940564065496.rar",
+    "hash": "c3b5ffe351f6e829090e2f0ed49505cf81024b5a55dd8b2f66c3fc68b7db788c",
+    "page": "https://www.zjzs.net/art/2022/7/19/art_45_7186.html"
+  },
+  "zjfile23.xls": {
+    "url": "https://www.zjzs.net/picture/0/plug-in/ueditor/jsp/upload/2023719/1689731170158052765.xls",
+    "hash": "a328197e793f6227b8176a5d91a5bd8f80ee86f7849cf147c86ff631db27d90e",
+    "page": "https://www.zjzs.net/art/2023/7/19/art_45_2052.html"
+  },
+  "zjfile24.xls": {
+    "url": "https://www.zjzs.net/module/download/downfile.jsp?classid=0&showname=%E6%B5%99%E6%B1%9F%E7%9C%812024%E5%B9%B4%E6%99%AE%E9%80%9A%E9%AB%98%E6%A0%A1%E6%8B%9B%E7%94%9F%E6%99%AE%E9%80%9A%E7%B1%BB%E7%AC%AC%E4%B8%80%E6%AE%B5%E5%B9%B3%E8%A1%8C%E6%8A%95%E6%A1%A3%E5%88%86%E6%95%B0%E7%BA%BF%E8%A1%A8.xls&filename=80bebb3cf9b743aa800299669b4c6db5.xls",
+    "hash": "66745bfa9d7d06a9a9a66a62cca2087ab1ea14c49cd46d1a551b5abbd56adad7",
+    "page": "https://www.zjzs.net/art/2024/7/21/art_45_9899.html"
+  },
+  "zjfile25.xls": {
+    "url": "https://www.zjzs.net/module/download/downfile.jsp?classid=0&showname=%E6%B5%99%E6%B1%9F%E7%9C%812025%E5%B9%B4%E6%99%AE%E9%80%9A%E9%AB%98%E6%A0%A1%E6%8B%9B%E7%94%9F%E6%99%AE%E9%80%9A%E7%B1%BB%E7%AC%AC%E4%B8%80%E6%AE%B5%E5%B9%B3%E8%A1%8C%E6%8A%95%E6%A1%A3%E5%88%86%E6%95%B0%E7%BA%BF%E8%A1%A8.xls&filename=8d8d48bdfabe4347b73ccc6009f328e4.xls",
+    "hash": "875d344e0b163a19796add0c071dbe2d1d832183b8b797b8063c166809fe7e47",
+    "page": "https://www.zjzs.net/art/2025/7/21/art_45_11467.html"
+  },
+  "zjfile26.xls": {
+    "url": "https://www.zjzs.net/module/download/downfile.jsp?classid=0&showname=%E6%B5%99%E6%B1%9F%E7%9C%812026%E5%B9%B4%E6%99%AE%E9%80%9A%E9%AB%98%E6%A0%A1%E6%8B%9B%E7%94%9F%E6%99%AE%E9%80%9A%E7%B1%BB%E7%AC%AC%E4%B8%80%E6%AE%B5%E5%B9%B3%E8%A1%8C%E6%8A%95%E6%A1%A3%E5%88%86%E6%95%B0%E7%BA%BF%E8%A1%A8.xls&filename=22238acf41fe4b17b534e4c1f258846d.xls",
+    "hash": "0b51df836531ffed2b83eb824bd94a2d2febea01ccd8b8d0d0871cdcee7f45fd",
+    "page": "https://www.zjzs.net/art/2026/7/21/art_45_12550.html"
+  },
+  "ky.html": {
+    "url": "https://www.chinakaoyan.com/info/article/id/77817.shtml",
+    "hash": "3e78dae0402536b9aa74ac93e294e0e44e544b7dbc505315a0aabbedcfc1e7b1"
+  },
+  "ky2.html": {
+    "url": "https://kaoyan.eol.cn/nnews/201505/t20150511_1257440.shtml",
+    "hash": "c3fff26bebfc7465433468a12af696cc2e7708a877e6a4a30f4318a1fd8e9db3"
+  },
+  "ky3.html": {
+    "url": "https://yzst.chsi.com.cn/yzzt/fxbg2019",
+    "hash": "51fdf1db770a5d0fb1ae7097222186c9532d1e06b536543faad130bce1c0f475"
+  },
+  "cs0.html": {
+    "url": "https://edu.sina.com.cn/official/2017-10-18/doc-ifymvuyt3948469.shtml",
+    "hash": "64a3e17fe21f3435241096a2d540e1ea19998b940fb84cfae8ce0ca82635fbdb"
+  },
+  "sub2013.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/s8492/s8493/201412/t20141216_181663.html",
+    "hash": "72e0571d7d0c12fcfc658e092c0581df7df8ea2a06d1beec256d36a5306ad62b"
+  },
+  "sub2014.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2014/2014_qg/201509/t20150907_205919.html",
+    "hash": "e3030a63961633911daec8b41a6535fecedf36d8a6e181db1b92e399cb7ea2cb"
+  },
+  "sub2015.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2015/2015_qg/201610/t20161018_285267.html",
+    "hash": "c0a3a6a5ad81ea935cd6b1e46b1773635c0309ac50220761d167d636e51f4396"
+  },
+  "sub2016.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2016/2016_qg/201708/t20170824_311831.html",
+    "hash": "316cc1a060bf7ff7665b46adc61e56b2bbe0019cae7ad35b820936a8077eb74f"
+  },
+  "sub2017.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2017/qg/201808/t20180808_344795.html",
+    "hash": "4abde31d1444cff349781f1d2b6b44e5d4c053a0203e32a71b8fc3bd61eb3dcd"
+  },
+  "sub2018.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2018/qg/201908/t20190812_394287.html",
+    "hash": "58214fc3297e5290bf96202995098752f8cea67ffbd9a3e556a8698ec5b9a4e3"
+  },
+  "sub2019.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2019/qg/202006/t20200611_464767.html",
+    "hash": "5bf8c9c4548494a36654294a0f6efb139e2689d4205b1d45e8c19a08de6ce217"
+  },
+  "sub2020.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2020/quanguo/202108/t20210831_556336.html",
+    "hash": "bc61f5c8f67838603b7b8da468e623705be57c82946d059d79d207c97cbbdff0"
+  },
+  "sub2021.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2021/quanguo/202301/t20230103_1037969.html",
+    "hash": "1311f5c8e155b289867495a8de437e08e17b4701af0cfebcfbe9f369347714c9"
+  },
+  "sub2022.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2022/quanguo/202401/t20240110_1099511.html",
+    "hash": "1fe936f9133fd04d3dee88769a8b19e1e32d138c7ffe75b78da18809429b652c"
+  },
+  "disc2013.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/s8492/s8493/201412/t20141216_181647.html",
+    "hash": "36b403bf2568edc4f47e87174673e50f922f4455cb0be34ea20cebc3864d5bb6"
+  },
+  "disc2014.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2014/2014_qg/201509/t20150901_204874.html",
+    "hash": "878dedb1b1952b2b718b592f7feac4c45308514e35208bb3b264b795a40684a6"
+  },
+  "disc2015.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2015/2015_qg/201610/t20161018_285283.html",
+    "hash": "024e9ba849a4af08c60d1efd798925881dcd949c9d1a6e8679b286b84fbeda7f"
+  },
+  "disc2016.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2016/2016_qg/201708/t20170822_311599.html",
+    "hash": "aa11c98b144b426af5ea30c81b1642892b3169ab20c0c07547f4221ec001913f"
+  },
+  "disc2017.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2017/qg/201808/t20180808_344681.html",
+    "hash": "99be6c25fec9d7f25e060838628630b46569db0c32394ace4e9f2a6bb75b6e0f"
+  },
+  "disc2018.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2018/qg/201908/t20190812_394203.html",
+    "hash": "9ebcf28f993167c1e4755eb9aa412aed806160cdd047766ff905f563247fb34c"
+  },
+  "disc2019.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2019/qg/202006/t20200611_464779.html",
+    "hash": "395fb59af92f20c26c7157321e7a411846ab5fd178685e99ea520c1225904f72"
+  },
+  "disc2020.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2020/quanguo/202108/t20210831_556345.html",
+    "hash": "cfe31d909d07577eb31a401a246aef0f00e549cfd43a21bb81adc012a2ac39b3"
+  },
+  "disc2021.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2021/quanguo/202301/t20230103_1037980.html",
+    "hash": "8faa184af26588b10b4183990b244c1e1c1048744ff641d50ada881734613df9"
+  },
+  "disc2022.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2022/quanguo/202401/t20240110_1099524.html",
+    "hash": "f0449391236d7881225b81e9885d04f4cf55d31eda3c88991013d4a5ba1d0457"
+  },
+  "fac2013.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/s8492/s8493/201412/t20141216_181649.html",
+    "hash": "c879aa81389b97aa6fb7093d638b036e6a6148d74a46d84e9c3151d6a0b83cff"
+  },
+  "fac2014.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2014/2014_qg/201509/t20150901_204876.html",
+    "hash": "1a584f68b50d1bbd43e80980cf8631dcd668f06e15e85b6fcea0d3bbb839c218"
+  },
+  "fac2015.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2015/2015_qg/201610/t20161018_285282.html",
+    "hash": "8549f2d33a174d4ba78d814c7ea5f111265cf84ab815648bd2ba3c1b625fe33c"
+  },
+  "fac2016.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2016/2016_qg/201708/t20170822_311598.html",
+    "hash": "f794c3b97bb37e99aca843c4a19b814d2c606ac84b15338e74d6d5518e3e7238"
+  },
+  "fac2017.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2017/qg/201808/t20180808_344680.html",
+    "hash": "85d126628e800ddeef8b596163ff74f5e9b5d38183988149432f456df5ae02c2"
+  },
+  "fac2018.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2018/qg/201908/t20190812_394201.html",
+    "hash": "fb522ac1d3c65a874f666ee97ee895be24200e3c3c8c3a6bf9269556a080193f"
+  },
+  "fac2019.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2019/qg/202006/t20200611_464778.html",
+    "hash": "cf90c17c56153bd8b3f6f22973b8ba660eba5b59f705bf6858e550ef66fd2ef9"
+  },
+  "fac2020.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2020/quanguo/202108/t20210831_556343.html",
+    "hash": "e6c0f28249faa5441070f0c231ae7a879cf927c543ac259401613157802269c7"
+  },
+  "fac2021.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2021/quanguo/202301/t20230103_1037979.html",
+    "hash": "5c87238d402ded3272b48f8ee114cb7561db06fd7657e61953a86c9ea8e2cd2e"
+  },
+  "fac2022.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2022/quanguo/202401/t20240110_1099521.html",
+    "hash": "e6e1f4563fb7b52f64da739b309ea47459b2876f21d7f2879e8a377a4fb37714"
+  },
+  "inst2013.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/s8492/s8493/201412/t20141216_181653.html",
+    "hash": "a5cc3bedf8733164f8b7c8eadfaf270528e370ef92ddca4a8b0648b286e94a94"
+  },
+  "inst2014.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2014/2014_qg/201509/t20150901_204878.html",
+    "hash": "7831c3b8ff457ceaeeb67c5d4cbfed93573e0d8b99ca32f7e70d728261bea033"
+  },
+  "inst2015.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2015/2015_qg/201610/t20161018_285280.html",
+    "hash": "276de3bfd4609bd7c6f62679a4627cd502dc9a216a8bbef3c014a6976bdc7544"
+  },
+  "inst2016.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2016/2016_qg/201708/t20170822_311597.html",
+    "hash": "b1cc3045965650fa09b1bf46b4af14fa11fa119a77b1a41be964e1d732c39698"
+  },
+  "inst2017.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2017/qg/201808/t20180808_344679.html",
+    "hash": "cc28d430525bcf45253df1b60aafc810eb8db94f6d0284d8a1ce6a416e57fcb8"
+  },
+  "inst2018.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2018/qg/201908/t20190812_394199.html",
+    "hash": "91530284e76586eacf0112da7dc30ce8a607276fe136cee4e78880a72a4f5b00"
+  },
+  "inst2019.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/jytjsj_2019/qg/202006/t20200611_464776.html",
+    "hash": "a15ae5aafab35a93672ff90d7dd459810c43c0fd1bb03261003874fc26f04ab3"
+  },
+  "inst2020.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2020/quanguo/202108/t20210831_556342.html",
+    "hash": "5557a280c2b9ec2dcfd18f45760f49676fb369e55263171e7b2f128f873b20b2"
+  },
+  "inst2021.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2021/quanguo/202301/t20230103_1037977.html",
+    "hash": "158b99330ff6ed5fec22fc780fc1f9f09168dbcce9c38319de252f6ddd435e85"
+  },
+  "inst2022.html": {
+    "url": "https://hudong.moe.gov.cn/jyb_sjzl/moe_560/2022/quanguo/202401/t20240110_1099520.html",
+    "hash": "2b42dba6eeb1d74d4f256d9d55079197e86ea93b6008c66ba0915c8a065a9a37"
+  }
+}

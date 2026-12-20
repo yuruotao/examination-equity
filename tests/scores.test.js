@@ -3,21 +3,28 @@ import assert from 'node:assert/strict'
 import {
   archive,
   cycles,
-  tiles,
   compare,
   bandAt,
   lookup,
   scoreRows,
   ranks,
 } from '../src/scores.js'
+import geo from '../data/boundaries.json' with { type: 'json' }
 import { names } from '../src/analysis.js'
 
-test('31 distinct tiles and complete paper metadata each year', () => {
-  assert.equal(tiles.length, 31)
-  assert.deepEqual(tiles.map((t) => t[0]).sort(), Object.keys(names).sort())
+test('geographic layers and recent paper metadata', () => {
+  assert.equal(Object.keys(geo).length, 34)
+  assert.equal(Object.values(geo).flatMap((m) => m.cities).length, 372)
+  for (const key of Object.keys(names)) {
+    assert.ok(geo[key].path.startsWith('M') && geo[key].cities.length >= 1)
+    assert.ok(geo[key].box.every(Number.isFinite))
+  }
+  assert.equal(geo.山东.cities.length, 16)
+  assert.ok(geo.海南.offshore)
   for (const year of cycles) {
     const regions = archive[year]
     assert.deepEqual(Object.keys(regions).sort(), Object.keys(names).sort())
+    if (+year < 2024) continue
     assert.equal(
       Object.values(regions).filter((m) => m.paper === 'I').length,
       11,
@@ -44,14 +51,21 @@ test('all score rows are disjoint, ordered, traced and consistent', () => {
     let tables = 0
     for (const [region, r] of Object.entries(archive[year])) {
       for (const [track, series] of Object.entries(r.tracks)) {
-        if (region === '西藏') continue
+        if (!series) continue
         const { bands, url } = series
         assert.match(
           url,
-          /^https:\/\/(huggingface\.co|www\.gaosan5\.com|aisou\.yydl\.com)\//,
+          /^https:\/\/(edu\.sina\.com\.cn|gaokao\.eol\.cn|www\.gkzxw\.com|huggingface\.co|www\.gaosan5\.com|aisou\.yydl\.com|www\.sdzk\.cn|www\.shmeea\.edu\.cn|www\.hbfs\.edu\.cn|www\.hualixy\.edu\.cn)\//,
         )
         tables++
-        assert.ok(bands.length > 150)
+        assert.ok(
+          bands.length >
+            (year === '2010' && region === '广东'
+              ? 74
+              : year === '2017' && ['广东', '云南'].includes(region)
+                ? 85
+                : 150),
+        )
         let last = r.max + 1,
           prev = 0
         for (let i = 0; i < bands.length; i++) {
@@ -66,7 +80,10 @@ test('all score rows are disjoint, ordered, traced and consistent', () => {
         assert.equal(scoreRows(year, region, track).length, bands.length)
       }
     }
-    assert.equal(tables, 54)
+    if (+year >= 2024) assert.equal(tables, 54)
+    else if (+year >= 2021) assert.equal(tables, 52)
+    else if (+year < 2017)
+      assert.equal(tables, ['2010', '2016'].includes(year) ? 4 : 2)
   }
 })
 test('reported benchmark counts and tie endpoints', () => {
@@ -127,4 +144,37 @@ test('exact thresholds only, respecting paper, scale, missing and zero counts', 
   assert.equal(lookup([[600, 600, 10]], 599), null)
   assert.equal(lookup([[600, 600, 10]], 600.5), null)
   assert.equal(lookup(archive[2025].新疆.tracks.理科.bands, 664), null)
+})
+
+test('archival scores retain grouped tails, gaps and unknown paper metadata', () => {
+  assert.equal(cycles.at(-1), '2006')
+  assert.equal(lookup(archive[2006].广西.tracks.理科.bands, 600).total, 1895)
+  assert.equal(archive[2006].北京.paper, null)
+  assert.equal(lookup(archive[2017].广东.tracks.理科.bands, 600).hi, 604)
+  assert.equal(lookup(archive[2023].湖南.tracks.历史类.bands, 99), null)
+  assert.equal(lookup(archive[2022].云南.tracks.文科.bands, 191).lo, 190)
+  const counts = cycles.map(
+    (y) =>
+      Object.values(archive[y]).filter((m) =>
+        Object.values(m.tracks).some(Boolean),
+      ).length,
+  )
+  assert.deepEqual(counts.slice(0, 10), [30, 30, 30, 29, 29, 29, 19, 14, 12, 9])
+})
+test('Shandong upper intervals are counted once and lower publication thresholds stay missing', () => {
+  const b = archive[2018].山东.tracks.理科.bands
+  assert.deepEqual(lookup(b, 750), {
+    lo: 695,
+    hi: 750,
+    count: 41,
+    total: 41,
+    first: 1,
+  })
+  assert.equal(lookup(b, 694).count, 11)
+  assert.equal(lookup(b, 694).total, 52)
+  assert.equal(lookup(b, 179), null)
+  assert.equal(lookup(archive[2017].山东.tracks.文科.bands, 651).count, 22)
+  assert.equal(lookup(archive[2020].山东.tracks.综合.bands, 150).total, 524825)
+  assert.equal(lookup(archive[2021].山东.tracks.综合.bands, 149), null)
+  assert.equal(lookup(archive[2022].山东.tracks.综合.bands, 150).total, 594771)
 })

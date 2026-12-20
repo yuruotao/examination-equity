@@ -1,0 +1,4 @@
+numpy>=1.26
+pyproj>=3.6
+pyshp>=3.0
+shapely>=2.1

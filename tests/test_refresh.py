@@ -15,3 +15,15 @@ class ParserTests(unittest.TestCase):
     @patch('scripts.refresh.fetch',return_value='<a href="https://example.org/">高等教育普通本科学生数</a>')
     def test_unapproved_links(self,_):
         with self.assertRaises(ValueError):r.discover('2025')
+
+    def test_earlier_combined_education_counts(self):
+        def line(region,scale):
+            values=[7,4,5,2,5,10,4,6,4,20,9,13,7,2,1,1,1]
+            return '<tr><td>'+region+'</td>'+''.join(f'<td>{x*scale}</td>' for x in values)+'</tr>'
+        html='<title>高等教育普通本专科学生数</title><table>'+line('总计',31)+''.join(line(k,1) for k in r.NAMES)+'</table>'
+        rows=r.table(html,'ug')
+        self.assertEqual(rows['北京'],dict(bachelorGrads=5,bachelorNew=6,bachelor=13,bachelorF=None))
+        with self.assertRaises(ValueError):
+            r.table(html.replace('<td>6</td>','<td>7</td>',1),'ug')
+        with self.assertRaises(ValueError):
+            r.table(html.replace(line('北京',1),line('北京',2)),'ug')

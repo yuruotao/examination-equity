@@ -1,0 +1,244 @@
+{
+  "bj20t.xls": {
+    "url": "https://rsj.beijing.gov.cn/xxgk/tzgg/201912/P020260430371003419908.xls",
+    "hash": "faa9f25a0efa09620332d84a415cdf68639b532761c4598c6ffdf1210477816f",
+    "page": "https://rsj.beijing.gov.cn/xxgk/tzgg/201912/t20191207_950907.html"
+  },
+  "bj21t.xls": {
+    "url": "https://csglw.beijing.gov.cn/zwxx/rsgl/gwygl/202209/P020260512396483987393.xls",
+    "hash": "6863dc076cd99d7759ed5b483366c3fd503282f2d5d970df4c0d71939f8fccdd",
+    "page": "https://csglw.beijing.gov.cn/zwxx/rsgl/gwygl/202209/t20220909_2812261.html"
+  },
+  "bj22t.xls": {
+    "url": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/202111/P020220603428653429227.xls",
+    "hash": "a5a6e413f6b50e9efd4494c7b9f430eda5f01b9e2c5a831e6ec3de721e5bacb8",
+    "page": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/202111/t20211112_2535949.html"
+  },
+  "bj24t.xls": {
+    "url": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/202311/P020251010615991972827.xls",
+    "hash": "d66237c321a06a53f08b030e411bf4a54fdc73b594dfaaa0e1a3174d4487e9f4",
+    "page": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/202311/t20231110_3299396.html"
+  },
+  "bj25t.xls": {
+    "url": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/202411/P020241112454583305784.xls",
+    "hash": "f469abeb93998fb672ed122cb024ebaa70a61d95912f969151fe36da4624481c",
+    "page": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/202411/t20241112_3939341.html"
+  },
+  "bj26t.xlsx": {
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/tzxx/202511/P020251110515647323658.xlsx",
+    "hash": "8036b126d9faa45eaa716b51f811c3341aa12874e30002417aae484a1d05fa28",
+    "page": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/tzxx/202511/t20251110_4267648.html"
+  },
+  "gd20t.zip": {
+    "url": "https://www.gdzz.gov.cn/attachment/0/0/888/7465.zip",
+    "hash": "06588b135d3b11f3437e3db23f43655a14980cad4f8292c80b3f8251030f9706",
+    "page": "https://www.gdzz.gov.cn/gwygz/lypytzgg/content/post_7465.html"
+  },
+  "gd21t.zip": {
+    "url": "https://www.shanwei.gov.cn/attachment/0/57/57344/663710.zip",
+    "hash": "8283ce7192ec7b0abedd17a68304256e864cf09a5cecba19dd7d69e142f4ad26",
+    "page": "https://www.shanwei.gov.cn/gdsw110/zwgk/0800/0802/content/post_663710.html"
+  },
+  "gd22t.zip": {
+    "url": "https://www.gdzz.gov.cn/attachment/0/1/1071/13925.zip",
+    "hash": "0b607be697611452305a7e00b6203528d26ece098274e0ede15c719537d4171e",
+    "page": "https://www.gdzz.gov.cn/tzgg/content/post_13925.html"
+  },
+  "gd23t.zip": {
+    "url": "https://www.gdzz.gov.cn/public/%E9%99%84%E4%BB%B61-7.zip",
+    "hash": "06804957e1e680606b51e1cd8587926bbb9843963fd5ef34bb3c030fa27fd310",
+    "page": "https://www.gdzz.gov.cn/tzgg/content/post_17616.html"
+  },
+  "gd24t.zip": {
+    "url": "https://www.gdzz.gov.cn/public/%E5%B9%BF%E4%B8%9C%E7%9C%812024%E5%B9%B4%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E5%85%AC%E5%91%8A%E9%99%84%E4%BB%B61-5.zip",
+    "hash": "8aaa724ff59658e1086b37c5f4ee4d218a942d9c829cc4a6f0d7e296c0458ea1",
+    "page": "https://www.gdzz.gov.cn/gwygz/lypytzgg/content/post_20350.html"
+  },
+  "gd25t.zip": {
+    "url": "https://www.gdzz.gov.cn/public/%E9%99%84%E4%BB%B6%201-5.zip",
+    "hash": "97efa6f63672e9496749a4f466cf5bdf2f76168ea81df717f9bb866cda4e6c7a",
+    "page": "https://www.gdzz.gov.cn/gwygz/lypytzgg/content/post_22223.html"
+  },
+  "gd26t.zip": {
+    "url": "https://www.gdzz.gov.cn/public/%E5%B9%BF%E4%B8%9C%E7%9C%812026%E5%B9%B4%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98%E5%85%AC%E5%91%8A%E9%99%84%E4%BB%B6.zip",
+    "hash": "b302e2a7cc234f7dec9908084b1a79f2c4c78f7998183a30ff57dffcc10b5022",
+    "page": "https://www.gdzz.gov.cn/gwygz/lypytzgg/content/post_24017.html"
+  },
+  "hb24t.xlsx": {
+    "url": "https://www.hbhr.gov.cn/hrqxxgk/bmptlj/qzbm/hrqxzspj/fdzdgknr/zkly/202408/P020240805602002559440.xlsx",
+    "hash": "0bb9b5a9e731b1949e043fced927a14ae65828ada12c9341de29f12bc234ec4d",
+    "page": "https://www.hbhr.gov.cn/hrqxxgk/bmptlj/qzbm/hrqxzspj/fdzdgknr/zkly/202408/t20240805_639546.html"
+  },
+  "hb25t.xlsx": {
+    "url": "https://www.hbhr.gov.cn/hrqxxgk/bmptlj/xz/hrqhrz/fdzdgknr/zkly/202501/P020250107721720535472.xlsx",
+    "hash": "691fbb296447f6e5172f731d3f68416086b695bc5a3ac9e017a3770b9fc58214",
+    "page": "https://www.hbhr.gov.cn/hrqxxgk/bmptlj/xz/hrqhrz/fdzdgknr/zkly/202501/t20250107_683641.html"
+  },
+  "hb26t.xlsx": {
+    "url": "https://www.hbhr.gov.cn/hrqxxgk/bmptlj/xz/hrqhrz/fdzdgknr/zkly/202601/P020260113352510838702.xlsx",
+    "hash": "f53c9d49e6b5c4f0305c3cecb698576943b788963d869931bba4d09cc6648eb8",
+    "page": "https://www.hbhr.gov.cn/hrqxxgk/bmptlj/xz/hrqhrz/fdzdgknr/zkly/202601/t20260113_745994.html"
+  },
+  "hn23t.xls": {
+    "url": "https://www.txzf.gov.cn/kfstxxwz/c00477/1995337913508544512/qFnoKnzx.xls",
+    "hash": "84da2e7af11f999c0d4b0d8bff3a424071adfe1841c06fd515516578c798484a",
+    "page": "https://www.txzf.gov.cn/kfstxxwz/c00477/pc/content/content_1995337913508544512.html"
+  },
+  "hn24t.xls": {
+    "url": "https://oss.nanyang.gov.cn/upload-file/files/20240116/725fd9247963485cab8aa858d904776c.xls",
+    "hash": "3caa79e5976ecaf73226968ec52f35bb932bc0cf179091f803339248c877604c",
+    "page": "https://www.nanyang.gov.cn/2024/01-16/392200.html"
+  },
+  "hn25t.xls": {
+    "url": "https://oss.henan.gov.cn/typtfile/20250108/a72f250122da4d7e99e445cb55483074.xls",
+    "hash": "5b3da04f122f1b90e4cfa57aafeda01017a70cd4c6e65f5dd6cbb59be4740af1",
+    "page": "https://lyj.nanyang.gov.cn/2025/08-26/1208724.html"
+  },
+  "hn26t.xlsx": {
+    "url": "https://oss.nanyang.gov.cn/upload-file/files/20260106/0be28cbadd7c4ecf9b897d07a5e98b77.xlsx",
+    "hash": "9b776a5204ef922c26e4de6c41f8e8806e65a687374fa79afe1b289786461e40",
+    "page": "https://www.nanyang.gov.cn/2026/01-06/1369249.html"
+  },
+  "ln23t.zip": {
+    "url": "https://www.lnrsks.com/upfile/2023/01/18/20230118110026_645.zip",
+    "hash": "603aed601a0d9b05d0e103b417d66c18ed270f86ab0a6e3c024b7fc066fcfb57",
+    "page": "https://www.fuxin.gov.cn/content/2023/755733.html"
+  },
+  "ln26t.zip": {
+    "url": "https://www.lnrsks.com/upfile/2026/20260127102632612.zip",
+    "hash": "e738eb2030965caf5c7404e816a59655696698666a9a2aa73ef21bfb7cadf133",
+    "page": "https://www.fuxin.gov.cn/content/2026/1038905.html"
+  },
+  "dl16.html": {
+    "url": "https://gs.dlut.edu.cn/info/1176/8196.htm",
+    "hash": "96309631ea32e8e7e552fb4c1b1243aeb2466239c980838dea2541a86f5f4a0c"
+  },
+  "dl17.html": {
+    "url": "https://gs.dlut.edu.cn/info/1176/8197.htm",
+    "hash": "92ae89653db5d478875aea70721936bd240ba455f826c8bf20505549b3e5873a"
+  },
+  "dl18.html": {
+    "url": "https://gs.dlut.edu.cn/info/1176/8198.htm",
+    "hash": "1ac3ff06ad911489724cce6674b1f5d412796cbeb14a1bf43b14acd69d3b4faf"
+  },
+  "dl19.html": {
+    "url": "https://gs.dlut.edu.cn/info/1176/8848.htm",
+    "hash": "f669fe5da5b85bbccec102494b87dd6956af7bcb3c4d68fa64cb943b5e593ee9"
+  },
+  "dl20.html": {
+    "url": "https://gs.dlut.edu.cn/info/1176/10546.htm",
+    "hash": "c3415e50ac8aaa1dd01fe498704112cab87707c5f0718a3f0f38784c8abf9c5f"
+  },
+  "dl21.html": {
+    "url": "https://gs.dlut.edu.cn/info/1176/11873.htm",
+    "hash": "cb263923380467b6d5223780ce0c04b340f39bb2486577530153c8b5b5c16708"
+  },
+  "dl22.html": {
+    "url": "https://gs.dlut.edu.cn/info/1176/13035.htm",
+    "hash": "0a3937f0f5ca100db2bf277622ba148981329b8d87b5eeeafea09499e0a204d6"
+  },
+  "dl23.html": {
+    "url": "https://gs.dlut.edu.cn/info/1176/48392.htm",
+    "hash": "3c3602d81f83fde1b73b06a12f757075915a8099993ea9b30509afe23fed5370"
+  },
+  "dl24.html": {
+    "url": "https://gs.dlut.edu.cn/info/1176/48402.htm",
+    "hash": "18b6e422f544ac785bb2aa84f335ff625d8b8f6453c441f1e54ed383f4b88bb0"
+  },
+  "dl25.html": {
+    "url": "https://gs.dlut.edu.cn/info/1176/48412.htm",
+    "hash": "2314f43d92a3c088b342617ec613692ba8b20ff6b380ffe800979cfb5cebda3d"
+  },
+  "nj22.html": {
+    "url": "https://yzb.njupt.edu.cn/2022/0614/c7813a222915/page.htm",
+    "hash": "8901156cc8a6e959daa2db410040cdcce65bf83fe23ba5a45e1de121c70c9af4"
+  },
+  "nj23.html": {
+    "url": "https://yzb.njupt.edu.cn/2023/0901/c7813a269522/page.htm",
+    "hash": "5c07c6ed2353821078771f1f815a63a620ba7ffafbda883ae448151e1d4d3b73"
+  },
+  "nj24.html": {
+    "url": "https://yzb.njupt.edu.cn/2024/0622/c7813a269521/page.htm",
+    "hash": "b4d28f518898cc370b7c6e35ebd5e0ce6f99c21eb4a628ed7d919371ae7af748"
+  },
+  "nj25.html": {
+    "url": "https://yzb.njupt.edu.cn/2025/0526/c7813a284312/page.htm",
+    "hash": "ac18c1fa6d0ae22e82dd54c81bef419fb13f58cbf75c93996e405b32bb7f20c5"
+  },
+  "nj26.html": {
+    "url": "https://yzb.njupt.edu.cn/2026/0529/c7813a302875/page.htm",
+    "hash": "64e029edb29dc894e2b72041ae1e1cf4d248574e69f1a17f0414e559a0523d92"
+  },
+  "cu25.html": {
+    "url": "https://yjs.cueb.edu.cn/zsgz/ckzl/ed5ef16f0560405c840464b527d27dd6.htm",
+    "hash": "b7a1783d30562cf2c56f033ae9cf395e49a6f3b3dbfbdec53b1c88e80a5578b7"
+  },
+  "cu26.html": {
+    "url": "https://yjs.cueb.edu.cn/zsgz/zsdtnew/4c2a2d100b474fe6b7f98593d83b3448.htm",
+    "hash": "5aa1564f186618b06b7316ea6890562e4292f1f349768ef46aeb9504588ad9c3"
+  },
+  "dg25.html": {
+    "url": "https://yzw.dgut.edu.cn/info/1121/3161.htm",
+    "hash": "8961cd2b4f3f14563def312f0c13499b448d595d583de24241be65c68d44c8bc"
+  },
+  "dg26.html": {
+    "url": "https://yzw.dgut.edu.cn/info/1121/3631.htm",
+    "hash": "0f93ea76a6d62be7f39f0d1edd0c7fcfb69aef4e4f2c47e4a86f35f288477c27"
+  },
+  "fj26.html": {
+    "url": "https://yjsy.fjnu.edu.cn/d8/54/c17840a448596/page.htm",
+    "hash": "af5d44330020dafb1b2c00badad07c6e19170069c185e0bd48879275839084a4"
+  },
+  "tj26p.txt": {
+    "url": "https://yz.tongji.edu.cn/__local/8/D7/B2/149F6F699BE5C49CD57DD151A36_CF010D68_4237A.pdf",
+    "hash": "2934fd11f1bbda40d65ece8c94203d5867d33c95c7583678e7cf8130fb493b60",
+    "pdf": "9c875dbf6b73f57c6f2f1e2d841395b250da16374de932cb7dfefb3b9f230bd2"
+  },
+  "fj24p.txt": {
+    "url": "https://yjsy.fjnu.edu.cn/_upload/article/files/f4/a8/95cc9a66410c9afcc54962ea8c95/5d1648c3-5625-4288-86a4-e18e0eafff7d.pdf",
+    "hash": "ee7dc84739f604c73678369bb7f3b0b0362865d1b66858cd21f5ba9bc1e42228",
+    "pdf": "776678b7141796519decb8ceb6928c7dd8bbf35b30691a387bb2c30d03f3dba0"
+  },
+  "gk9.pdf": {
+    "url": "https://eea.gd.gov.cn/attachment/0/494/494062/3975482.pdf",
+    "hash": "cd4abbed4edc2b904753e2b477ee1e39ff0affc95aa190767021788e814501b5"
+  },
+  "gk1.pdf": {
+    "url": "https://eea.gd.gov.cn/attachment/0/494/494060/3975483.pdf",
+    "hash": "03a999544e86646aa9c2a09eebb97151ee405ccea5e857f06e5338c7e8086750"
+  },
+  "gg23.zip": {
+    "url": "https://eea.gd.gov.cn/attachment/0/526/526559/4221648.zip",
+    "hash": "807e0a7ff79822ccf881913e6943cc187d5c952d8cd3c444e77db2730fc253aa"
+  },
+  "gg24.zip": {
+    "url": "https://eea.gd.gov.cn/attachment/0/554/554636/4458330.zip",
+    "hash": "bff3dcdc9c101c24f02c94000ae340b3c6943ee1d411baf5a692831ab3cf5d49"
+  },
+  "gdk25h.pdf": {
+    "url": "https://eea.gd.gov.cn/attachment/0/585/585885/4746781.pdf",
+    "hash": "ab814f4a274132f23919471419a3bb1cdcf89b257177b7a640f2865af55f18df"
+  },
+  "gdk25p.pdf": {
+    "url": "https://eea.gd.gov.cn/attachment/0/585/585886/4746786.pdf",
+    "hash": "2852813a5723c67d97925dc8ad3a897b4b37c3bc50fd58dfae758625f3daa7f0"
+  },
+  "gg26h.pdf": {
+    "url": "https://eea.gd.gov.cn/attachment/0/620/620024/4926622.pdf",
+    "hash": "fa53a0e4bdc68004b7c04862e06bc21d12201ae255438cc928b7982b14805d36"
+  },
+  "gg26p.pdf": {
+    "url": "https://eea.gd.gov.cn/attachment/0/620/620025/4926622.pdf",
+    "hash": "1ff4ddc46100706cc584f843b003d3c5b5298fcd619c0f124bc570365747020a"
+  },
+  "ln24t.rar": {
+    "url": "https://www.lnrsks.com/upfile/2024/01/12/20240112183032_305.rar",
+    "hash": "81bd3b88a6226ea11b3a98f9d31fb54dce83be3bec16940669047c550d18273f",
+    "page": "https://rsj.chaoyang.gov.cn/html/CYRSJ/202401/0170531224951346.html"
+  },
+  "ln25t.zip": {
+    "url": "https://www.lnrsks.com/upfile/2025/01/16/20250116101451_804.zip",
+    "hash": "0a0843c79a9d5eb23690ad8581186a5337299045796ee7b72b7070550ac0e11b",
+    "page": "https://rsj.chaoyang.gov.cn/html/CYRSJ/202501/0173702429585966.html"
+  }
+}

@@ -1,0 +1,1720 @@
+{
+  "whu": {
+    "2024": {
+      "file": "km5.html",
+      "url": "https://wdyz.whu.edu.cn/info/1025/6383.htm",
+      "sha256": "d234a34fa37e0ce3d57e2484cc9959720f9f4cdcdcb6fc608379b2e1ac250de8",
+      "counts": [
+        275,
+        19171,
+        6702,
+        3057,
+        3645,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2023": {
+      "file": "a5_0n40.html",
+      "url": "https://wdyz.whu.edu.cn/info/1025/3424.htm",
+      "sha256": "6ce16f325fd12ab1b827c82c06de7fecd85a2fad0c11f6a00f26c47b17f94a8d",
+      "counts": [
+        319,
+        20421,
+        6783,
+        3076,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "ustb": {
+    "2019": {
+      "file": "a23_3n46.html",
+      "url": "https://yzxc.ustb.edu.cn/sssbkzn/ssblb/57a1cf8bafe042cfad8dbe1dc7744b4b.htm",
+      "sha256": "4f3f53d7b199ae610a0824ebeebbcd6fd43a522522a92531fa93fe39b9309c54",
+      "counts": [
+        111,
+        10474,
+        3248,
+        471,
+        2777,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2024": {
+      "file": "p23_0.pdf",
+      "url": "https://yzxc.ustb.edu.cn/docs/2023-11/a8622214204d4f0bab35241c09b97368.pdf",
+      "sha256": "7b5ee5e52678a51e085c6475c23d9ebccccc7944003e6519863f27ff6642f271",
+      "counts": [
+        202,
+        12661,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "shisu": {
+    "2023": {
+      "file": "bl9_1.xlsx",
+      "url": "https://yz.shisu.edu.cn/_upload/article/files/f8/46/872e76e14e4c80d1f53dcb83a972/945be9c4-bc3d-4541-9155-c0cb1bb2a8e9.xlsx",
+      "sha256": "58ca1bc2a47142e173faab7cb6a93af597eae7229b4bd49322bd0937c2573777",
+      "counts": [
+        57,
+        6017,
+        1530,
+        476,
+        1054,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2022": {
+      "file": "bl9_2.xlsx",
+      "url": "https://yz.shisu.edu.cn/_upload/article/files/f8/46/872e76e14e4c80d1f53dcb83a972/929468c3-7635-4d73-b13c-eed3ab035dcf.xlsx",
+      "sha256": "6df874635f485c6f6f82e28d41ac3bf9a2a5e952d33af0982b247f61e893a6b5",
+      "counts": [
+        56,
+        7754,
+        1439,
+        476,
+        963,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2021": {
+      "file": "bl9_3.xlsx",
+      "url": "https://yz.shisu.edu.cn/_upload/article/files/f8/46/872e76e14e4c80d1f53dcb83a972/f1dd4ed0-b769-45f1-be29-6ce0bbe9a4bf.xlsx",
+      "sha256": "83f47455001a3b2d3adb40787553dc3e432e21744862d875d1e02cb1edb2cfef",
+      "counts": [
+        56,
+        7278,
+        1583,
+        497,
+        1086,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2020": {
+      "file": "bl9_4.xlsx",
+      "url": "https://yz.shisu.edu.cn/_upload/article/files/f8/46/872e76e14e4c80d1f53dcb83a972/4d255a38-d552-4167-b7cb-81c5edaa057a.xlsx",
+      "sha256": "9c159cc8bb98ca8e03f37b327e17d65c38cdbe03075a32b77deaeaa32bc6f9ba",
+      "counts": [
+        54,
+        6482,
+        1576,
+        421,
+        1155,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2019": {
+      "file": "bl9_5.xlsx",
+      "url": "https://yz.shisu.edu.cn/_upload/article/files/f8/46/872e76e14e4c80d1f53dcb83a972/72607672-ea23-4c6a-aa0f-22045b39495f.xlsx",
+      "sha256": "14f965255888242effe7820dec9b9142d84a0bf95f66f864733ec0b6b3593d88",
+      "counts": [
+        55,
+        5573,
+        1198,
+        397,
+        801,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2018": {
+      "file": "bl9_6.xlsx",
+      "url": "https://yz.shisu.edu.cn/_upload/article/files/f8/46/872e76e14e4c80d1f53dcb83a972/a5182273-ae42-4dbc-aa85-d9d05798e590.xlsx",
+      "sha256": "badba501f53a47aa31b0cd05122864fce93cf0ba4b4491512e4043f4d129f247",
+      "counts": [
+        52,
+        4870,
+        1085,
+        358,
+        727,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2017": {
+      "file": "bl9_7.xlsx",
+      "url": "https://yz.shisu.edu.cn/_upload/article/files/f8/46/872e76e14e4c80d1f53dcb83a972/39a9c66c-1c15-4a1d-8d3d-401326752b46.xlsx",
+      "sha256": "bdf1b4c1a03bfa74b8479388536cbad2c2a9acf4bb35e0ca0000c7733905733f",
+      "counts": [
+        51,
+        4632,
+        970,
+        347,
+        623,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2016": {
+      "file": "bl9_8.xlsx",
+      "url": "https://yz.shisu.edu.cn/_upload/article/files/f8/46/872e76e14e4c80d1f53dcb83a972/408a44e3-55be-47c6-b7e6-1a33e775b617.xlsx",
+      "sha256": "9dd8afb0fa3d2a3a0c9c08d7fa0393ae643080619bb2fd79c5bf671c8431cde2",
+      "counts": [
+        50,
+        3681,
+        963,
+        313,
+        650,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2015": {
+      "file": "bl9_9.xlsx",
+      "url": "https://yz.shisu.edu.cn/_upload/article/files/f8/46/872e76e14e4c80d1f53dcb83a972/29b18ac4-778e-4a87-8539-e38ac3676916.xlsx",
+      "sha256": "97c7e44e68482c5450e7f9c75b0de054b264262cebbfcb970c3b5ec2f9e7d18f",
+      "counts": [
+        46,
+        3247,
+        924,
+        275,
+        649,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2014": {
+      "file": "bl9_10.xls",
+      "url": "https://yz.shisu.edu.cn/_upload/article/files/f8/46/872e76e14e4c80d1f53dcb83a972/0cfc3276-f52f-4f3a-80bf-556949f65a98.xls",
+      "sha256": "06f135823536269763b44e0260a7e83c317792ed25ec5df7fad28f895e50eab8",
+      "counts": [
+        42,
+        3188,
+        898,
+        208,
+        690,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2013": {
+      "file": "bl9_11.xls",
+      "url": "https://yz.shisu.edu.cn/_upload/article/files/f8/46/872e76e14e4c80d1f53dcb83a972/db2a0317-603b-4b68-a3e2-2820a09d2929.xls",
+      "sha256": "b73645327ba5919f28a7c4ccbb7f86234c567d88630f8a7b4406870c2f2efe65",
+      "counts": [
+        36,
+        3265,
+        866,
+        189,
+        486,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2012": {
+      "file": "bl9_12.xls",
+      "url": "https://yz.shisu.edu.cn/_upload/article/files/f8/46/872e76e14e4c80d1f53dcb83a972/1eddfa2b-5798-43e9-ad82-e73ce34fc797.xls",
+      "sha256": "3104d9e3c6ba61f94d085de316aed1e306c5debc0d855eeab528f8e9da58e9dd",
+      "counts": [
+        36,
+        3116,
+        875,
+        169,
+        706,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2011": {
+      "file": "bl9_13.xls",
+      "url": "https://yz.shisu.edu.cn/_upload/article/files/f8/46/872e76e14e4c80d1f53dcb83a972/b6051cd4-4bf7-48d2-bea5-b946c8787017.xls",
+      "sha256": "505398c1bfedae1ffee09f416e819293149dccb4845d50a0ecb9c3ef7f64bd45",
+      "counts": [
+        28,
+        3095,
+        821,
+        156,
+        665,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2010": {
+      "file": "bl9_14.xls",
+      "url": "https://yz.shisu.edu.cn/_upload/article/files/f8/46/872e76e14e4c80d1f53dcb83a972/6fd9fcb6-8f8c-4838-af25-9b4c5d104094.xls",
+      "sha256": "7c03c0802457001d5db77e28f4f80bcc628303fcbd142ba0c9c8df6db25e6f8b",
+      "counts": [
+        28,
+        3263,
+        750,
+        145,
+        605,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "cumt": {
+    "2012": {
+      "file": "a16_6.xls",
+      "url": "https://yz.cumt.edu.cn/2012blsj.xls",
+      "sha256": "d1d6b60bc0c232de820c0ad145db440eb6e0dab556cfcb946c5b236ce65ace89",
+      "counts": [
+        131,
+        7829,
+        2064,
+        869,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2013": {
+      "file": "a16_8.xls",
+      "url": "https://yz.cumt.edu.cn/2013blsj.xls",
+      "sha256": "8402ee9f2027ab03c9afe3f28a5a560e624a2c8baa0a0290035efd48f79ae462",
+      "counts": [
+        127,
+        8304,
+        2109,
+        849,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2014": {
+      "file": "a16_10.xls",
+      "url": "https://yz.cumt.edu.cn/2014blsj.xls",
+      "sha256": "5446fe1bc1f7f7cb21234c857dcd9ea7ab667915543958710df8de5df1d75898",
+      "counts": [
+        146,
+        7700,
+        2142,
+        848,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2015": {
+      "file": "a16_12.xls",
+      "url": "https://yz.cumt.edu.cn/2015blsj.xls",
+      "sha256": "58d44b741c4181051d711148bc260666ffe8159861d1494d3c0ff6aa04afeac0",
+      "counts": [
+        147,
+        5559,
+        2209,
+        619,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2016": {
+      "file": "a16_14.xls",
+      "url": "https://yz.cumt.edu.cn/2016blsj.xls",
+      "sha256": "2424dc3cfab6c31f220fcdd31127d0f180bca546f726f2fac41b2002282c0c4b",
+      "counts": [
+        149,
+        6390,
+        2235,
+        424,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2017": {
+      "file": "a16_16.xlsx",
+      "url": "https://yz.cumt.edu.cn/2017blsj.xlsx",
+      "sha256": "765e866f895a0505f9b1bcfda89a6463fe910374f4e451ef7c2aa247bf5b8f4a",
+      "counts": [
+        173,
+        7689,
+        2768,
+        273,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2018": {
+      "file": "a16_18.xlsx",
+      "url": "https://yz.cumt.edu.cn/2018blsj.xlsx",
+      "sha256": "7d7422be9c015ef8893f88126de5644ce232a7182fb492af83473bad40c60fe8",
+      "counts": [
+        169,
+        8888,
+        2868,
+        284,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2019": {
+      "file": "a16_17.xls",
+      "url": "https://yz.cumt.edu.cn/2019blsj.xls",
+      "sha256": "ed2fabae7a5124d1d3cc5b7e4455daf5dbd5111d668123e72a105a9d949ce79d",
+      "counts": [
+        161,
+        10528,
+        3030,
+        291,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2020": {
+      "file": "a16_15.xls",
+      "url": "https://yz.cumt.edu.cn/2020blsj.xls",
+      "sha256": "a85ff7e51fb7bd3b1d6fab7530fbcff4ef6c1b2eaaecbb4a93d7e85307145eeb",
+      "counts": [
+        146,
+        11951,
+        3324,
+        266,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2021": {
+      "file": "a16_13.xls",
+      "url": "https://yz.cumt.edu.cn/2021blsj.xls",
+      "sha256": "32049d46d421915fb2f1f9cc6f7fe74ec614eb8113ebda211e0186de0d5e3f68",
+      "counts": [
+        129,
+        14442,
+        3416,
+        380,
+        2553,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2022": {
+      "file": "a16_11.xlsx",
+      "url": "https://yz.cumt.edu.cn/fj/202205060002.xlsx",
+      "sha256": "1eca9fe9a3e39663730d25b354975ff6ad440f942aa9e3deb18cae394b360848",
+      "counts": [
+        142,
+        14939,
+        3545,
+        407,
+        3138,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2023": {
+      "file": "a16_9.xlsx",
+      "url": "https://yz.cumt.edu.cn/fj/2023063000001.xlsx",
+      "sha256": "741f53132246dc90bd6086adbffdc6503ae324ae85a373225e8179a34d16d3c5",
+      "counts": [
+        154,
+        17749,
+        3651,
+        535,
+        2643,
+        2756,
+        360,
+        null,
+        null,
+        null
+      ]
+    },
+    "2024": {
+      "file": "a16_7.xlsx",
+      "url": "https://yz.cumt.edu.cn/fj/2024062400001.xlsx",
+      "sha256": "30b294b5a6529e0a8b29575d7d37a84c82fa98f7335942958c806ebe39a22e5e",
+      "counts": [
+        149,
+        18064,
+        3752,
+        574,
+        null,
+        2927,
+        251,
+        null,
+        null,
+        null
+      ]
+    },
+    "2025": {
+      "file": "a16_5.xlsx",
+      "url": "https://yz.cumt.edu.cn/20250924shuju.xlsx",
+      "sha256": "98f4fd9a5b4692942adc1e7ef30463f3117066d8aa5aa853a7d02f1808bd71d1",
+      "counts": [
+        148,
+        15609,
+        3888,
+        658,
+        null,
+        2984,
+        246,
+        null,
+        null,
+        null
+      ]
+    },
+    "2026": {
+      "file": "a16_35.xlsx",
+      "url": "https://yz.cumt.edu.cn/20260709-26baomingbaolushuju.xlsx",
+      "sha256": "53f33758f1cbd9879316688feb318830b226db5baff184e235153b14a8becd05",
+      "counts": [
+        119,
+        13611,
+        3962,
+        870,
+        null,
+        2747,
+        101,
+        null,
+        null,
+        3585
+      ]
+    }
+  },
+  "nxu": {
+    "2024": {
+      "file": "a43_4.xls",
+      "url": "https://graduate.nxu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1802336520&wbfileid=14659976",
+      "sha256": "00c74c58220d4ae024f4b082cfe464e401247b4ab6f2e7e706067e22c0021771",
+      "counts": [
+        86,
+        10119,
+        2843,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "fzu": {
+    "2024": {
+      "file": "a44_7.xls",
+      "url": "https://yjsy.fzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1744984943&wbfileid=14917166",
+      "sha256": "96c46d7ca207d7562b598ae502f100483b5edffc96191f4d9e5576eebc3214dd",
+      "counts": [
+        163,
+        22053,
+        5669,
+        486,
+        null,
+        4457,
+        726,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "lzu": {
+    "2026": {
+      "file": "p26_0.pdf",
+      "url": "https://yz.lzu.edu.cn/yz/upload/files/20260714/dda5609053be4d688544a7344646a485.pdf",
+      "sha256": "14d7c69aa84dcd4a1fd9e242b14a9b455c67238d5a0d2fd1a78c2abb1f6e6142",
+      "counts": [
+        182,
+        8123,
+        5581,
+        1595,
+        null,
+        null,
+        null,
+        3510,
+        null,
+        null
+      ]
+    },
+    "2025": {
+      "file": "p26_1.pdf",
+      "url": "https://yz.lzu.edu.cn/yz/upload/files/20250603/7bb9170ac761454cb31e23d412882e78.pdf",
+      "sha256": "b6b7462a47eba27e9eed5d158f9252a38c5ec598c6c0771afa28d60cf9b1461f",
+      "counts": [
+        173,
+        8464,
+        5537,
+        1412,
+        null,
+        null,
+        null,
+        2892,
+        null,
+        null
+      ]
+    },
+    "2024": {
+      "file": "p26_2.pdf",
+      "url": "https://yz.lzu.edu.cn/yz/upload/files/20240712/a9533fb0643340a4b26bde0a4495f361.pdf",
+      "sha256": "acd6e4398f31ea352df2a070752d9c36942de46f0ef66f9d3c78070e3746e10d",
+      "counts": [
+        184,
+        8087,
+        5341,
+        1381,
+        null,
+        null,
+        null,
+        2994,
+        null,
+        null
+      ]
+    },
+    "2023": {
+      "file": "p26_3.pdf",
+      "url": "https://yz.lzu.edu.cn/yz/upload/files/20230918/5bd4a20f8c0e439cac3d164d6ef011cf.pdf",
+      "sha256": "b3d4cc385ce9ffa581a0d8c03ee55ce24a7860020b904e3670accf447b161a40",
+      "counts": [
+        183,
+        12655,
+        5131,
+        1206,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2022": {
+      "file": "p26_4.pdf",
+      "url": "https://yz.lzu.edu.cn/yz/upload/files/20220828/eba3655b0e824668b22b7d1538d9c543.pdf",
+      "sha256": "1c5e5aa8ca4d131e930dbf78eb302fccf7aad6e460859337a04e18ded5f6da27",
+      "counts": [
+        173,
+        14327,
+        4980,
+        978,
+        null,
+        null,
+        null,
+        3439,
+        null,
+        null
+      ]
+    },
+    "2021": {
+      "file": "p26_5.pdf",
+      "url": "https://yz.lzu.edu.cn/yz/upload/files/20210901/7aa7d1fc2fb14c8eb7bb5380de8d3be9.pdf",
+      "sha256": "6537ff497f84aff02122c29dfb2d77895f15f9efb1bfa3ef179a5300f2478d09",
+      "counts": [
+        174,
+        15507,
+        4882,
+        989,
+        null,
+        null,
+        null,
+        3131,
+        null,
+        null
+      ]
+    },
+    "2020": {
+      "file": "p26_6.pdf",
+      "url": "https://yz.lzu.edu.cn/yz/upload/files/20210227/effaadbe4c924f5ea0e6c6c4e0501c05.pdf",
+      "sha256": "e04a7bf45e37449fa0919f2c4f19691d30d2091cc660f199d4a586dfebbcfc37",
+      "counts": [
+        172,
+        16026,
+        4660,
+        825,
+        null,
+        null,
+        null,
+        3324,
+        null,
+        null
+      ]
+    }
+  },
+  "neu": {
+    "2026": {
+      "file": "p36_0.pdf",
+      "url": "https://yz.neu.edu.cn/_upload/article/files/5e/a2/8d6836454ff391eb7c27d8037712/fa961f5f-eb6f-404e-b6ef-757782df6cf6.pdf",
+      "sha256": "9f69b54437370f8d9ce8d7ecad4113a363c05791a9055295d604f29f7202c697",
+      "counts": [
+        137,
+        13704,
+        5609,
+        2194,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2025": {
+      "file": "p36_1.pdf",
+      "url": "https://yz.neu.edu.cn/_upload/article/files/5e/a2/8d6836454ff391eb7c27d8037712/72b97b40-1f52-40bf-913c-738b6f6df92d.pdf",
+      "sha256": "a029968c9599824197d52a0ae3f53e1806016c512c1d2cb258ace88fd6810f5d",
+      "counts": [
+        134,
+        17070,
+        5536,
+        1987,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2024": {
+      "file": "p36_2.pdf",
+      "url": "https://yz.neu.edu.cn/_upload/article/files/5e/a2/8d6836454ff391eb7c27d8037712/e01e418c-7d0e-4e2b-b6b1-664b014a26d0.pdf",
+      "sha256": "07cacb7a5054fe7c112d5c497d7ab20257c7663dbccf8b84722524c54fc4cb54",
+      "counts": [
+        131,
+        19980,
+        5516,
+        1555,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2023": {
+      "file": "p36_3.pdf",
+      "url": "https://yz.neu.edu.cn/_upload/article/files/5e/a2/8d6836454ff391eb7c27d8037712/0b40d0ea-d3ed-466f-9f5f-f777e8dba98b.pdf",
+      "sha256": "ad7e10a70be1378066760175167b70b2a8d40462cfa46e868ffb9e0672da41f1",
+      "counts": [
+        114,
+        16934,
+        5478,
+        1320,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2022": {
+      "file": "p36_4.pdf",
+      "url": "https://yz.neu.edu.cn/_upload/article/files/5e/a2/8d6836454ff391eb7c27d8037712/5557488e-6c47-485c-8e4d-bfdf389bb9cb.pdf",
+      "sha256": "32e64458b7e08a9303e346c6eb1ec1a0abffc13c74b94abd37f09b385934843f",
+      "counts": [
+        130,
+        19241,
+        5319,
+        1040,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "suda": {
+    "2022": {
+      "file": "p61_0.pdf",
+      "url": "https://yjs.suda.edu.cn/_upload/article/files/09/55/363935e14c79b5ce68318c145ac4/ff69e4f3-deea-4811-98a1-8856ddb1f984.pdf",
+      "sha256": "ea04bdbcee283de706247f45d0e28b2bcf6a6fc6c4cccdee0304d749bea1bb8f",
+      "counts": [
+        185,
+        27667,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        5217,
+        null
+      ]
+    },
+    "2023": {
+      "file": "p61_1.pdf",
+      "url": "https://yjs.suda.edu.cn/_upload/article/files/09/55/363935e14c79b5ce68318c145ac4/7561642c-7935-498b-ba5b-13d3f5b7f6c7.pdf",
+      "sha256": "481baa4bf68a5ceb4a5a1855c6ca95a557eb9e91a2400b93edf21a7873943dc2",
+      "counts": [
+        180,
+        27803,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        4378,
+        null
+      ]
+    },
+    "2024": {
+      "file": "p61_2.pdf",
+      "url": "https://yjs.suda.edu.cn/_upload/article/files/09/55/363935e14c79b5ce68318c145ac4/56c790b2-d7e4-4961-bda7-29ff08ec1e1a.pdf",
+      "sha256": "ffbc8a8ae5c7d1c4721a3169d339552047bc2d4fad833b4151c9ecd6fbfbf90d",
+      "counts": [
+        182,
+        28452,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        3791,
+        null
+      ]
+    },
+    "2025": {
+      "file": "p61_3.pdf",
+      "url": "https://yjs.suda.edu.cn/_upload/article/files/09/55/363935e14c79b5ce68318c145ac4/caa5cdad-10eb-4188-89a1-21ddb6d8ed1d.pdf",
+      "sha256": "e3808d24d9c106d230d6014f0b2690ee59f3e197126b55bd3252b5665faf12cd",
+      "counts": [
+        182,
+        22947,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        3546,
+        null
+      ]
+    },
+    "2026": {
+      "file": "p61_4.pdf",
+      "url": "https://yjs.suda.edu.cn/_upload/article/files/09/55/363935e14c79b5ce68318c145ac4/2635111d-db53-4aa4-946e-2c8489025152.pdf",
+      "sha256": "bd5c8fbd60efa082725245322107ae91975b5e3599ffa18ddfeb697214608961",
+      "counts": [
+        182,
+        22102,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        2685,
+        null
+      ]
+    }
+  },
+  "nku": {
+    "2018": {
+      "file": "p56_0.pdf",
+      "url": "https://yzb.nankai.edu.cn/_upload/article/files/5b/0c/336faf084039ae2b761653fc6ef6/9ee76f95-550e-4b47-bb13-950543ef7933.pdf",
+      "sha256": "e23962e67e305cf7caffe403116d007ee4cad3e9e42915d52cc042429879eaec",
+      "counts": [
+        214,
+        12927,
+        2155,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2019": {
+      "file": "p56_0.pdf",
+      "url": "https://yzb.nankai.edu.cn/_upload/article/files/5b/0c/336faf084039ae2b761653fc6ef6/9ee76f95-550e-4b47-bb13-950543ef7933.pdf",
+      "sha256": "e23962e67e305cf7caffe403116d007ee4cad3e9e42915d52cc042429879eaec",
+      "counts": [
+        217,
+        16088,
+        1902,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2020": {
+      "file": "p56_0.pdf",
+      "url": "https://yzb.nankai.edu.cn/_upload/article/files/5b/0c/336faf084039ae2b761653fc6ef6/9ee76f95-550e-4b47-bb13-950543ef7933.pdf",
+      "sha256": "e23962e67e305cf7caffe403116d007ee4cad3e9e42915d52cc042429879eaec",
+      "counts": [
+        221,
+        14799,
+        1889,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2021": {
+      "file": "p56_0.pdf",
+      "url": "https://yzb.nankai.edu.cn/_upload/article/files/5b/0c/336faf084039ae2b761653fc6ef6/9ee76f95-550e-4b47-bb13-950543ef7933.pdf",
+      "sha256": "e23962e67e305cf7caffe403116d007ee4cad3e9e42915d52cc042429879eaec",
+      "counts": [
+        245,
+        16057,
+        null,
+        null,
+        2849,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2023": {
+      "file": "p56_0.pdf",
+      "url": "https://yzb.nankai.edu.cn/_upload/article/files/5b/0c/336faf084039ae2b761653fc6ef6/9ee76f95-550e-4b47-bb13-950543ef7933.pdf",
+      "sha256": "e23962e67e305cf7caffe403116d007ee4cad3e9e42915d52cc042429879eaec",
+      "counts": [
+        94,
+        17263,
+        null,
+        null,
+        2805,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2024": {
+      "file": "p56_0.pdf",
+      "url": "https://yzb.nankai.edu.cn/_upload/article/files/5b/0c/336faf084039ae2b761653fc6ef6/9ee76f95-550e-4b47-bb13-950543ef7933.pdf",
+      "sha256": "e23962e67e305cf7caffe403116d007ee4cad3e9e42915d52cc042429879eaec",
+      "counts": [
+        247,
+        15817,
+        null,
+        null,
+        2749,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2025": {
+      "file": "p56_0.pdf",
+      "url": "https://yzb.nankai.edu.cn/_upload/article/files/5b/0c/336faf084039ae2b761653fc6ef6/9ee76f95-550e-4b47-bb13-950543ef7933.pdf",
+      "sha256": "e23962e67e305cf7caffe403116d007ee4cad3e9e42915d52cc042429879eaec",
+      "counts": [
+        228,
+        13130,
+        null,
+        null,
+        2764,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2026": {
+      "file": "p56_0.pdf",
+      "url": "https://yzb.nankai.edu.cn/_upload/article/files/5b/0c/336faf084039ae2b761653fc6ef6/9ee76f95-550e-4b47-bb13-950543ef7933.pdf",
+      "sha256": "e23962e67e305cf7caffe403116d007ee4cad3e9e42915d52cc042429879eaec",
+      "counts": [
+        220,
+        11909,
+        null,
+        null,
+        2613,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "xisu": {
+    "2021": {
+      "file": "a12_6p.pdf",
+      "url": "https://yzw.xisu.edu.cn/__local/1/17/7B/8DDD66EE5003858AA7A5D22DC9E_00B190F0_1342E.pdf",
+      "sha256": "96962c327294f2522861b7f4a0ba964de91c48d4ccae5acd213a1f76231f53f4",
+      "counts": [
+        46,
+        null,
+        1091,
+        96,
+        995,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2022": {
+      "file": "a12_5p.pdf",
+      "url": "https://yzw.xisu.edu.cn/__local/5/02/86/7BE5BC4E36806767D2F7C776AF1_72AFA8DB_21363.pdf",
+      "sha256": "f2947303a15e28da70f4e124d2e0b64728ebc932c5fbdd0ffe85cc32e5330a92",
+      "counts": [
+        52,
+        null,
+        1176,
+        100,
+        1076,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2023": {
+      "file": "a12_4p.pdf",
+      "url": "https://yzw.xisu.edu.cn/__local/2/A7/AD/02DAFA9E80B87E74F1871C4A1C9_54D255C3_274CB.pdf",
+      "sha256": "ba6f44bcde5490a7e5c707ff3415c4538e635582c56d8abaa137e851a88dbb97",
+      "counts": [
+        51,
+        null,
+        1242,
+        71,
+        1171,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2024": {
+      "file": "a12_3p.pdf",
+      "url": "https://yzw.xisu.edu.cn/__local/8/A4/D1/1CF33C11B4896DEC624EE990B96_303C119A_2353E.pdf",
+      "sha256": "c0eff67c6b57678a8a40568d39e3bfe9b5434db8a01fbe50aa194e6d4531f9fe",
+      "counts": [
+        51,
+        null,
+        1301,
+        43,
+        1258,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2025": {
+      "file": "s39.pdf",
+      "url": "https://yzw.xisu.edu.cn/__local/E/B2/67/970B733B5E0999704F5455DFA2F_83BAA2DC_23AD3.pdf",
+      "sha256": "f7eee28fc69ef5eb6478a7d12f4626148554a9e9fbf85b67df77a1940b87c17f",
+      "counts": [
+        53,
+        null,
+        1361,
+        53,
+        1308,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "zjnu": {
+    "2024": {
+      "file": "p15_0.pdf",
+      "url": "https://yzw.zjnu.edu.cn/_upload/article/files/34/8e/a1debee44715b5b60d03c0984c54/470cad0e-5b61-4bc2-9832-83edf8d7b12c.pdf",
+      "sha256": "4eff8736feb052436d81b3ff903af322317124c0ece5918599263e4e8d26f67e",
+      "counts": [
+        109,
+        null,
+        3405,
+        172,
+        null,
+        2757,
+        476,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "ccmu": {
+    "2024": {
+      "file": "p54_0.pdf",
+      "url": "https://yjsh.ccmu.edu.cn/docs/2024-09/549e97b704274188aaf7d53ec9bf1cee.pdf",
+      "sha256": "cbc785acea8a6774b3277bd034afbd8e18bde729a18ff65438099341542cc260",
+      "counts": [
+        302,
+        null,
+        1416,
+        344,
+        1070,
+        722,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2023": {
+      "file": "tjb1.pdf",
+      "url": "https://yjsh.ccmu.edu.cn/docs//2023-09/c79f051f002641289867dc8a37522edf.pdf",
+      "sha256": "02ca4a62ca1b46c7b62d9ed224a0be9d0c49b205cec4c4367cc84b01c70e7af4",
+      "counts": [
+        299,
+        null,
+        1367,
+        198,
+        1169,
+        940,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "spu": {
+    "2022": {
+      "file": "a55_0n64p.pdf",
+      "url": "https://grs.syphu.edu.cn/__local/9/1F/52/8A52887DE291D204E96795AA317_C75969D0_33688.pdf",
+      "sha256": "fb3709c66d569ecdfd1152b05ccd15b3fd3ba907066d821d82b9eaa109835557",
+      "counts": [
+        55,
+        3654,
+        1515,
+        80,
+        1435,
+        null,
+        null,
+        1722,
+        null,
+        null
+      ]
+    },
+    "2023": {
+      "file": "a55_0n62p.pdf",
+      "url": "https://grs.syphu.edu.cn/__local/0/30/A1/F67F64E5C9736983CECFE6AB405_C58DD665_3680E.pdf",
+      "sha256": "91b2dd1ab54362a2331e0e998e41a90f6ce5794ded0f0d7fd1b5e5bbe843d002",
+      "counts": [
+        60,
+        4381,
+        1628,
+        69,
+        1559,
+        null,
+        null,
+        1963,
+        null,
+        null
+      ]
+    },
+    "2024": {
+      "file": "p55_0.pdf",
+      "url": "https://grs.syphu.edu.cn/__local/B/8F/62/804C96660F963987002675E9083_5D13059D_4180D.pdf",
+      "sha256": "4bf29e64e4932f7c32d0ea3f93a830922305f1f241360a5f00158121da8a8652",
+      "counts": [
+        79,
+        4644,
+        1675,
+        85,
+        1590,
+        null,
+        null,
+        2120,
+        null,
+        null
+      ]
+    },
+    "2025": {
+      "file": "s78.pdf",
+      "url": "https://grs.syphu.edu.cn/__local/D/C0/F8/F154BB19141FF83A84AA9AE8A3A_9586B09C_19655.pdf",
+      "sha256": "72dc9c4d1e2b3a5bf4548b7493d7723aa3a55ff97257dc5b7f489bc1388ac31d",
+      "counts": [
+        82,
+        3240,
+        1745,
+        103,
+        1642,
+        null,
+        null,
+        1243,
+        null,
+        null
+      ]
+    }
+  },
+  "cufe": {
+    "2023": {
+      "file": "s91.pdf",
+      "url": "https://gs.cufe.edu.cn/__local/A/54/25/5F6305249A27E1B20D8EF8C92CC_7FF534F6_33A59.pdf",
+      "sha256": "be140f4e617968cf42036c09377d4a6663225b3669569fd305461f5a1708fa42",
+      "counts": [
+        94,
+        10773,
+        2565,
+        776,
+        1789,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2024": {
+      "file": "s94.pdf",
+      "url": "https://gs.cufe.edu.cn/__local/5/CB/DE/33C3651CAC3443E23FB264352E2_B2E7A0A8_2E03F.pdf",
+      "sha256": "d5ec722409acaf1ce0eb9b08e25cf9474284cc91351acc1ffef716453ae280d1",
+      "counts": [
+        94,
+        10194,
+        2630,
+        752,
+        1878,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2025": {
+      "file": "s30.pdf",
+      "url": "https://gs.cufe.edu.cn/__local/4/93/53/467A39C3DCB537F56B7C07D8314_28BD220B_3146E.pdf",
+      "sha256": "931859505004cd57dfba64cf6cc0de6821be176fbecb615d497ffff0f6724fda",
+      "counts": [
+        96,
+        7859,
+        2967,
+        821,
+        2146,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "zjgsu": {
+    "2022": {
+      "file": "z22.xlsx",
+      "url": "https://yjszs.zjgsu.edu.cn/_upload/article/files/ee/75/f175939140af87e4081003914d33/6226a999-b124-4b6c-92ca-85eb655bebd1.xlsx",
+      "sha256": "04696d26ce3cf69c92d05ff2cd0894ac46f5686d3f3824370aa970fb9a914565",
+      "counts": [
+        80,
+        17548,
+        2574,
+        29,
+        null,
+        1966,
+        554,
+        3887,
+        null,
+        null
+      ]
+    },
+    "2023": {
+      "file": "z23.xlsx",
+      "url": "https://yjszs.zjgsu.edu.cn/_upload/article/files/6d/b7/24ef78f34ce8bc0b915d6baf27f8/a05334e3-5c8d-4f00-acec-3b217e3c80ae.xlsx",
+      "sha256": "eb5756957dd2ac9d720ad244e0013c951b2739df282dd0bb0e37d14790eb5667",
+      "counts": [
+        85,
+        19177,
+        2632,
+        25,
+        null,
+        2081,
+        501,
+        4688,
+        null,
+        null
+      ]
+    },
+    "2024": {
+      "file": "p70_0.pdf",
+      "url": "https://yjszs.zjgsu.edu.cn/_upload/article/files/05/6f/eaa1ac3948f0ba0cd8ed90b0f53d/6696cbbd-0e70-4715-a7a1-63e75d819e52.pdf",
+      "sha256": "a8ccf4231e075d2d8ee03f6882b1e004edc24d71d34db781a764ec31b2d48af7",
+      "counts": [
+        84,
+        null,
+        2737,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2025": {
+      "file": "s93.pdf",
+      "url": "https://yjszs.zjgsu.edu.cn/_upload/article/files/55/ae/e63725374f34abe86cea3e72b101/ac43275b-a33b-4c9e-904a-76e7be868f3c.pdf",
+      "sha256": "16c0ce0767708c8a250ae01fc83452c02f39ef85a102da429942430fd4a7919d",
+      "counts": [
+        87,
+        null,
+        2867,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2026": {
+      "file": "z26.pdf",
+      "url": "https://yjszs.zjgsu.edu.cn/_upload/article/files/bf/4f/dce1d84e41a2ae73ac79932003f8/1c8f8210-51a0-4cd3-a247-2eb5d34584f6.pdf",
+      "sha256": "c40f2a460b61b346b78d1eeedeabbc9c5dbaa7608d0c2df11f3dc1e8a05891d9",
+      "counts": [
+        85,
+        null,
+        2969,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "njmu": {
+    "2024": {
+      "file": "p40_0.pdf",
+      "url": "https://yjszs.njmu.edu.cn/_upload/article/files/e1/b2/adefb59c4fd38d96591dd9042f5e/d80a6259-2375-4446-b16b-1ac3961b1aad.pdf",
+      "sha256": "2bc688a11fc7715fb0a9c6b03244ffd0d2dfb89c89db115063b848b64160c062",
+      "counts": [
+        476,
+        null,
+        2061,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "hbmu": {
+    "2024": {
+      "file": "s216.html",
+      "url": "https://xxgkw.hbmzu.edu.cn/xxgkw/info/1106/5001.htm",
+      "sha256": "3973a6b157e61c9306735782b23f40cc867fe1a5f5a90eac5d5c94789b8456f7",
+      "counts": [
+        42,
+        null,
+        554,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2025": {
+      "file": "s710.html",
+      "url": "https://www.hbmzu.edu.cn/xxgkw/info/1106/5285.htm",
+      "sha256": "ac5e1c225668c5d8aa689be3dea0b84bd1bad74587b8157f66bd59bf2fa24c1a",
+      "counts": [
+        35,
+        null,
+        590,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "hbnu": {
+    "2024": {
+      "file": "xx4_0.html",
+      "url": "https://xxgk.hbnu.edu.cn/2024/1125/c3404a170935/page.htm",
+      "sha256": "0dd498c27f4d356fe69071bf227b409eaef01f5c8611faaf94a3a4a837fb76e0",
+      "counts": [
+        78,
+        null,
+        672,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "sit": {
+    "2015": {
+      "file": "rs10_282.html",
+      "url": "https://info.sit.edu.cn/info/2972/47762.htm",
+      "sha256": "70280f8ec2ebfd55e03385df5e04528e80dda7866c6cf8534cb6cf223cb41acc",
+      "counts": [
+        13,
+        null,
+        310,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2016": {
+      "file": "rs10_281.html",
+      "url": "https://info.sit.edu.cn/info/2972/47772.htm",
+      "sha256": "0112bf6040092c9264915ac96fef5759cd32d1cd5f2e2e73dafa62a97d0e391b",
+      "counts": [
+        13,
+        null,
+        359,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "qlu": {
+    "2020": {
+      "file": "rs110_164.xls",
+      "url": "https://xxgk.qlu.edu.cn/_upload/article/files/6b/1c/17c55daf402eb201df10623286b9/293ac541-dc3d-4d2e-8b74-a06d7ae487e1.xls",
+      "sha256": "21cd29011ddc2b7ef27dd4d7726e1193adc08915ded531638001b7f6f68eac73",
+      "counts": [
+        112,
+        null,
+        1154,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2021": {
+      "file": "rs110_163.xlsx",
+      "url": "https://xxgk.qlu.edu.cn/_upload/article/files/de/e9/073808164173be7c8db0a7083957/9b901947-ef5c-4f66-b3c8-f6fdb277fddb.xlsx",
+      "sha256": "0c59d2ffafdde069c65f4601f0ac837bd57bf27aeebce0e9e743d1564ed0ae70",
+      "counts": [
+        109,
+        null,
+        1283,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2019": {
+      "file": "rs110_165.pdf",
+      "url": "https://xxgk.qlu.edu.cn/_upload/article/files/e8/31/2b6036944bf39ab9d0ad9935c1b6/34da388d-ff67-4255-afb0-223aebb1e778.pdf",
+      "sha256": "9d372af699969b2f87e8dc631ebf5eb9866f35876d2cc876606148de8b91d117",
+      "counts": [
+        81,
+        null,
+        739,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2022": {
+      "file": "rs110_162.pdf",
+      "url": "https://xxgk.qlu.edu.cn/_upload/article/files/0e/54/795fbd1c48a7bb0c8ac88e08da68/a076377f-7ec5-496a-8efe-e152cd8224b4.pdf",
+      "sha256": "104c43628106ab2bc5f6d3d48ca085e582a5d50d61203a1e41164e19e80b8565",
+      "counts": [
+        49,
+        null,
+        1408,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "hbut": {
+    "2018": {
+      "file": "rs16_95.html",
+      "url": "https://xxgk.hbut.edu.cn/info/1082/1094.htm",
+      "sha256": "52e08860487185b6362eaaa547847c25b7cd1f6e42a1cb2d8def3bb7c2deab1e",
+      "counts": [
+        80,
+        null,
+        1554,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "ksu": {
+    "2023": {
+      "file": "all6.html",
+      "url": "https://yjsc.ksu.edu.cn/info/1025/2042.htm",
+      "sha256": "c22108b5bd0cd8c639a5120e3056968c9a108eddd650d66c92685e0109305543",
+      "counts": [
+        14,
+        null,
+        538,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "shnu": {
+    "2024": {
+      "file": "km66.html",
+      "url": "https://yjsc.shnu.edu.cn/27/c1/c17206a796609/page.htm",
+      "sha256": "d6f75436b0daa237c18a25fba0b8f90f3ffc3744c93a1ba9f17e7867dd7d29b3",
+      "counts": [
+        173,
+        11350,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "nchu": {
+    "2023": {
+      "file": "p19_0.pdf",
+      "url": "https://yjs.nchu.edu.cn/upload/yjs/contentmanage/article/file/2025/09/24/23-25%E5%B9%B4%E6%9C%80%E4%BD%8E%E5%A4%8D%E8%AF%95%E5%88%86%E6%95%B0%EF%BC%882025%E5%B9%B4%EF%BC%89.pdf",
+      "sha256": "520ee66bbfe39453749e09930f7292a758c3a7bfa9fa60117cfbcb23d5917c7f",
+      "counts": [
+        61,
+        null,
+        null,
+        null,
+        1366,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2024": {
+      "file": "p19_0.pdf",
+      "url": "https://yjs.nchu.edu.cn/upload/yjs/contentmanage/article/file/2025/09/24/23-25%E5%B9%B4%E6%9C%80%E4%BD%8E%E5%A4%8D%E8%AF%95%E5%88%86%E6%95%B0%EF%BC%882025%E5%B9%B4%EF%BC%89.pdf",
+      "sha256": "520ee66bbfe39453749e09930f7292a758c3a7bfa9fa60117cfbcb23d5917c7f",
+      "counts": [
+        64,
+        null,
+        null,
+        null,
+        1371,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2025": {
+      "file": "p19_0.pdf",
+      "url": "https://yjs.nchu.edu.cn/upload/yjs/contentmanage/article/file/2025/09/24/23-25%E5%B9%B4%E6%9C%80%E4%BD%8E%E5%A4%8D%E8%AF%95%E5%88%86%E6%95%B0%EF%BC%882025%E5%B9%B4%EF%BC%89.pdf",
+      "sha256": "520ee66bbfe39453749e09930f7292a758c3a7bfa9fa60117cfbcb23d5917c7f",
+      "counts": [
+        69,
+        null,
+        null,
+        null,
+        1576,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "ctbu": {
+    "2022": {
+      "file": "s95.pdf",
+      "url": "https://grs.ctbu.edu.cn/__local/7/1C/F2/0A7A21E75D3367808999176C0AF_A8FF52E6_2C16F.pdf",
+      "sha256": "41d7de4cde1e424332fffb17bf5a6f7f86714fef8222e4efd2e3b79ea3a3a2ae",
+      "counts": [
+        59,
+        null,
+        1490,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2023": {
+      "file": "s95.pdf",
+      "url": "https://grs.ctbu.edu.cn/__local/7/1C/F2/0A7A21E75D3367808999176C0AF_A8FF52E6_2C16F.pdf",
+      "sha256": "41d7de4cde1e424332fffb17bf5a6f7f86714fef8222e4efd2e3b79ea3a3a2ae",
+      "counts": [
+        70,
+        null,
+        1582,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  }
+}

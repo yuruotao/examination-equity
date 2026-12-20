@@ -1,0 +1,380 @@
+.research {
+  margin-bottom: 20px;
+  font-variant-numeric: tabular-nums;
+}
+.research .fields,
+.research .links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+}
+.research .fields label {
+  display: grid;
+  gap: 6px;
+  max-width: 100%;
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 600;
+}
+.research .fields select {
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+}
+.research .fields {
+  margin: 16px 0;
+}
+.research .measures {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin: 18px 0;
+}
+.research .measures div {
+  background: var(--soft);
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 5px;
+}
+.research .measures b,
+.research aside strong {
+  font: 600 27px var(--serif);
+  color: var(--green);
+}
+.research small,
+.research .definition,
+.research summary,
+.research .links,
+.research .check {
+  font-size: 13px;
+  color: var(--muted);
+}
+.research .notice {
+  border-left: 3px solid var(--orange);
+  padding-left: 12px;
+}
+.research details {
+  margin-top: 14px;
+}
+.research summary,
+.research a,
+.research td button,
+.research .links a {
+  color: var(--green);
+  font-weight: 650;
+  cursor: pointer;
+}
+.research .links {
+  margin-top: 15px;
+}
+.research .geo-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 40px;
+  margin: 24px 0;
+}
+.research aside {
+  align-self: start;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px;
+}
+.research h3 {
+  font-size: 18px;
+  margin-right: auto;
+}
+.research dl {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  font-size: 14px;
+}
+.research dt {
+  color: var(--muted);
+}
+.research dd {
+  font-weight: 650;
+  margin: 0;
+  text-align: right;
+}
+.research h4 {
+  margin: 18px 0 12px;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  font-size: 14px;
+}
+.research .profile div,
+.research .districts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+}
+.research .profile {
+  margin-top: 10px;
+}
+.research .profile i {
+  display: block;
+  background: var(--soft);
+  height: 5px;
+  margin-top: 5px;
+  border-radius: 4px;
+}
+.research .profile i i {
+  background: var(--green);
+}
+.research .jump {
+  margin-top: 16px;
+}
+.research .districts {
+  max-height: 155px;
+  overflow: auto;
+}
+.research .districts div {
+  padding: 6px 0;
+  border-top: 1px solid var(--line);
+}
+.research .scale-key,
+.research .scale-values {
+  display: flex;
+}
+.research .scale-key span {
+  flex: 1;
+  height: 8px;
+}
+.research .scale-values {
+  margin: 4px 7.14% 0;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--muted);
+}
+.research .scale-values span {
+  width: 1px;
+  display: flex;
+  justify-content: center;
+}
+.research .by-year {
+  padding: 16px 0 22px;
+  border-top: 1px solid var(--line);
+}
+.research .by-year div {
+  display: flex;
+  gap: 5px;
+  overflow: auto;
+  margin-top: 10px;
+}
+.research .by-year button {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: end;
+  gap: 5px;
+  align-items: center;
+  min-width: 53px;
+  font-size: 13px;
+  padding: 6px 3px;
+  border-radius: 6px;
+  color: var(--muted);
+}
+.research .by-year span {
+  font-size: 12px;
+}
+.research .by-year i {
+  display: block;
+  width: 60%;
+  background: color-mix(in srgb, var(--green) 40%, var(--paper));
+  border-radius: 3px 3px 0 0;
+}
+.research .by-year button[aria-pressed='true'],
+.research .by-year button:hover,
+.research tr.focusRow td {
+  background: var(--soft);
+  color: var(--green);
+}
+.research .by-year button[aria-pressed='true'] i {
+  background: var(--green);
+}
+.research .scroll {
+  max-height: 377px;
+}
+.research .scroll th {
+  position: sticky;
+  top: 0;
+  background: var(--soft);
+  z-index: 1;
+}
+.research td button {
+  font-size: inherit;
+  text-align: left;
+  max-width: 340px;
+  white-space: normal;
+}
+.research td button:hover {
+  text-decoration: underline;
+}
+@media (max-width: 830px) {
+  .research .geo-columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .research .measures {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .research .measures b {
+    font-size: 22px;
+  }
+  .research .measures div {
+    padding: 12px;
+  }
+  .research .fields {
+    gap: 10px;
+  }
+  .research .search {
+    max-width: 100%;
+  }
+  .research aside {
+    padding: 14px;
+  }
+  .research .scroll td,
+  .research .scroll th {
+    padding: 10px;
+  }
+}
+.research-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  margin-bottom: 20px;
+}
+.research-nav a {
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--green);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 4px;
+}
+.research-nav a:hover {
+  border-color: var(--green);
+}
+#geography,
+#programmes,
+#national,
+#retests {
+  scroll-margin-top: 90px;
+}
+.research .theil {
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+}
+.split-labels {
+  display: flex;
+  justify-content: space-between;
+  margin: 16px 0 8px;
+  font-size: 14px;
+}
+.split-labels span:first-child {
+  color: var(--green);
+}
+.split-labels span:last-child {
+  color: var(--orange);
+}
+.split-bar {
+  background: var(--orange);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.split-bar i {
+  display: block;
+  background: var(--green);
+  height: 12px;
+}
+#fields {
+  scroll-margin-top: 90px;
+}
+.dataset-choice {
+  margin: 16px 0;
+  padding: 12px 16px;
+  background: var(--soft);
+  border-radius: 10px;
+}
+.dataset-choice label {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+}
+.dataset-choice select {
+  max-width: 100%;
+  color: var(--text);
+}
+.research .grow {
+  flex: 1;
+  min-width: min(220px, 100%);
+}
+.research .grow .search {
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  min-height: 38px;
+}
+.research .paging,
+.research .year-fold {
+  margin: 18px 0;
+}
+.research .paging .row {
+  gap: 10px;
+  font-size: 13px;
+}
+.research .paging a {
+  font-size: 13px;
+}
+.research .scroll {
+  max-width: 100%;
+}
+@media (max-width: 650px) {
+  .college-nav {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+    gap: 4px;
+  }
+  .college-nav button {
+    padding: 0 0 8px;
+    line-height: 1.4;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .research .grow {
+    order: -1;
+    flex-basis: 100%;
+  }
+}
+
+.research summary::after {
+  content: '+';
+  font-size: 16px;
+}
+.research details[open] > summary::after {
+  content: '−';
+}
+.research .breakdown[open] summary {
+  font-weight: 650;
+}
+
+main .college-nav,
+main .research-nav,
+main .research-nav a {
+  height: auto;
+}
+main .research-nav {
+  justify-content: flex-start;
+  align-items: center;
+}
+main .research-nav a {
+  padding: 4px 0;
+}
