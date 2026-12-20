@@ -7,7 +7,7 @@ import {
   programmesCsv,
   programmeStats,
   programmeMeasures,
-} from './research'
+} from './programmes'
 import { number, download, rank } from './analysis'
 import { t } from './i18n'
 import PkuPlans from './PkuPlans.vue'

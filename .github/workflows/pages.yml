@@ -52,7 +52,7 @@ jobs:
         run: node scripts/check_counter.mjs
         env:
           VITE_COUNTER_URL: ${{ vars.VITE_COUNTER_URL }}
-      - run: npm run build
+      - run: npm run build:pages
         env:
           VITE_COUNTER_URL: ${{ vars.VITE_COUNTER_URL }}
       - name: Keep the verified release for the Google Sheets import

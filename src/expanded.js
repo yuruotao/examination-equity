@@ -1,14 +1,4 @@
-import baseLocal from '../data/local-exams.json' with { type: 'json' }
-import cutoffs from '../data/cutoffs.json' with { type: 'json' }
-
-import regional from '../data/regional-lists.json' with { type: 'json' }
-import earlier from '../data/jobs-history.json' with { type: 'json' }
-const local = { ...baseLocal, ...regional }
-for (const [p, years] of Object.entries(earlier)) {
-  if (Object.keys(years).some((y) => local[p]?.[y]))
-    throw new Error('Conflicting position schedule ' + p)
-  local[p] = { ...local[p], ...years }
-}
+import { local, cutoffs, loadCutoffs } from './regionSource.js'
 export { local, cutoffs }
 export const locationUnit = (p) =>
   ({
@@ -18,6 +8,7 @@ export const locationUnit = (p) =>
     新疆: 'prefecture_list',
   })[p] || 'municipal_list'
 export async function linesFor(province) {
+  await loadCutoffs(province)
   const bytes = Uint8Array.from(atob(cutoffs[province].blob), (c) =>
     c.charCodeAt(0),
   )
@@ -77,38 +68,7 @@ export function localCsv(regions = Object.keys(local), year) {
     ),
   ]
 }
-// Restrict both parts of the comparison to posts with an education field.
-// Lorenz trapezoids avoid a quadratic pairwise pass over several thousand agencies.
-export function agencyStats(rows, field = 4) {
-  const sum = (i) => rows.reduce((n, r) => n + r[i], 0)
-  const base = sum(3),
-    count = sum(field)
-  const valid = rows
-    .filter((r) => r[3] > 0)
-    .sort((a, b) => a[field] / a[3] - b[field] / b[3])
-  let running = 0,
-    area = 0,
-    d = 0
-  if (count > 0)
-    for (const r of valid) {
-      const w = r[3] / base,
-        share = r[field] / count
-      area += w * (2 * running + share)
-      running += share
-      d += Math.abs(share - w) / 2
-    }
-  const defined = count > 0 && valid.length > 1
-  return {
-    total: sum(2),
-    listings: sum(1),
-    base,
-    count,
-    matched: valid.length,
-    gini: defined ? Math.max(0, 1 - area) : null,
-    d: defined ? d : null,
-  }
-}
-
+export { agencyStats } from './agencyStats.js'
 // These are the municipal lists in the provincial release. Agency names alone
 // cannot distinguish the workplace of a provincial system position.
 export function municipalCsv(regions = Object.keys(local), year) {

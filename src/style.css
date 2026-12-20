@@ -1226,3 +1226,9 @@ summary::-webkit-details-marker {
 .related{display:inline-block;color:var(--green);margin:8px 0;font-size:14px}
 body .btn,body select,body input[type=search]{border-radius:5px}
 .rail button .bar, .rail button .bar i {border-radius:0}
+
+.loading-view {
+  padding: 42px 12px;
+  text-align: center;
+  color: var(--muted);
+}

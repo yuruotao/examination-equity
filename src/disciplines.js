@@ -1,5 +1,5 @@
 import fields from '../data/disciplines.json' with { type: 'json' }
-import { compare } from './research.js'
+import { compare } from './geography.js'
 export { fields }
 export const fieldNames = {
   哲学: 'Philosophy',

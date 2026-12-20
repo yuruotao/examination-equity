@@ -1,10 +1,12 @@
 import { defineConfig } from 'vite'
+import { pagesData } from './scripts/pagesData.js'
 import vue from '@vitejs/plugin-vue'
 import { viteSingleFile } from 'vite-plugin-singlefile'
 import { readFileSync } from 'node:fs'
 import { isAbsolute, relative, resolve } from 'node:path'
 
 export default defineConfig(({ command, mode }) => {
+  const split = mode === 'pages'
   const review = mode === 'review'
   const path = process.env.EXAM_REVIEW_PATH
   if (
@@ -22,7 +24,8 @@ export default defineConfig(({ command, mode }) => {
     build: { outDir: review ? 'dist-review' : 'dist' },
     plugins: [
       vue(),
-      viteSingleFile(),
+      pagesData(split),
+      !split && viteSingleFile(),
       {
         name: 'offline-review',
         resolveId(id) {
@@ -34,7 +37,10 @@ export default defineConfig(({ command, mode }) => {
           const json = JSON.stringify(
             JSON.parse(readFileSync(path, 'utf8')),
           ).replaceAll('<', '\\u003c')
-          return 'export default JSON.parse(' + JSON.stringify(json) + ')'
+          return `import { extendArchive } from '/src/scoreSource.js'
+            const review = JSON.parse(${JSON.stringify(json)})
+            if (review.extra) extendArchive(review.extra)
+            export default review`
         },
       },
     ],

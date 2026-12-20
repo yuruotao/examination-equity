@@ -7,7 +7,7 @@ import {
   benchmarks,
   indicators,
   isSimulation,
-} from './allocations'
+} from './plans'
 import { number, names, download } from './analysis'
 import { t, zh } from './i18n'
 const props = defineProps({ settings: Object, title: String })

@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build:pages": "vite build --mode pages",
     "test": "node --experimental-sqlite --test tests/*.test.js",
     "preview": "vite preview",
     "refresh": "python3 scripts/refresh.py"

@@ -30,7 +30,7 @@ See [the research guide](RESEARCH.md) for the national participation archive, 20
 
 ## Development
 
-Use Node 22 and Python 3.12. Run `npm ci` and `npm run dev`. Run `npm test` and `npm run build` for a portable, offline-capable HTML file in `dist`. Hash navigation and relative assets support project Pages hosting. GitHub Issues provides public discussion and corrections. Please keep applicant information out of issues and commits.
+Use Node 22 and Python 3.12. Run `npm ci` and `npm run dev`. Run `npm test` and `npm run build` for a portable, offline-capable HTML file in `dist`. For GitHub Pages run `npm run build:pages` then `python scripts/verify_release.py`. Deploy the whole `dist/` folder. This build computes the three homepage series from the same analysis functions during each release. Detail views and city geometry load on demand. Score bands load by year, and university cutoffs and provincial hiring tables load by region. A full CSV export loads every corresponding partition. The release check scans all chunks and enforces a 200 kB compressed budget for initial HTML, JavaScript and CSS. GitHub Issues provides public discussion and corrections. Please keep applicant information out of issues and commits.
 
 ## Data refresh
 

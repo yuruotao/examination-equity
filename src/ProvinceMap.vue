@@ -1,7 +1,7 @@
 <script setup>
-import { computed, ref, watch } from 'vue'
+import { computed, ref, shallowRef, watch } from 'vue'
 import { MapPin, ZoomIn, Undo2 } from 'lucide-vue-next'
-import geo from '../data/boundaries.json'
+import { geo, loadCities } from './geometry.js'
 import { zh, t } from './i18n'
 const props = defineProps({
   cells: Array,
@@ -50,6 +50,23 @@ const showLocal = ref(false)
 const local = computed(() =>
   props.managed ? !!props.cityCells : showLocal.value,
 )
+const cities = shallowRef(null)
+const failed = ref(false)
+async function showCities() {
+  failed.value = false
+  try {
+    cities.value = await loadCities()
+  } catch {
+    failed.value = true
+  }
+}
+watch(
+  local,
+  (visible) => {
+    if (visible && !cities.value) showCities()
+  },
+  { immediate: true },
+)
 function pick(k) {
   if (props.managed) emit('city', k)
   else city.value = k
@@ -65,7 +82,10 @@ const active = computed(
   () => props.cells.find((c) => c.key === hover.value) || selected.value,
 )
 const cityName = computed(
-  () => area.value.cities.find(([k]) => k === (hover.value || city.value))?.[1],
+  () =>
+    cities.value?.[props.region]?.find(
+      ([k]) => k === (hover.value || city.value),
+    )?.[1],
 )
 watch([() => props.region, local], () => {
   hover.value = ''
@@ -74,10 +94,10 @@ watch([() => props.region, local], () => {
 // Direct municipalities use a single census unit. Chongqing's two
 // cartographic components must carry the same value across the whole city.
 function paths(region) {
-  const unit = geo[region]
+  const unit = cities.value[region]
   return props.managed && ['北京', '上海', '天津', '重庆'].includes(region)
-    ? [[unit.cities[0][0], region, unit.path]]
-    : unit.cities
+    ? [[unit[0][0], region, geo[region].path]]
+    : unit
 }
 const cityPaths = computed(() =>
   props.nationwide
@@ -93,7 +113,16 @@ const frame = computed(() => {
 </script>
 <template>
   <div class="map-body">
+    <div v-if="local && !cities" class="loading-view" role="status">
+      <button v-if="failed" class="btn" @click="showCities">
+        {{ t('Retry loading map', '重新加载地图') }}
+      </button>
+      <template v-else>{{
+        t('Loading city boundaries…', '正在加载地市边界…')
+      }}</template>
+    </div>
     <svg
+      v-else
       class="map"
       :viewBox="frame"
       role="group"

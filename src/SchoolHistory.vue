@@ -12,7 +12,7 @@ import {
   schoolIndices,
   availableYears,
   academy,
-} from './allocations'
+} from './plans'
 const props = defineProps({ settings: Object, region: String })
 const emit = defineEmits(['openSchool'])
 const s = props.settings

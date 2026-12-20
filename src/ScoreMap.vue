@@ -15,6 +15,7 @@ import {
 } from './analysis'
 import {
   archive,
+  loadYear,
   cycles,
   papers,
   lookup,
@@ -48,13 +49,27 @@ const metric = computed({
     } else layer.value = m
   },
 })
-const year = computed({
-  get: () => (academic.value ? props.regional.year : cycle.value),
-  set: (y) => {
-    if (academic.value) props.regional.year = y
-    else cycle.value = y
-  },
-})
+const loadingYear = ref('')
+const failedYear = ref('')
+async function changeYear(y) {
+  if (academic.value) {
+    props.regional.year = y
+    return
+  }
+  loadingYear.value = y
+  failedYear.value = ''
+  try {
+    await loadYear(y)
+    if (loadingYear.value === y) cycle.value = y
+  } catch {
+    if (loadingYear.value === y) failedYear.value = y
+  } finally {
+    if (loadingYear.value === y) loadingYear.value = ''
+  }
+}
+const year = computed(() =>
+  academic.value ? props.regional.year : cycle.value,
+)
 const expanded = ref(false)
 const score = ref(600),
   samePaper = ref(false),
@@ -411,6 +426,12 @@ function save() {
 </script>
 <template>
   <section class="panel atlas">
+    <p v-if="loadingYear" role="status">
+      {{ t('Loading score bands', '正在加载分数表') }} · {{ loadingYear }}
+    </p>
+    <button v-if="failedYear" class="btn" @click="changeYear(failedYear)">
+      {{ t('Retry loading scores', '重新加载分数表') }} · {{ failedYear }}
+    </button>
     <div class="row atlas-top">
       <h2>{{ t('Gaokao by region', '高考地区对比') }}</h2>
       <div class="row atlas-actions">
@@ -424,7 +445,12 @@ function save() {
             {{ title }}
           </button>
         </div>
-        <select v-model="year" :aria-label="t('Map year', '地图年份')">
+        <select
+          :value="year"
+          :disabled="!!loadingYear"
+          @change="changeYear($event.target.value)"
+          :aria-label="t('Map year', '地图年份')"
+        >
           <option
             v-for="y in metric === 'gender'
               ? genderYears
@@ -732,8 +758,11 @@ function save() {
             </div>
             <div v-if="curve" class="distribution">
               <div class="row">
-                <strong>{{ t('Candidates per point', '逐分人数') }}</strong
-                ><span>{{ t('Single scores only', '仅单分档') }}</span>
+                <strong>{{
+                  t('Candidates per point', '逐分人数')
+                }}</strong><span>{{
+                  t('Single scores only', '仅单分档')
+                }}</span>
               </div>
               <svg
                 class="bars"
@@ -752,8 +781,7 @@ function save() {
                 />
               </svg>
               <div class="row">
-                <span>{{ curve.lo }}</span
-                ><span>{{ curve.hi }}</span>
+                <span>{{ curve.lo }}</span><span>{{ curve.hi }}</span>
               </div>
             </div>
             <p class="footnote scope">

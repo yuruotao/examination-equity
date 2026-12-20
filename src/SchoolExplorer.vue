@@ -1,8 +1,9 @@
 <script setup>
 import { ref, computed, onActivated } from 'vue'
-import { filingYears, filingRows, filings, release } from './allocations'
+import { filingYears, filingRows, filings, release } from './plans'
 import CutoffSearch from './CutoffSearch.vue'
-import SourceExplorer from './SourceExplorer.vue'
+import { lazy } from './lazy'
+const SourceExplorer = lazy(() => import('./SourceExplorer.vue'))
 import SchoolHistory from './SchoolHistory.vue'
 defineProps({ settings: Object })
 defineEmits(['openSchool'])

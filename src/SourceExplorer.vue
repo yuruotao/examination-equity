@@ -10,7 +10,7 @@ import {
   roster,
   benchmarks,
   referenceCount,
-} from './allocations'
+} from './plans'
 import {
   reports,
   pairs,

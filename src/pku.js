@@ -1,5 +1,5 @@
 import pku from '../data/pku-plans.json' with { type: 'json' }
-import { agencyStats } from './expanded.js'
+import { agencyStats } from './agencyStats.js'
 import { rank } from './analysis.js'
 export const planYears = Object.keys(pku).reverse()
 export const directoryUrl = (y) =>

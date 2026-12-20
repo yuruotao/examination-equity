@@ -28,39 +28,37 @@ import {
   signed,
   years,
 } from './analysis'
-import Opportunity from './Opportunity.vue'
-import SchoolExplorer from './SchoolExplorer.vue'
-import AccessHistory from './AccessHistory.vue'
-import {
-  availableYears,
-  initialSettings,
-  annualExports,
-  origin,
-} from './allocations'
-import { datasets, links as intakeLinks } from './opportunity.js'
+import dashboard from 'virtual:dashboard'
 import review from 'virtual:exam-review'
-import ReviewHistory from './ReviewHistory.vue'
-import ReviewCatalogue from './ReviewCatalogue.vue'
-import ScoreMap from './ScoreMap.vue'
-import { allScores, papers, extendArchive, cycles as mapYears } from './scores'
-import DisciplineEquity from './DisciplineEquity.vue'
-import { disciplineCsv } from './disciplines'
-import RegionalEquity from './RegionalEquity.vue'
-import GraduateProgrammes from './GraduateProgrammes.vue'
-import { researchDownloads } from './research'
+import { lazy } from './lazy'
 import './research.css'
 import Rank from './Rank.vue'
-import LocalService from './LocalService.vue'
 import Trend from './Trend.vue'
 import LatestEquity from './LatestEquity.vue'
-import MajorScores from './MajorScores.vue'
+
+const { origin, intakeLinks, papers, settings, plans } = dashboard
+const mapYears = [
+  ...new Set([...dashboard.mapYears, ...Object.keys(review?.extra || {})]),
+]
+  .sort()
+  .reverse()
+const Opportunity = lazy(() => import('./Opportunity.vue'))
+const SchoolExplorer = lazy(() => import('./SchoolExplorer.vue'))
+const AccessHistory = lazy(() => import('./AccessHistory.vue'))
+const ScoreMap = lazy(() => import('./ScoreView.vue'))
+const DisciplineEquity = lazy(() => import('./DisciplineEquity.vue'))
+const RegionalEquity = lazy(() => import('./RegionalEquity.vue'))
+const GraduateProgrammes = lazy(() => import('./GraduateProgrammes.vue'))
+const LocalService = lazy(() => import('./LocalService.vue'))
+const MajorScores = lazy(() => import('./MajorScores.vue'))
+const ReviewCatalogue = review && lazy(() => import('./ReviewCatalogue.vue'))
+const ReviewHistory = review && lazy(() => import('./ReviewHistory.vue'))
 const repo = 'https://github.com/yuruotao/examination-equity'
 const route = ref(location.hash)
 const regional = ref(null)
-if (review?.extra) extendArchive(review.extra)
 const collegeView = ref('equity')
 const schoolView = ref('cutoffs')
-const accessSettings = ref(initialSettings())
+const accessSettings = ref({ ...settings })
 const historical = ref(true)
 const view = ref('geography')
 const panels = computed(() => ({
@@ -241,9 +239,9 @@ watchEffect(() => {
     ? params.get('view')
     : 'geography'
   historical.value = true
-  accessSettings.value = initialSettings()
+  accessSettings.value = { ...settings }
   const cycle = params.get('cycle')
-  if (availableYears('plans').includes(cycle))
+  if (plans.includes(cycle))
     Object.assign(accessSettings.value, {
       year: cycle,
       excludeSimulation: true,
@@ -335,24 +333,43 @@ const modeTitle = computed(() => ({
 const records = computed(() => Object.entries(data[page.value]).reverse())
 const visits = ref(null)
 const visitsUnavailable = ref(false)
-const showCounter = isDashboard(location, review) &&
-  navigator.doNotTrack !== '1' && !navigator.globalPrivacyControl
+const showCounter =
+  isDashboard(location, review) &&
+  navigator.doNotTrack !== '1' &&
+  !navigator.globalPrivacyControl
 if (showCounter) {
-  const visit = createVisitTracker(window, (data) => {
-    visits.value = data
-    visitsUnavailable.value = false
-  }, () => { visitsUnavailable.value = true })
+  const visit = createVisitTracker(
+    window,
+    (data) => {
+      visits.value = data
+      visitsUnavailable.value = false
+    },
+    () => {
+      visitsUnavailable.value = true
+    },
+  )
   watch(page, visit, { immediate: true })
 }
-function exportData(kind) {
-  if (kind === 'disciplines') return download(disciplineCsv(), kind)
-  if (Object.hasOwn(researchDownloads, kind))
-    return download(researchDownloads[kind](), kind)
-  if (Object.hasOwn(annualExports, kind))
-    return download(annualExports[kind](), 'gaokao-' + kind)
-  if (Object.hasOwn(datasets, kind))
-    return download(datasets[kind](), 'gaokao-' + kind)
-  if (kind === 'scores') return download(allScores(), 'gaokao-scores')
+const exporting = ref('')
+const exportFailed = ref(false)
+async function exportData(kind) {
+  if (exporting.value) return
+  exporting.value = kind
+  exportFailed.value = false
+  try {
+    await saveTable(kind)
+  } catch {
+    exportFailed.value = true
+  } finally {
+    exporting.value = ''
+  }
+}
+async function saveTable(kind) {
+  if (!['national', 'regional', 'legacy'].includes(kind)) {
+    const { table } = await import('./downloads.js')
+    const { rows, filename } = await table(kind)
+    return download(rows, filename)
+  }
   const rows = []
   if (kind === 'national') {
     rows.push([
@@ -724,7 +741,12 @@ const archiveChoice = ref('')
       :aria-label="t('Visit statistics', '访问统计')"
     >
       <p v-if="visitsUnavailable" role="status">
-        {{ t('Visit totals are temporarily unavailable.', '访问统计暂时无法加载。') }}
+        {{
+          t(
+            'Visit totals are temporarily unavailable.',
+            '访问统计暂时无法加载。',
+          )
+        }}
       </p>
       <template v-else>
         <dl aria-live="polite" :aria-busy="!visits">
@@ -732,16 +754,24 @@ const archiveChoice = ref('')
             <dt><Users :size="17" />{{ t('Total visits', '累计访问量') }}</dt>
             <dd>{{ visits ? number(visits.visits) : '…' }}</dd>
           </div>
-          <div v-for="key in exams" :key="key" :class="{ current: page === key }">
-            <dt>{{ key === 'civil' ? t('Civil service', '考公') : labels[key] }}</dt>
+          <div
+            v-for="key in exams"
+            :key="key"
+            :class="{ current: page === key }"
+          >
+            <dt>
+              {{ key === 'civil' ? t('Civil service', '考公') : labels[key] }}
+            </dt>
             <dd>{{ visits ? number(visits[key]) : '…' }}</dd>
           </div>
         </dl>
         <p>
-          {{ t(
-            'Each tab session counts once overall and once for each exam opened. Exam counts can overlap.',
-            '每个标签页会话计入总量一次，访问同一考试板块只计一次。各板块访问量可重叠。',
-          ) }}
+          {{
+            t(
+              'Each tab session counts once overall and once for each exam opened. Exam counts can overlap.',
+              '每个标签页会话计入总量一次，访问同一考试板块只计一次。各板块访问量可重叠。',
+            )
+          }}
         </p>
       </template>
     </section>
@@ -755,8 +785,10 @@ const archiveChoice = ref('')
     </div>
   </main>
   <footer class="shell">
-    <span>{{ t('Examination Equity', '考试公平观察') }}</span
-    ><a :href="repo" target="_blank" rel="noreferrer"
+    <span>{{ t('Examination Equity', '考试公平观察') }}</span><a
+      :href="repo"
+      target="_blank"
+      rel="noreferrer"
       >GitHub <ArrowUpRight :size="14"
     /></a>
   </footer>
@@ -909,6 +941,9 @@ const archiveChoice = ref('')
         </p>
       </template>
       <template v-if="modal === 'data'">
+        <p v-if="exportFailed" role="alert">
+          {{ t('Download failed. Please retry.', '下载失败，请重试。') }}
+        </p>
         <p>
           {{
             t(
@@ -944,9 +979,12 @@ const archiveChoice = ref('')
             ['legacy', t('Graduate study samples', '考研样本汇总')],
           ].filter(relevant)"
           :key="key"
+          :disabled="!!exporting"
           @click="exportData(key)"
         >
-          <FileText :size="18" />{{ name }}<Download :size="16" />
+          <FileText :size="18" />{{
+            exporting === key ? t('Preparing CSV…', '正在生成 CSV…') : name
+          }}<Download :size="16" />
         </button>
       </template>
       <template v-if="modal === 'sources'">
@@ -1028,8 +1066,7 @@ const archiveChoice = ref('')
             >
           </div>
           <div class="links">
-            <b>{{ t('Papers', '试卷') }}</b
-            ><a
+            <b>{{ t('Papers', '试卷') }}</b><a
               v-for="(url, y) in papers"
               :key="y"
               :href="url"

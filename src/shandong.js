@@ -1,5 +1,5 @@
 import lists from '../data/shandong.json' with { type: 'json' }
-import { agencyStats } from './expanded.js'
+import { agencyStats } from './agencyStats.js'
 import { rank } from './analysis.js'
 
 export const listSource = (city, year) => lists[year][city]

@@ -21,7 +21,7 @@ import {
   indicators,
   origin,
   academy,
-} from './allocations'
+} from './plans'
 import { links } from './opportunity'
 const region = defineModel('region', { required: true })
 const props = defineProps({ settings: { type: Object, required: true } })

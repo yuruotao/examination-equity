@@ -17,7 +17,7 @@ import {
   official,
   nbs,
   equityCsv,
-} from './research'
+} from './geography'
 import ProvinceMap from './ProvinceMap.vue'
 
 const props = defineProps({ exam: String })

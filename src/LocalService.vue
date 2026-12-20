@@ -3,6 +3,7 @@ import { computed, ref, watch } from 'vue'
 import { Download, Search } from 'lucide-vue-next'
 import { t, zh } from './i18n'
 import { names, number, download } from './analysis'
+import { loadProvince } from './regionSource.js'
 import { local, agencyStats, localCsv, municipalCsv } from './expanded'
 import RecruitmentDetails from './RecruitmentDetails.vue'
 import ShandongService from './ShandongService.vue'
@@ -15,6 +16,20 @@ const region = ref(regions.includes(requested) ? requested : '广东'),
   field = ref(4),
   query = ref(''),
   limit = ref(40)
+const ready = ref(false)
+const failed = ref(false)
+async function prepare(p) {
+  ready.value = false
+  failed.value = false
+  if (p === '山东') return
+  try {
+    await loadProvince(p)
+    if (region.value === p) ready.value = true
+  } catch {
+    if (region.value === p) failed.value = true
+  }
+}
+watch(region, prepare, { immediate: true, flush: 'sync' })
 const years = computed(() => Object.keys(local[region.value]).reverse())
 const report = computed(() => local[region.value][year.value])
 const cityStats = computed(() =>
@@ -71,7 +86,7 @@ watch([region, year, query], () => (limit.value = 40))
         }}
       </h2>
       <button
-        v-if="region !== '山东'"
+        v-if="ready"
         class="btn"
         @click="
           download(localCsv([region], year), region + '-' + year + '-agencies')
@@ -121,30 +136,38 @@ watch([region, year, query], () => (limit.value = 40))
       >
     </div>
     <ShandongService v-if="region === '山东'" />
+    <button v-else-if="failed" class="btn" @click="prepare(region)">
+      {{ t('Retry loading positions', '重新加载职位表') }}
+    </button>
+    <p v-else-if="!ready" role="status">
+      {{ t('Loading positions…', '正在加载职位表…') }}
+    </p>
     <template v-else>
       <div class="measures">
         <div>
-          <small>{{ t('Planned hires', '计划招录人数') }}</small
-          ><b>{{ number(stats.total) }}</b
+          <small>{{ t('Planned hires', '计划招录人数') }}</small><b>{{
+            number(stats.total)
+          }}</b
           ><small
             >{{ number(stats.listings) }} {{ t('listings', '个职位') }}</small
           >
         </div>
         <div>
-          <small>{{ label }}</small
-          ><b>{{ percent(stats.count, stats.base) }}</b
+          <small>{{ label }}</small><b>{{ percent(stats.count, stats.base) }}</b
           ><small>{{ number(stats.count) }} / {{ number(stats.base) }}</small>
         </div>
         <div>
-          <small>{{ t('Weighted Gini', '加权基尼') }}</small
-          ><b>{{ stats.gini?.toFixed(3) ?? '—' }}</b
+          <small>{{ t('Weighted Gini', '加权基尼') }}</small><b>{{
+            stats.gini?.toFixed(3) ?? '—'
+          }}</b
           ><small
             >{{ number(stats.matched) }} {{ t('agencies', '个单位') }}</small
           >
         </div>
         <div>
-          <small>{{ t('Dissimilarity', '差异指数') }}</small
-          ><b>{{ stats.d == null ? '—' : percent(stats.d, 1) }}</b
+          <small>{{ t('Dissimilarity', '差异指数') }}</small><b>{{
+            stats.d == null ? '—' : percent(stats.d, 1)
+          }}</b
           ><small>{{ t('Across agencies', '单位之间') }}</small>
         </div>
       </div>

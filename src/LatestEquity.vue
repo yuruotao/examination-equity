@@ -2,10 +2,10 @@
 import { computed, ref, watch } from 'vue'
 import { names, number, download } from './analysis.js'
 import { zh, t } from './i18n'
-import { latest, sourcePair } from './latest.js'
+import dashboard from 'virtual:dashboard'
 import ProvinceMap from './ProvinceMap.vue'
 import { ArrowDownUp, Download } from 'lucide-vue-next'
-const series = ['college', 'graduate', 'civil'].map(latest)
+const { series } = dashboard
 const tab = ref(0),
   region = ref('山东'),
   desc = ref(true)
@@ -70,9 +70,7 @@ const cells = computed(() =>
   }),
 )
 const max = computed(() => Math.max(...data.value.rows.map((r) => r.ratio)))
-const sources = computed(() =>
-  sourcePair(data.value, chosen.value?.key || ordered.value[0].key),
-)
+const sources = computed(() => (chosen.value || ordered.value[0]).sources)
 const list = ref()
 watch(tab, () => {
   list.value.scrollTop = 0
@@ -113,7 +111,7 @@ function save() {
         r.ratio,
         data.value.gini,
         data.value.d,
-        ...sourcePair(data.value, r.key),
+        ...r.sources,
       ]),
     ],
     exam + '-equity-' + year,
@@ -187,8 +185,7 @@ function save() {
                   : i === 5
                     ? '≥1.5'
                     : cut[i - 1] + '–' + cut[i]
-              }}</span
-            ><span v-if="data.rows.length < 31" class="empty">{{
+              }}</span><span v-if="data.rows.length < 31" class="empty">{{
               t('No data', '未覆盖')
             }}</span>
           </div>
@@ -207,8 +204,7 @@ function save() {
           </div>
           <div class="record">
             <div class="line">
-              <b>{{ name(region) }}</b
-              ><strong>{{
+              <b>{{ name(region) }}</b><strong>{{
                 chosen
                   ? chosen.ratio.toFixed(2) + '×'
                   : t('Outside sample', '样本未覆盖')
@@ -220,8 +216,7 @@ function save() {
                 v-for="(value, i) in [chosen.count, chosen.base]"
                 :key="i"
               >
-                <span>{{ w[1 + i] }}</span
-                ><span
+                <span>{{ w[1 + i] }}</span><span
                   >{{ number(value) }} ·
                   {{ pct(i ? chosen.weight : chosen.share) }}</span
                 >
@@ -243,8 +238,9 @@ function save() {
               @click="region = r.key"
               :aria-pressed="region === r.key"
             >
-              <small>{{ desc ? i + 1 : ordered.length - i }}</small
-              ><span>{{ name(r.key) }}</span>
+              <small>{{ desc ? i + 1 : ordered.length - i }}</small><span>{{
+                name(r.key)
+              }}</span>
               <span class="bar"
                 ><i
                   :style="{
@@ -293,8 +289,7 @@ function save() {
                 :href="url"
                 target="_blank"
                 rel="noreferrer"
-                >{{ w[3 + i]
-                }}{{ !tab && !i ? ' · ' + name(region) : '' }} ↗</a
+                >{{ w[3 + i] }}{{ !tab && !i ? ' · ' + name(region) : '' }} ↗</a
               >
             </template></span
           >
