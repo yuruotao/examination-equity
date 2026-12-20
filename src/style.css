@@ -84,7 +84,6 @@ nav,
 summary,
 .mini,
 .bottomline,
-.bottomline div,
 footer,
 .links,
 .search {
@@ -549,17 +548,53 @@ select {
   margin: -10px 0 14px;
   width: max-content;
 }
+.visit-totals {
+  border-top: 1px solid var(--line);
+  margin-top: 28px;
+  padding: 18px 4px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.visit-totals dl {
+  margin: 0 0 10px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.visit-totals dl > div {
+  border-left: 1px solid var(--line);
+  padding-left: clamp(12px, 2vw, 32px);
+}
+.visit-totals dl > .visit-all {
+  padding-left: 0;
+  border: 0;
+}
+.visit-totals dt {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+}
+.visit-totals dd {
+  margin: 2px 0 0;
+  font-size: 22px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+}
+.visit-totals .current dt,
+.visit-totals .visit-all dd {
+  color: var(--green);
+  font-weight: 700;
+}
+.visit-totals p {
+  font-size: 13px;
+}
 .bottomline {
   padding: 20px 4px;
   color: var(--muted);
   font-size: 14px;
+  justify-content: flex-start;
   gap: 25px;
-}
-.bottomline div {
-  margin-right: auto;
-}
-.bottomline b {
-  color: var(--text);
 }
 footer.shell {
   border-top: 1px solid var(--line);
@@ -953,8 +988,12 @@ summary::-webkit-details-marker {
     gap: 15px;
     font-size: 13px;
   }
-  .bottomline div {
-    width: 100%;
+  .visit-totals dl {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .visit-totals dl > div:nth-child(odd) {
+    border: 0;
+    padding-left: 0;
   }
   .caption,
   footer.shell,

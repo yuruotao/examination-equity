@@ -100,9 +100,13 @@ Google Sheets can mirror the aggregate release with this formula in A1 of an emp
 
 The live import follows the public branch. Private review snapshots in Drive are separate from this feed. The GitHub Actions job stores no Google credentials. The CSV contains national totals, regional data, the graduate case study and a Gaokao index with coverage, counts at 600, sources and relative hash routes to tables. Full score bands are downloaded through the dashboard. The website bundles a reviewed copy for readers who cannot access Google. See [Google's IMPORTDATA documentation](https://support.google.com/docs/answer/3093335).
 
-## Optional standalone visit counter
+## Visit statistics
 
-By default, the page counts visits in the current browser, once per tab session, and labels them accordingly. To count site visits, create a separate Cloudflare Worker using `counter/worker.js`. Create an empty D1 database, run `counter/schema.sql` in its console and bind it to the Worker as DB. Deploy the Worker and set repository Actions variable VITE_COUNTER_URL to its HTTPS endpoint.  A POST increments one total, while GET only reads it. The worker ignores known bots and opt-out signals and rejects other origins. Hosting services can still process request metadata. Configure rate limiting before public use, as origin headers can be forged. Counts represent sessions, never verified unique people.
+The public GitHub Pages project uses a separate [Cloudflare Worker and D1 database on ChatGPT Sites](https://examination-equity-visits.balancedhoney2048.chatgpt.site/visits). It stores a single row with four aggregate counts. No earlier browser totals were imported. Each browser tab session contributes at most once overall and once per exam it opens. Categories can overlap. A home-only session increments just the total. Reloading a tab, switching filters or reopening an exam adds nothing. These numbers describe sessions, not unique people. Requests may be blocked or forged.
+
+The dashboard makes no counter request in offline builds, previews, other projects, or browsers signaling Do Not Track or Global Privacy Control. If session storage is disabled, it only reads the totals. Failed writes are never replayed automatically. The client sends the event names without a referrer, cookies or a visitor ID. Hosting providers can process request metadata.
+
+The deployed Worker and schema are mirrored in `counter/`. Publish Worker changes separately from the dashboard. Run `node scripts/check_counter.mjs` for a read-only health check. An Actions variable `VITE_COUNTER_URL` can override the default endpoint at build time. Use Node 22.11 or newer for the SQLite tests.
 
 ## 中文
 

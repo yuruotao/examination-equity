@@ -47,6 +47,11 @@ jobs:
           python -m scripts.intakes
       - run: python scripts/export.py
       - run: npm test
+      - name: Check public visit totals without adding traffic
+        if: github.event_name != 'schedule'
+        run: node scripts/check_counter.mjs
+        env:
+          VITE_COUNTER_URL: ${{ vars.VITE_COUNTER_URL }}
       - run: npm run build
         env:
           VITE_COUNTER_URL: ${{ vars.VITE_COUNTER_URL }}

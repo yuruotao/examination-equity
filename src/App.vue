@@ -1,5 +1,5 @@
 <script setup>
-import { ref, computed, watchEffect, onMounted } from 'vue'
+import { ref, computed, watchEffect, watch } from 'vue'
 import {
   Moon,
   Sun,
@@ -16,6 +16,7 @@ import {
   ArrowLeft,
   Database,
 } from 'lucide-vue-next'
+import { createVisitTracker, isDashboard } from './visits'
 import { zh, t, labels, titles, get, set, measure } from './i18n'
 import {
   data,
@@ -332,33 +333,17 @@ const modeTitle = computed(() => ({
   discussion: t('Discussion', '讨论区'),
 }))
 const records = computed(() => Object.entries(data[page.value]).reverse())
-const visits = ref(null),
-  localVisits = ref(Number(get('visits')) || 0)
-const endpoint = import.meta.env.VITE_COUNTER_URL
-onMounted(async () => {
-  if (navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return
-  try {
-    const first = !sessionStorage.getItem('ee.seen')
-    if (first) {
-      sessionStorage.setItem('ee.seen', '1')
-      set('visits', String(++localVisits.value))
-    }
-    if (
-      !review &&
-      endpoint &&
-      location.origin === 'https://yuruotao.github.io'
-    ) {
-      const res = await fetch(endpoint, {
-        method: first ? 'POST' : 'GET',
-        credentials: 'omit',
-        referrerPolicy: 'no-referrer',
-        signal: AbortSignal.timeout(6000),
-      })
-      const value = (await res.json()).visits
-      if (res.ok && Number.isSafeInteger(value)) visits.value = value
-    }
-  } catch {}
-})
+const visits = ref(null)
+const visitsUnavailable = ref(false)
+const showCounter = isDashboard(location, review) &&
+  navigator.doNotTrack !== '1' && !navigator.globalPrivacyControl
+if (showCounter) {
+  const visit = createVisitTracker(window, (data) => {
+    visits.value = data
+    visitsUnavailable.value = false
+  }, () => { visitsUnavailable.value = true })
+  watch(page, visit, { immediate: true })
+}
 function exportData(kind) {
   if (kind === 'disciplines') return download(disciplineCsv(), kind)
   if (Object.hasOwn(researchDownloads, kind))
@@ -733,15 +718,34 @@ const archiveChoice = ref('')
         {{ t('All sources', '全部来源') }} <ExternalLink :size="14" />
       </button>
     </section>
+    <section
+      v-if="showCounter"
+      class="visit-totals"
+      :aria-label="t('Visit statistics', '访问统计')"
+    >
+      <p v-if="visitsUnavailable" role="status">
+        {{ t('Visit totals are temporarily unavailable.', '访问统计暂时无法加载。') }}
+      </p>
+      <template v-else>
+        <dl aria-live="polite" :aria-busy="!visits">
+          <div class="visit-all">
+            <dt><Users :size="17" />{{ t('Total visits', '累计访问量') }}</dt>
+            <dd>{{ visits ? number(visits.visits) : '…' }}</dd>
+          </div>
+          <div v-for="key in exams" :key="key" :class="{ current: page === key }">
+            <dt>{{ key === 'civil' ? t('Civil service', '考公') : labels[key] }}</dt>
+            <dd>{{ visits ? number(visits[key]) : '…' }}</dd>
+          </div>
+        </dl>
+        <p>
+          {{ t(
+            'Each tab session counts once overall and once for each exam opened. Exam counts can overlap.',
+            '每个标签页会话计入总量一次，访问同一考试板块只计一次。各板块访问量可重叠。',
+          ) }}
+        </p>
+      </template>
+    </section>
     <div class="bottomline">
-      <div>
-        <Users :size="17" /><span>{{
-          visits != null
-            ? t('Site visits', '全站访问次数')
-            : t('Visits on this browser', '本浏览器访问次数')
-        }}</span>
-        <b>{{ visits != null ? number(visits) : localVisits || '—' }}</b>
-      </div>
       <button @click="open('sources')">
         <Database :size="16" />{{ t('Data sources', '数据来源') }}
       </button>
@@ -898,8 +902,8 @@ const archiveChoice = ref('')
         <p>
           {{
             t(
-              'This site stores language, theme and a visit count on your device. One browser tab session counts once. When enabled, the site counter receives a request without a visitor ID. Privacy signals disable counting. GitHub hosts public discussions separately.',
-              '本站在本机保存语言、主题与访问次数。每个浏览器标签页会话计一次。启用全站计数后，计数请求不含访客标识。开启隐私保护信号时停止计数。公开讨论由 GitHub 独立托管。',
+              'Language and theme are saved on your device. The dashboard marks each tab’s first visit and the first opening of each exam in session storage. It sends only the event names to a separate Cloudflare counter hosted on ChatGPT Sites. The database stores four totals. Hosting providers may process request metadata. Do Not Track and Global Privacy Control disable counting. GitHub hosts discussions separately.',
+              '语言和主题保存在本机。每个标签页会话仅标记首次访问和各考试板块的首次打开。网站只将事件名称发往由 ChatGPT Sites 托管的独立 Cloudflare 计数器，数据库仅保存四项累计数。托管服务商可能处理请求元数据。开启“请勿跟踪”或“全球隐私控制”时不计数。讨论区由 GitHub 独立托管。',
             )
           }}
         </p>
