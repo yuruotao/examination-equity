@@ -22,6 +22,8 @@ for marker in (
 ):
     if marker in html:
         raise SystemExit("Unexpected local review material")
+if "https://github.com/yuruotao/examination-equity" not in html:
+    raise SystemExit("Unexpected repository link in the public dashboard")
 for release in ("score-additions", "graduate-history", "jobs-history"):
     data = json.loads((root / "data" / (release + ".json")).read_text())
     sample = next(iter(next(iter(data.values())).values()))
